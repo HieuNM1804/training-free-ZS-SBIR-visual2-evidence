@@ -1,0 +1,7 @@
+# V049 · Thành phần value chung ở attention đầu tiên của sketch
+
+Khóa 2026-12-28T00:08:05.814384+07:00. V048 cho thấy 22 hàng chỉ tìm lại lượt đúng chiếm 4,37% và 4,45% khối lượng AP mất ngoài nguồn sau hạng 1.000. Kiểm tra tín hiệu ghi chung khi các nét thưa có thể át phần đặc trưng của từng vùng. Giải thích ngược là phần này giúp nhận dạng. V010 đổi trọng số theo query, V027 đổi patch trước ln_pre. Ở đây giữ nguyên trọng số attention block 1. Chưa có bằng chứng về novelty.
+
+Từng head có trung bình m của 49 value patch trừ bias value. Với từng hàng patch i, trừ O[(1−A_i,CLS)m] khỏi residual sau attention trước LN2 của block 1. B chỉ đổi hàng patch, CLSOnly chỉ đổi CLS, Both đổi cả hai, Null dịch vòng một kênh cùng chuẩn, Angle khớp góc theo Null. Giữ Qproj và photo P01. So thêm CLIP, CQ/CP, Q/P, các mốc V022. Chi phí suy luận riêng B thêm một trung bình, chiếu và tính khối lượng patch, không thêm tham số. Khóa TU.
+
+Mẫu 37 seed 42, 300/252 sketch khác mẫu cũ, đủ gallery. Dự đoán phần AP ngoài nguồn đều sau hạng 1.000 tăng >0,5 điểm so V016 trên hai tập và biên nhóm đa số khó tăng >0,01 so Null. Giữ nếu đúng dự đoán, thắng đối chứng cơ chế, hơn V016, SR, QprojSR, QprojSham, Psham ≥2 điểm Ext‑1 và >1 điểm Ext‑2, CI95 ghép lớp 10.000 lần và bỏ từng lớp dương, số lượt đúng ngoài nguồn top 200 tăng ròng hơn một mỗi sketch và AP ngoài nguồn sửa hơn phá. Còn lại loại. Phần AP sau hạng 1.000 dựa trên AP toàn bảng, chỉ hậu kiểm.

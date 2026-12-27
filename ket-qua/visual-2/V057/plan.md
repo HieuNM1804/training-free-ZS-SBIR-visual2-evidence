@@ -1,0 +1,5 @@
+# V057 · Số patch cạnh tranh với CLS tại block 10
+
+Khóa 2026-12-28T01:43:48.800422+07:00. V043 bỏ thông tin CLS vào MLP10 mất điểm. P457 dùng chữ, chỉ tham khảo quan sát cạnh tranh có ích. Xét giả thuyết entropy khi nhiều patch chia đều attention khiến sketch đánh giá thấp CLS, đối thuyết là tín hiệu phân tán có ích. H là entropy của softmax trên 49 patch trong từng hàng, g là logit CLS trừ logsumexp patch. B dùng sigmoid(g + H − mean_i H) thay trọng số CLS trong từng head ở hàng patch, giữ tỷ lệ patch, value và hàng CLS. Cập nhật qua đường cộng và MLP. Giữ Qproj, P01. Null tráo H giữa hàng, Angle cùng góc, Reverse đảo dấu, Identity tắt thay đổi. Thêm phép tính entropy trên 12 × 49 × 49. Chưa xác lập mới.
+
+Lặp mẫu 39 V052, 300/252 sketch, đủ gallery. Seed 42. Dự đoán B hơn Null về biên ngoài nguồn >0,01 cả hai tập và tăng ròng hơn 1 ảnh đúng ngoài nguồn mỗi sketch trong top 200. Chỉ giữ khi đúng dự đoán, sửa hơn phá theo khối lượng, thắng các đối chứng cơ chế và hơn V016, SR, Psham, QprojSR, QprojSham ≥2 điểm Ext‑1 và >1 Ext‑2, CI95 ghép lớp 10.000 lần và bỏ từng lớp dương. TU khóa.

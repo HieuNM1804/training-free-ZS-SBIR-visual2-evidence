@@ -1,0 +1,5 @@
+# V020 · Bỏ tự xác nhận khi chọn patch sketch
+
+Khóa 2026-12-27T16:58:18.127287+07:00. V019 trên nhóm CLIP dưới 50 cho thấy các bản vẽ cùng nguồn khác nhau chủ yếu ở điểm với ảnh đúng ngoài nguồn. Chi và cộng sự, ICCV 2025, Plug-in Feedback Self-adaptive Attention, mục 4.2–4.3 tách đáp ứng đều rồi phản hồi vào attention. Ở đây chỉ dùng thông điệp thị giác, không logits lớp, không KL, không ensemble. Giữ photo P01.
+
+D_i là value đủ 12 head qua phép đọc FP tuyến tính trừ trung bình patch. Cộng cosine(D_i, Σ_{j≠i} a_hj D_j) vào logit FP trước softmax rồi đọc Qproj. Thêm phép đọc 49×512 và tổng theo head. Không dò. Nếu patch tự xác nhận lấn át tín hiệu lớp thì biên lớp ngoài nguồn tăng và bớt thiệt hại AP so V016. Ngược lại nét hiếm bị mất. Self giữ i, Null tráo phản hồi, Angle theo Null cùng góc tại V016. Q/P so FP, CQ/CP so CLS. Cần B hơn SR, Psham, V016 ≥2 điểm Ext‑1, CI95 dương, bỏ lớp vẫn dương, bền trên Ext‑2, hơn ba đối chứng, top 200 tăng ròng và sửa hơn phá theo khối lượng AP ngoài nguồn. Thiếu thì loại. Mẫu 18, 12 sketch mỗi lớp, đủ gallery. Seed 42, 10000 bootstrap lớp. TU khóa.

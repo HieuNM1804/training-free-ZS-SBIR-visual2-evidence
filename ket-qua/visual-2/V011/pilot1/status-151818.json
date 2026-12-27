@@ -1,0 +1,22 @@
+{
+  "time": "2026-12-27T15:18:18.404279+07:00",
+  "target": "file:///d%3A/training%20free/2.ipynb",
+  "open": true,
+  "kernel": {
+    "kernel_label": "Python 3 (ipykernel)",
+    "kernel_id": "python3",
+    "language": "python",
+    "execution_supported": true,
+    "state": "idle",
+    "generation": 2,
+    "last_seen_at": "2026-12-27T08:18:18.415Z",
+    "pending_action": null,
+    "requires_user_interaction": false
+  },
+  "cell": [
+    [
+      "c_5ad920a14a03419fa5cedb1efe5750aa",
+      "succeeded"
+    ]
+  ]
+}

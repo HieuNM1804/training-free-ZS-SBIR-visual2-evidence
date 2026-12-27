@@ -1,0 +1,24 @@
+Kaggle True bundle True
+8594ff668459e1ea83a7ecdac8dfa24f5e97da24f22a5d8fa0610f1123a8c47f
+1 ['00060.npz', '00120.npz', '00180.npz', '00240.npz', '00300.npz'] True AF_INET6'], 'torch': '2.11.0+cu130', 'numpy': '2.1.3', 'ids_sha': ['29a43dcf5f73b526c875d793e8d761fe9177a87569c4e56ba862c08c39825b7e', '2ceb483d56e3367320ce7c4df566fa72fc73595c260dd4e963d4ef4f7b175b12'], 'config': 'b2b6cbd45656dcdee612888b0c609a9e54775e1add0bdbc8d911c73090c8a57b'}
+audit ok
+index ready 1c56a8027beed19f91037273bdedb48e56ea789898de79700a146ca5b21dd91b 223.06228569499945
+sealed 60
+sealed 120
+sealed 180
+sealed 240
+sealed 300
+complete
+
+
+2 ['00060.npz', '00120.npz', '00180.npz', '00240.npz', '00252.npz'] True AF_INET6'], 'torch': '2.11.0+cu130', 'numpy': '2.1.3', 'ids_sha': ['4121b063536b15de769a78833bcfda71c7c42f2cd0438125c8a0ed2cffac457e', 'c3efb0634fb6a0072690a01ba06952c855873a941a74c6299193ccb69f4822c6'], 'config': 'b2b6cbd45656dcdee612888b0c609a9e54775e1add0bdbc8d911c73090c8a57b'}
+audit ok
+index ready 380531501a0f2d006e998b4acdeb4c85ecef951f95f2e375a88f4bc4841911bb 158.15370956099832
+sealed 60
+sealed 120
+sealed 180
+sealed 240
+sealed 252
+complete
+
+

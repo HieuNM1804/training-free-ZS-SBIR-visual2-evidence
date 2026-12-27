@@ -1,0 +1,9 @@
+from pathlib import Path as P
+import json,hashlib,numpy as np,csv,re
+r=P('ket-qua/visual-2/V003');p=r/'full1';h=lambda f:hashlib.sha256(f.read_bytes()).hexdigest(); assert h(p/'results.zip')==(p/'receipt.sha256').read_text().split()[0]
+rows=['# Lỗi có lặp lại khi cùng một ảnh được vẽ lại?','','Hậu kiểm V003. Với mỗi sketch có cả bảy AP dưới 50, tính tỷ lệ bản vẽ khác cũng dưới 50 ở cùng nguồn và ở nguồn khác cùng lớp. Mỗi sketch gốc có trọng số như nhau. Bỏ nguồn chỉ có một bản vẽ. Đây là tương quan sau khi chấm, không phải tín hiệu dùng được ở truy hồi. Bootstrap ghép theo lớp, 10.000 lần seed 42.','','|Split|N đủ điều kiện|Cùng nguồn|Khác nguồn|Δ điểm % [CI95]|Lớp dương|','|---|---:|---:|---:|---:|---:|']
+for i in (1,2):
+ u=p/f'split{i}';f=max(u.glob('*.npz'));assert h(f)==json.loads(f.with_suffix('.json').read_bytes())['sha'];z=np.load(f);y=z['label'];C=len(np.unique(y));a=(z['metrics'][:,:,[0,2][i-1]].max(1)<.5);s=np.array([re.sub(r'-\d+\.\w+$','',str(x)) for x in z['path']]);_,k,n=np.unique(s,return_inverse=True,return_counts=True);ns=np.bincount(k,weights=a);idx=a&(n[k]>1);same=100*(ns[k[idx]]-1)/(n[k[idx]]-1);other=100*((np.bincount(y,weights=a)[y]-ns[k])/(np.bincount(y)[y]-n[k]))[idx];diff=same-other;cnt=np.bincount(y[idx],minlength=C);tot=np.bincount(y[idx],weights=diff,minlength=C);b=np.random.default_rng(42).multinomial(C,[1/C]*C,10000);l,h1=np.quantile((b@tot)/(b@cnt),[.025,.975]);rows.append(f'|Ext‑{i}|{idx.sum()}|{same.mean():.3f}%|{other.mean():.3f}%|{diff.mean():+.3f} [{l:.3f}, {h1:.3f}]|{(tot>0).sum()}/{C}|')
+ with (r/f'source-{i}.csv').open('w',newline='') as out:
+  wr=csv.writer(out);wr.writerow(['class','N','sum_delta','delta']);wr.writerows((c,n1,t,t/n1 if n1 else None) for c,n1,t in zip(json.loads((u/'check.json').read_bytes())['names'],cnt,tot))
+print('\n'.join(rows));(r/'source.md').write_text('\n'.join(rows)+'\n','utf8')

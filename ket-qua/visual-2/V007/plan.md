@@ -1,0 +1,7 @@
+# V007 · Triệt tiêu giữa các patch sau chiếu
+
+Ngày 27/12/2026, trước pilot. Kể cả chọn bằng nhãn hàng tốt nhất V003 từng sketch, mAP chỉ 71,9065 và 69,8060. Hơn 68% phần mất đến từ sketch mà cả bảy hàng dưới 50. V005 đổi theo head làm kém SR 0,892 điểm Ext‑1. Giả thuyết các thành phần có patch ghi trái dấu trên từng trục chiếu cuối không ổn định giữa hai miền. Khả năng ngược là chính sự triệt tiêu đó mang nghĩa hoặc không có trục đặc biệt.
+
+Từ FP lấy D_i = L(concat_h a_hi v_hi) của 49 vị trí với L đúng phép chiếu FP trước chuẩn hóa, tổng s. Đặt c_k=|s_k|/max(∑ᵢ|D_ik|,1e−12), trả unit(s⊙c). Khi mọi patch đồng dấu thì giữ nguyên. Không xếp hạng patch hay đổi logits. Mỗi ảnh thêm 49 phép chiếu 768→768→512, một vector, một cosine. Tiền lệ phân rã đóng góp của Gandelsman và cộng sự, 2310.05916. Chưa có bằng chứng mới. Không dùng chữ. Đối chứng Null xoay từng cặp trục 45 độ rồi xoay ngược sau hiệu chỉnh, Angle cùng góc theo Null, Shuffle tráo c với seed 42. Giữ bảy mốc, Q/P so FP, CQ/CP so CLS, B hai phía. Một lần qua 12 block.
+
+Mẫu thứ sáu không trùng, 12 sketch mỗi lớp theo RNG 42 như V006. Cả hai split phát triển toàn gallery, ngưỡng và bootstrap cụm lớp như V006. Dự đoán B hơn từng mốc mạnh ≥2 điểm Ext‑1 với CI95 và bỏ từng lớp dương, Ext‑2 CI dương, hơn cả ba đối chứng với CI dương. Cặp ngoài nguồn sửa nhiều hơn phá, dương ròng top 200, cải thiện nhóm chung dưới 50. Trượt thì loại. Không dò tham số. TU vẫn khóa.

@@ -1,0 +1,7 @@
+# V028 · Phản ứng MLP cuối với trọng số patch trên photo
+
+Khóa 2026-12-27T19:02:56.201074+07:00. P107 bỏ MLP cuối phía photo giúp CLS 5,398 điểm Ext‑1, P114 giữ MLP 11 khi bỏ đường cộng. V027 đổi sketch lại mất ròng 284 và 537 lượt đúng trong top 200. Ở V022 nhóm khó còn tìm được nguồn trong top 200 có chênh cosine ngoài nguồn chỉ 0,167 và 0,151. Dự đoán chênh này trên toàn mẫu tăng ít nhất 0,01 ở cả hai split, thêm trên 2 AP Ext‑1 và trên 1 ở Ext‑2 so V016. Nếu chỉ do biên độ, tráo cột attention hoặc khớp góc cũng đủ.
+
+Giữ Qproj. Từ P01 gọi d là thông điệp attention 12 không bias, u dùng trọng số đều trên cùng 49 value. A là trạng thái CLS vào block 12 cộng bias value đã chiếu và bias đầu ra. M(t)=MLP12(LN2(A+t)). B trả unit(L(d+M(d)−M(u))) với L là phép chiếu FP. Đối chứng Null thay d trong M bằng thông điệp tráo trọng số theo seed 42. Angle khớp góc theo Null. AllContent dùng M(0) thay M(u), AllMLP bỏ M(u). So CLS, FP, Q, P, CQ, CP, V016, QprojSR và QprojSham. Hai lần MLP trên một token mỗi photo, không tham số dò, CPU đọc 8 và chấm 2 luồng mỗi GPU. Khác P107 ở điểm đối chiếu u và đường không CLS. Không dùng dữ liệu seen hay chữ.
+
+Mẫu 24, 12 mỗi lớp, hai T4, đủ gallery. Giữ nếu đạt dự đoán, tăng ít nhất 2 Ext‑1 so các mốc mạnh, CI95 ghép lớp 10.000 seed 42 và bỏ lớp dương, vượt đối chứng, tăng ròng top 200 và sửa hơn phá AP ngoài nguồn. Kiểm tra nhóm theo bản vẽ khác sau chấm. Không đạt thì loại. TU khóa.

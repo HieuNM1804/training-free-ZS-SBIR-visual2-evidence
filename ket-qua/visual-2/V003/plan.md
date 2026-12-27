@@ -1,0 +1,3 @@
+# V003 · Tái lập toàn bộ đối chứng Sketchy
+
+Đăng ký trước lượt full ngày 27/12/2026. CLIP, FP, Qproj, P01, Psham, SR và IR đúng mã P120 trước khi mở kết quả hai split. Không can thiệp thêm. Mục tiêu xác minh SR 70,4133 trên Ext‑1 và đo riêng Ext‑2. Dự đoán chênh SR−Psham dưới 0,2 điểm ở Ext‑1, chưa rõ thứ tự Ext‑2. Bác ưu thế tin cậy nếu CI95 chứa 0. So từng truy vấn với P120 và hai pilot. Tách sửa, phá, hòa giữa CLIP và SR, top 200, chi phí. Bootstrap 10.000 lượt theo lớp seed 42. Giữ nguyên ảnh trùng và topk KD. Sai số điểm 1e−6, rtol 0, kiểm tra độc lập như V001. Bảy hàng đối chứng, mỗi hàng một cosine. Không tuyển phương pháp hay mở TU từ lượt này.

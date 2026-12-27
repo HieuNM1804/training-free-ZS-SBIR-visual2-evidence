@@ -1,0 +1,7 @@
+# V030 · Tương tác giữa cường độ và cổng QuickGELU khi kênh đổi dấu
+
+Khóa 2026-12-27T19:44:01.042899+07:00. [Hậu kiểm V022](../V029/within_source.csv) cho thấy 61,14 và 66,28% biến thiên AP trong lớp diễn ra giữa các bản vẽ cùng nguồn. P188 cho thấy hai MLP cuối khuếch đại chênh lệch. P190 cảnh báo cách chọn cặp. Dùng toàn bộ mẫu định trước. Giả thuyết là khi attention đổi dấu kích hoạt, cùng một thay đổi vừa đổi cổng vừa đổi cường độ, tạo một số hạng không âm gây nhiễu. Cũng có thể đây là cách CLIP nhận diện nét có ích.
+
+Giữ photo P01. Trên sketch lấy u, v là c_fc sau LN2 trước và sau cộng attention 11 tại 49 patch. G(x)=sigmoid(1,702x), J=(v−u)(G(v)−G(u)), T=J·1[uv<0]. Kiểm tra phân rã vG(v) thành uG(u)+(v−u)G(u)+u(G(v)−G(u))+J. Trừ T qua trọng số c_proj khỏi patch, giữ CLS, rồi đọc FP và Qproj. P144 thay cả cường độ tại block 10. P191 trừ chênh giữa hai cách lấy trung bình. Nguồn phân rã MLP thị giác Gandelsman et al. arXiv 2406.04341. Chưa tuyên bố mới. Không dò. Thêm LN và c_fc, c_proj cho 49 patch trên một sketch.
+
+Null tráo T theo vị trí, Angle khớp góc với B theo Null, SameSign trừ J−T, MeanOnly trừ trung bình T. Đo gốc, CQ, CP, B và Q/P theo FP. Mẫu 26 tách rời, 300 và 252 sketch, seed 42, gallery đủ. Giữ khi hơn V016, SR, Psham, QprojSR, QprojSham ít nhất 2 điểm Ext‑1 và trên 1 điểm Ext‑2, CI95 ghép 10.000 lần theo lớp và khi bỏ từng lớp dương. Cần thắng các đối chứng cơ chế, tăng ròng hơn một ảnh đúng ngoài nguồn mỗi sketch ở top 200, AP ngoài nguồn sửa hơn phá. Thiếu thì loại. TU khóa.

@@ -1,0 +1,19 @@
+cpus 4
+index, name, utilization.gpu [%], memory.used [MiB]
+0, Tesla T4, 0 %, 0 MiB
+1, Tesla T4, 0 %, 0 MiB
+
+1 6 ['check.json', 'index.json'] lt())
+    ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/visual2/V012/speed1/image/run.py", line 105, in commit
+    q=out/f'{j+1:05d}.npz';np.savez_compressed(q,**rec,comps=comps,modes=modes)
+                                                             ^^^^^
+NameError: name 'comps' is not defined
+
+2 6 ['check.json', 'index.json'] lt())
+    ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/visual2/V012/speed1/image/run.py", line 105, in commit
+    q=out/f'{j+1:05d}.npz';np.savez_compressed(q,**rec,comps=comps,modes=modes)
+                                                             ^^^^^
+NameError: name 'comps' is not defined
+

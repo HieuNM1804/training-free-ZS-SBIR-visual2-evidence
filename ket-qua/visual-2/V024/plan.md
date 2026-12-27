@@ -1,0 +1,5 @@
+# V024 · Giữ trung bình kênh sau SimAM
+
+Khóa 2026-12-27T18:15:12.884510+07:00. Toàn tập V022 có 3212 và 3047 sketch dưới 50 ở cả 15 cấu hình. V023 chỉ thay thứ tự đúng sai trên 10/552 sketch. Thử thay cách gán trọng số cho mọi patch ở đầu sketch, giữ photo P01. Nếu trung bình kênh ổn định đường đọc thì giữ nó giúp tăng AP ngoài nguồn và cải thiện nhóm khó. Giả thuyết ngược là độ tương phản gốc đã phù hợp.
+
+Yang và cộng sự, ICML 2021, SimAM, Hình 3. Với X sau conv1, d=(X−μ)², G=sigmoid(0,5+d/(4(Σd/48+0,0001))). Tính theo kênh trên 49 patch. B dùng XG−mean(XG)+μ trước khi thêm vị trí. SimAM dùng XG. MeanOnly chỉ cộng mean(XG)−μ. Null tráo G theo patch. Angle khớp góc từ V016. Không dò. Chi phí O(49×768) mỗi sketch ngoài các lần chạy đối chứng. Q/P so FP, CQ/CP so CLS. Cần B hơn V016, QprojSR, QprojSham và SR ít nhất 2 điểm Ext‑1, CI95 dương, bỏ lớp vẫn dương, bền trên Ext‑2, vượt bốn đối chứng, top 200 tăng và sửa hơn phá AP ngoài nguồn. Thiếu thì loại. Mẫu 21, 12 sketch mỗi lớp. Gallery đủ, bootstrap theo lớp 10000 lần seed 42. TU khóa.

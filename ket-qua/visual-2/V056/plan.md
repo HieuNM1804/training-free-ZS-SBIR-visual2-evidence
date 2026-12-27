@@ -1,0 +1,5 @@
+# V056 · So sánh trước và sau phép chiếu của V009
+
+Khóa 2026-12-28T01:28:19.049926+07:00. V055 làm giảm biên nhóm ảnh thường tìm thấy thêm 0,042 và 0,037. V009 giảm AP sau tái dựng. Xét liệu phần nằm ngoài không gian cột T có giữ thông tin hữu ích. Giải thích cạnh tranh là phi tuyến làm mất tín hiệu trước khi chiếu. Giữ T của V009, TᵀT=I, f=FP và u=ReLU(Tf)². B trả unit(u) gồm 3.072 chiều, Recon trả unit(Tᵀu), Tail trả unit(u−TTᵀu). Null đảo dấu theo hàng, Angle khớp góc theo Null, DirectQP và ReconQP đổi đầu vào thành Qproj và P01. Q, P, CQ, CP dùng ánh xạ tuyến tính đẳng cự cho phía không can thiệp. B cần một tích 3072×512 và bộ nhớ chỉ mục gấp sáu lần. Chưa xác lập tính mới.
+
+Lặp đúng mẫu 39 V052, 300 và 252 sketch với đủ gallery, seed 42. Không cộng cỡ mẫu. Dự đoán B hơn Recon ít nhất 2 điểm trên cả hai tập, CI95 bootstrap lớp 10.000 lần và bỏ từng lớp dương. Chỉ giữ cơ chế nếu thắng Null, Angle, V016, SR, Psham, QprojSR, QprojSham ít nhất 2 điểm Ext‑1 và trên 1 điểm Ext‑2 với CI và bỏ lớp dương, tăng ròng hơn 1 ảnh đúng ngoài nguồn mỗi truy vấn ở top 200, sửa hơn phá theo phần AP. TU khóa.

@@ -1,0 +1,3 @@
+# V026 · Luồng đọc photo
+
+Khóa lúc 2026-12-27T18:34:41.566287+07:00. V025 tốn 69,98 trên 116,65 giây ở Ext‑1 để lập chỉ mục. Kiểm tra giả thuyết 16 luồng đọc làm tăng tranh chấp CPU. Nếu chậm ở I/O, bớt luồng có thể phản tác dụng. Dùng floor(CPU khả dụng/2) trong [1,4] cho mỗi split thay 8. Duy trì hai GPU, batch photo 64, hai luồng chấm mỗi split, một sketch mỗi yêu cầu. Mọi hàng giống V025, cùng seed 42, 300 và 252 sketch. Chỉ thay cách cấp luồng ở evaluator lúc đọc gallery, sau khi kiểm tra cách ly. Giữ nếu thời gian lớn nhất sau kiểm tra giảm ít nhất 5%, thời gian lập chỉ mục lớn nhất giảm và mọi mảng ngoài thời gian, SHA điểm, RGB và cấu hình khớp. Không tính thêm mẫu. Không đổi cơ chế hoặc xem TU.

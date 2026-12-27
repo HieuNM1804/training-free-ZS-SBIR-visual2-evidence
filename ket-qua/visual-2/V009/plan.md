@@ -1,0 +1,5 @@
+# V009 · Cô lập phi tuyến trên khung Parseval
+
+V008 Linear kém FP 39,082 và 18,412 điểm. Giả thuyết là các hướng khuếch đại che lợi ích do đáp ứng dương của neuron có cùng nghĩa. Với D (3072×512) đúng hàng V008, T=D(DᵀD)^−1/2 cố định trước ảnh. B=unit(TᵀReLU(Tf)²) trên FP f. TᵀTf phải khớp f trong 2e−6. Null đảo dấu ngẫu nhiên các hàng T với seed 42, giữ nguyên Gram, Angle khớp góc theo Null. So Linear, V008, bảy mốc và bốn trạng thái. Phép Parseval đã biết (Hasannasab et al. 2020), khác P139 ở cơ sở neuron và tái dựng. Chưa khẳng định mới. Thêm một phân rã 512² trước index và hai tích 3072×512 mỗi ảnh.
+
+Pilot thứ tám, 12 mỗi lớp, RNG 42 sau V008, không trùng. Giữ nếu B hơn các mốc mạnh ≥2 Ext‑1 và dương khi bỏ lớp, tăng ở Ext‑2, thắng đối chứng, CI95 ghép theo lớp 10.000 lần dương, tăng nhóm dưới 50, sửa hơn phá ngoài nguồn và dương ròng top 200. Còn lại loại. Kiểm tra như V008, khóa TU.

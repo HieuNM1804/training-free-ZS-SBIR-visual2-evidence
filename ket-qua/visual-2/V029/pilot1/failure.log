@@ -1,0 +1,37 @@
+1 ['check.json', 'proof'] 0 le>
+    audit.run(root,lock,proof)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/visual2/V029/pilot1/image/audit/probe.py", line 41, in run
+    meta,rgb = e.index(w,[photos[i] for i in ix])
+               ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/visual2/V029/pilot1/image/experiments/one_sketch/evaluate.py", line 78, in index
+    worker.stdin.write(raw)
+    ~~~~~~~~~~~~~~~~~~^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+0.stderr File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/kaggle/working/visual2/V029/pilot1/split1/proof/code/experiments/one_sketch/paths.py", line 99, in encode
+    assert ((context*(angle-corrected)).sum(-1).abs()<2e-6).all()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+AssertionError
+
+2 ['check.json', 'proof'] 0 le>
+    audit.run(root,lock,proof)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/visual2/V029/pilot1/image/audit/probe.py", line 41, in run
+    meta,rgb = e.index(w,[photos[i] for i in ix])
+               ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/visual2/V029/pilot1/image/experiments/one_sketch/evaluate.py", line 78, in index
+    worker.stdin.write(raw)
+    ~~~~~~~~~~~~~~~~~~^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+0.stderr File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/kaggle/working/visual2/V029/pilot1/split2/proof/code/experiments/one_sketch/paths.py", line 99, in encode
+    assert ((context*(angle-corrected)).sum(-1).abs()<2e-6).all()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+AssertionError
+
+

@@ -1,0 +1,3 @@
+# V022 · Đo toàn tập đối chứng V016
+
+Khóa 2026-12-27T17:16:29.415056+07:00. Sáu lô không trùng cho thấy chênh V016 với SR là +0,510 và +0,610. Cả hai CI95 chứa 0. Dự đoán tăng dưới 2 điểm Ext‑1 và chênh so với SR có thể không bền. So sánh đủ 14.179 và 12.694 truy vấn. B là Qproj bên sketch và P01 bên photo của V016, không chỉnh mô hình hoặc evaluator. Hai GPU mỗi GPU hai luồng chấm, seed 42. Đo CLIP, Psham, SR và các đối chứng V016. Tính đảo biên, sửa phá, top 200, phần AP ngoài nguồn và hạng sâu cho B so với CLIP, SR, Psham và FP. Đối chiếu bảy mốc V003, từng ID đã có ở V016–V021 và SHA bảng điểm V016. Bootstrap theo lớp 10.000 lượt. Mốc sàng lọc ≥2 điểm so với đối chứng mạnh Ext‑1, CI95 dương và bền trên Ext‑2. Ngưỡng cuối vẫn 80/80. Không nhận novelty. TU khóa.

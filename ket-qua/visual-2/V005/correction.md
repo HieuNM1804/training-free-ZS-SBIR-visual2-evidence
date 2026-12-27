@@ -1,0 +1,1 @@
+Đính chính trước pilot. V004 Ext‑1 so SR sửa 35.227.245 và phá 59.883.386 cặp. Số 66,69 triệu trong plan.md sai. Giữ nguyên giả thuyết, mã và tiêu chí. Nguồn ../V004/pilot2/split1/pairs.csv.

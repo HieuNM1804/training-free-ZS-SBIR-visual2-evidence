@@ -1,0 +1,5 @@
+# V050 · Hai cập nhật MLP ngược chiều
+
+Khóa 2026-12-28T00:16:53.550123+07:00. V035 B10 tăng Ext‑2 2,316 nhưng giảm 2,747 Ext‑1. V049 ghi mất ròng 0,567 và 0,254 AP ngoài nguồn khi qua hạng 1.000. Giả thuyết MLP11 triệt nét MLP10 vừa ghi. Ngược lại phần này có thể giúp sửa lỗi. Mỗi patch sketch lấy e là hướng cập nhật MLP10 đã trừ trung bình kênh. Trừ min(0,e·MLP11)e khỏi trạng thái B11. CLS, Qproj và P01 giữ nguyên. Thêm một tích vô hướng mỗi patch. Null tráo patch, Angle cùng góc theo Null, Positive bỏ phần dương, Both bỏ cả hai. Chưa xác lập mới.
+
+Mẫu 38 seed 42, 300/252 sketch, gallery đủ. Giữ nếu cả hai tập có AP ngoài nguồn qua hạng 1.000 tăng ròng >0,5, biên nhóm đa số khó hơn Null >0,01, vào ròng top 200 ngoài nguồn >1 mỗi sketch, thắng đối chứng cơ chế, hơn V016, SR, Psham và hai Qproj mạnh ≥2 điểm Ext‑1 và >1 Ext‑2, CI95 ghép lớp 10.000 lần và bỏ từng lớp dương. TU khóa.

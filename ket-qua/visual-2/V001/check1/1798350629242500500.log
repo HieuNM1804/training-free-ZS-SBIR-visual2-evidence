@@ -1,0 +1,25 @@
+1 ['check.json', 'proof'] 0
+1850, 11851, 11884, 11946, 11959, 12097, 12128, 12147, 12210, 12245, 12284, 12285, 12360, 12363, 12374, 12416, 12448, 12522, 12542, 12612, 12617, 12629, 12767, 12885, 12925, 12937, 12962, 13002, 13018, 13040, 13096, 13119, 13125, 13196, 13298, 13350, 13369, 13379, 13452, 13568, 13620, 13649, 13726, 13798, 13898, 13900, 13921, 14027, 14060, 14074, 14093, 14104, 14161], 'denied': ['connect', 'bind', 'listen', 'sendto', 'sendmsg', 'sendmmsg', 'ptrace', 'process_vm_readv', 'process_vm_writev', 'pidfd_getfd', 'io_uring_setup', 'open_by_handle_at'], 'torch': '2.11.0+cu130', 'numpy': '2.1.3', 'ids_sha': ['29a43dcf5f73b526c875d793e8d761fe9177a87569c4e56ba862c08c39825b7e', '2ceb483d56e3367320ce7c4df566fa72fc73595c260dd4e963d4ef4f7b175b12'], 'config': '6ef7b715d511f6617ae08b1daa863718112f753f5ac61e55662e022441533b6f'}
+
+2 ['check.json', 'proof'] 0
+                              ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "/kaggle/working/visual2/V001/check1/image/audit/launch.py", line 69, in launch
+    proof = json.loads(w.stdout.readline())
+  File "/usr/lib/python3.13/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+0.stderr ~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/cuda/__init__.py", line 478, in _lazy_init
+    torch._C._cuda_init()
+    ~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 304: OS call failed or operation not supported on this OS
+

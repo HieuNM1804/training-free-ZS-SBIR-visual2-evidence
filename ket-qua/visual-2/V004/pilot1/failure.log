@@ -1,0 +1,36 @@
+12628], 'denied': ['AF_INET', 'AF_INET6'], 'torch': '2.11.0+cu130', 'numpy': '2.1.3', 'ids_sha': ['4121b063536b15de769a78833bcfda71c7c42f2cd0438125c8a0ed2cffac457e', 'c3efb0634fb6a0072690a01ba06952c855873a941a74c6299193ccb69f4822c6'], 'config': 'ed2f728e9b90233b34de90523e8c01cdf1c9240429729dee25b1d8a5cc591e92'}
+audit ok
+Traceback (most recent call last):
+  File "/kaggle/working/visual2/V004/pilot1/image/run.py", line 67, in <module>
+    ready,gh=e.index(w,photos)
+             ~~~~~~~^^^^^^^^^^
+  File "/kaggle/working/visual2/V004/pilot1/image/experiments/one_sketch/evaluate.py", line 78, in index
+    worker.stdin.write(raw)
+    ~~~~~~~~~~~~~~~~~~^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+kwargs)
+  File "/kaggle/working/visual2/V004/pilot1/split2/code/experiments/one_sketch/worker.py", line 98, in main
+    index=Index(model,n)
+  File "/kaggle/working/visual2/V004/pilot1/split2/code/experiments/one_sketch/worker.py", line 56, in __init__
+    chunks.append(self.photos(self.rgb(raw))[:n])
+                  ~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/kaggle/working/visual2/V004/pilot1/split2/code/experiments/one_sketch/worker.py", line 72, in photos
+    return self.encode(x)
+           ~~~~~~~~~~~^^^
+  File "/kaggle/working/visual2/V004/pilot1/split2/code/experiments/one_sketch/worker.py", line 63, in encode
+    return encode(self.visual,(rgb-self.mean)/self.std,self.perm)
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/kaggle/working/visual2/V004/pilot1/split2/code/experiments/one_sketch/paths.py", line 96, in encode
+    angle=swap(corrected,null)
+  File "/kaggle/working/visual2/V004/pilot1/split2/code/experiments/one_sketch/paths.py", line 79, in swap
+    assert ((base*(y-target)).sum(-1).abs()<2e-6).all()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+AssertionError
+
+{
+  "sha": "893861bfc84760d24af810487f88f3d135a98f125546237215f3b511dfb61187",
+  "n": 300,
+  "seconds": 117.09834120600044
+}

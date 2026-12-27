@@ -1,0 +1,5 @@
+# V053 · Lỗi sâu lặp theo sketch hay photo
+
+Khóa 2026-12-28T00:43:28.255261+07:00. V051 chưa tách riêng từng photo. Hậu kiểm V048 đã đo, không đổi điểm hay dùng GPU. Trong từng lớp lập bảng 12 sketch × photo đúng V016, bỏ toàn bộ photo nguồn của 12 sketch để hai chiều cùng tập. Hạng r và thứ tự trong ảnh đúng j vẫn theo bảng đầy đủ. Dùng Y = 1[r>1000](r−j)/r. Chia Y cho số ảnh đúng ban đầu R để lấy khối lượng mất AP toàn bảng. Đối chiếu biến nhị phân r>1000 và có mặt ở top 200 KD. Không áp công thức cho AP@200.
+
+Ước lượng phần biến thiên gắn với sketch bằng phương sai các trung bình hàng trừ MS dư chia số cột. Tương tự với photo. Mẫu số là tổng hai thành phần và MS dư. Không chặn ước lượng âm. So tỷ lệ theo tổng qua lớp. Dự đoán sketch cao hơn photo trên 10 điểm phần trăm ở cả hai tập, CI95 ghép lớp 10.000 lần seed 42 và bỏ từng lớp đều dương. Nếu không, không chọn riêng phía sketch trên căn cứ này. Kiểm tra lại khi mỗi nguồn chỉ giữ một sketch đầu theo ID và khi giữ cả photo nguồn. Chỉ là mô tả từ dữ liệu phát triển, không đưa thống kê vào encoder. TU khóa.

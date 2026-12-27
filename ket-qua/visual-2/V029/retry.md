@@ -1,0 +1,1 @@
+Cả hai lượt kiểm tra [pilot1](pilot1/failure.log) dừng ở phép dựng Angle, chưa có điểm. [Gói đầu](pilot1/code.tgz) được giữ nguyên. Lượt pilot2 chỉ chuẩn hóa lại ba vector và dựng Angle bằng float64 trước khi trả về float32. Kiểm tra sai lệch dưới 2e−6 giữ nguyên. Giữ nguyên kế hoạch, mẫu, B và các mốc. Trình tải dừng sớm nếu phát hiện traceback.

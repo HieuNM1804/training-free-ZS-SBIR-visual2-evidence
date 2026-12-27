@@ -1,0 +1,5 @@
+# V048 · Khả năng tìm lại ảnh đúng bị xếp sâu
+
+Khóa 2026-12-27T23:57:56.373518+07:00. V046 cho thấy bỏ mọi ảnh sai đầu 200 hạng chỉ tăng 2,730 điểm V016 Ext‑1. V047 không cải thiện bền phần sau 1.000. Hỏi liệu các cách đọc có sẵn có đưa được những ảnh bị bỏ lỡ lên cao. Lặp đúng mẫu V045, 300 và 252 sketch, đủ gallery. Giữ nguyên encoder, đối chiếu mọi mảng cũ trừ thời gian. Thêm ID ảnh đúng và hạng KD của V016 vào evaluator sau khi chốt điểm. Chi phí thêm 4 byte mỗi vị trí dương. Hai T4, giữ seed 42. Khóa TU.
+
+Đặt D là tập ảnh đúng ngoài nguồn sau hạng 1.000 V016. Đo tỷ lệ khối lượng mất AP toàn bảng trong D mà ít nhất một trong 22 cách đọc khác tìm thấy ở top 200. Trọng số (r−j)/(Rr) với j là thứ tự đúng. Đối chứng nhóm 201–1.000, tách CLIP, hai Qproj và các cách đọc khác. Tách thêm ảnh nguồn. Nếu cận trên CI95 dưới 25% ở cả hai tập thì loại giả thuyết các cách đọc sẵn có tìm lại phần lớn lỗi sâu. Bootstrap ghép lớp 10.000 lần, bỏ từng lớp, tỷ lệ trên tổng khối lượng. Chỉ hậu kiểm bằng nhãn, không ghép hạng hay đổi điểm. Không dùng phép phân rã này cho AP@200.

@@ -1,0 +1,4 @@
+from pathlib import Path
+import os,subprocess as sp,json,shutil
+smi=lambda q:sp.check_output(['nvidia-smi',q,'--format=csv,noheader,nounits'],text=True).strip() if shutil.which('nvidia-smi') else 'none'
+print(json.dumps(dict(kaggle=Path('/kaggle/working').is_dir(),offline_flag=os.getenv('KAGGLE_INTERNET_ENABLED'),kind=os.getenv('KAGGLE_KERNEL_RUN_TYPE'),gpu=smi('--query-gpu=name,memory.used,memory.free,utilization.gpu'),gpu_jobs=len(smi('--query-compute-apps=pid').splitlines()),resources=[str(x) for x in Path('/kaggle/input').glob('**/*') if x.name.lower() in ('sketchy','clipvit32','vit-b-32.pt','kd-sbir')][:10] if False else [str(p) for p in Path('/kaggle/input').glob('*/*/*') if 'sketch' in p.name.lower() or 'clip' in p.name.lower() or 'sbir' in p.name.lower()],target_exists=Path('/kaggle/working/visual2/V001').exists())))

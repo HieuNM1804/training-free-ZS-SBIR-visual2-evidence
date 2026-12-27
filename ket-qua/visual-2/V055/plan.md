@@ -1,0 +1,5 @@
+# V055 · Đóng góp của nơ-ron MLP cuối trên photo
+
+Khóa 2026-12-28T01:13:04.755261+07:00. V054 ghi lợi thế biên 0,148 khi đúng lớp. V008 và V009 dùng hướng ghi MLP11. V055 đo kích hoạt thật của MLP12 trên residual r trước phép chiếu P01, giữ Qproj cho sketch. Với L là phép chiếu FP tuyến tính, w_j là cột ghi, h_j là kích hoạt QuickGELU, trả unit(L(r + Σ h_j w_j)) trên các j có h_j〈Lw_j,P01〉>0. Giả thuyết nơ-ron cùng hướng tăng tín hiệu lớp. Đối thuyết là ghi chọn lọc làm mất tín hiệu phân biệt. Thêm một MLP và một tích với ma trận ghi. Null dịch vòng mặt nạ, Angle theo Null cùng góc, Reverse dùng phần còn lại, AllWrites dùng mọi nơ-ron. So Q, P, CQ, CP và mốc cũ. Chưa xác lập mới.
+
+Dùng lại đúng mẫu 39 V052, seed 42, 300/252 sketch, đủ gallery. Không cộng cỡ mẫu. Giữ nếu cả hai tập biên đúng ngoài nguồn hơn Null >0,01, tăng ròng top 200 ngoài nguồn >1 mỗi sketch, sửa hơn phá theo khối lượng AP, thắng đối chứng cơ chế, hơn V016, SR, Psham, QprojSR và QprojSham ≥2 điểm Ext‑1 và >1 Ext‑2, CI95 ghép lớp 10.000 lần và bỏ từng lớp dương. TU khóa.

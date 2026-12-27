@@ -1,0 +1,7 @@
+# V047 · Mỗi patch đọc lại chính nó trước MLP10
+
+Khóa 2026-12-27T23:48:32.337927+07:00. V046 cho thấy chuyển ảnh sai top 200 xuống cuối chỉ bù 2,705 điểm QprojSR Ext‑1. Nếu chi tiết nét được ghi lặp qua cả đường cộng lẫn đường chéo attention, ảnh cùng lớp khác bố cục có thể tụt sâu. Giải thích cạnh tranh là các nét này cần cho nhận diện. V043 can thiệp value CLS, V021 dùng tính đối ứng block 9 trong phép đọc. P122 xét CLS tự đọc ở block 12. Chưa xác lập tính mới.
+
+Giữ P01, Qproj, CLS và đường cộng. Với từng patch i và head ở block 10 sketch, g=Aii, o là trung bình value 48 patch còn lại theo softmax loại CLS và i. Trừ Dᵢ=O[g(vᵢ−oᵢ)] trước LN2 của MLP10. Giữ khối lượng attention CLS. Chi phí tính lại QK, lấy trung bình và chiếu, không thêm tham số. Null hoán vị hàng D, Angle khớp góc theo Null, SkipOnly chỉ đổi đường cộng, Both đổi cả hai. Dùng FP, CLIP, CQ/CP, Q/P, bảy mốc và các đối chứng V022.
+
+Mẫu 36 tách rời 300/252, gallery đủ, seed 42. Dự đoán tăng phần AP của ảnh đúng ngoài nguồn đều sau hạng 1.000 và biên nhóm đa số khó so Null >0,01 trên cả hai tập. Đo hạng bằng AP toàn bảng sau chấm, điểm chính Ext‑2 là mAP@200. Giữ nếu đúng dự đoán, thắng đối chứng cơ chế, hơn V016, QprojSR, QprojSham, SR, Psham ≥2 điểm Ext‑1 và >1 Ext‑2, CI95 ghép 10.000 lần theo lớp và bỏ từng lớp dương, tăng ròng hơn một ảnh đúng ngoài nguồn mỗi sketch ở top 200 và AP ngoài nguồn sửa hơn phá. Thiếu thì loại. TU vẫn khóa.

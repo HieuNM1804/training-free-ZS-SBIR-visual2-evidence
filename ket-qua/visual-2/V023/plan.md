@@ -1,0 +1,5 @@
+# V023 · Tách nội dung và trọng số của patch bất thường
+
+Khóa 2026-12-27T18:03:15.588525+07:00. V022 có 3212 và 3047 sketch dưới 50 ở cả 15 hàng. Kiểm tra mất tín hiệu lớp khi CLS hút attention về một patch. Jin và cộng sự, Feature Purification Matters, ICCV 2025, tr. 20294–20295. Chỉ mượn quy tắc SOM ở block 11 trên sketch. Với A trung bình head, cờ i nếu A[CLS,i]>A[i,i]. T thay vùng có cờ bằng trung bình các láng giềng không cờ trong 3×3, nếu trống giữ nguyên. B dùng value TV thay V, giữ key và Qproj, photo P01. Joint thay cả đặc trưng trước LN, Key thay key, Null tráo cờ, Angle khớp góc từ V016. Đo Q/P, CQ/CP và B trên hai nhánh photo SR, Psham. Chi phí một phép QK và nhân T với 49 value. Không dò.
+
+Đối thuyết là patch này giữ tín hiệu lớp. Cần hơn V016, QprojSR, QprojSham và SR ≥2 điểm Ext‑1, CI95 dương, bỏ từng lớp vẫn tăng, bền Ext‑2, hơn từng đối chứng, tăng ròng top 200, sửa hơn phá khối lượng AP ngoài nguồn. Thiếu thì loại. Mẫu thứ 20, 12 sketch mỗi lớp. Giữ gallery đủ. Seed 42, bootstrap 10000 lần theo lớp. TU khóa.

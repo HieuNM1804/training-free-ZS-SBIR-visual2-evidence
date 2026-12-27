@@ -1,0 +1,835 @@
+﻿ref,HEAD,subject,same_commit_as_refs
+baseline/clip-text601-k4-beta1,3a1cdaddad20a87e5b97dabb7e2b944ae0293ee7,Add fixed CLIP text601 k4 baseline with verified Kaggle replay,0
+baseline/clip-text601-k8-sum,de6f089f3ec4675ea9fd22b7120501024bdf587a,Select fixed text601 k8 unweighted sum baseline with full replay,0
+main,47770b2b9f8010c5dc86d0793f6c594c31f7090a,Record a separate Git branch for each research method,0
+research/adjacent-attention-order,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/affine-invariance,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/affine-invariant-write,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/affine-prompt-residual,0a2dfdf77759b595f92e6b2b7abd1fd891a20155,Archive research code and evaluation results for affine-prompt-residual,0
+research/affine-query-origin,ba096a51741b04ab02b3d6acb0803b4ae7e0c307,Archive negative affine-query-origin intervention with domain and gauge controls,0
+research/affine-temperature-cause,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/aligned-patch-readout,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/ambiguous-set-channel,0e3cc5c0399884f0f55cfd0302b3627df7b30642,Archive research code and evaluation results for ambiguous-set-channel,0
+research/angular-categorical-read,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/antialias-order,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/article-slot-support,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/attainable-head-values,775357bbcf24cb633ce84edb8536a857e8575b7e,Archive research code and evaluation results for attainable-head-values,0
+research/attainable-text-reading,f5fb80fc39f98e6b2fb06178a85d6418a1d04fe5,Validate angular costs with a separate nonnegative least-squares solver,0
+research/attention-conditioned-write,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/attention-contrast-sbir,4e55b63fa5c9a8b039dd4b99ecf6c3f110899a2f,Archive research code and evaluation results for attention-contrast-sbir,0
+research/attention-displacement,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/attention-odds,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/attention-ordinal-reassignment,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/attention-perturb,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/attention-preserving-detail,6376a6061c840a2eb6c6d14bb1e49fc5169c45b4,Record the full-gallery detail intervention screen and the unconstrained control,0
+research/attention-specific-reflection,4f58bfbdacf8ed14b6842247625430d292484625,Verify transfer of shared patch attention and isolate the uniform component at equal displacement,0
+research/attention-value-independence,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/attention-write-or-control,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/axis-burden-audit,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/b1-fixed-risk-transfer,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/b1-foil-subspace,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/b1-independent-vocabulary-audit,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/b1-inverse-role,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/b1-name-channel,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/b1-name-trajectories,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/b1-paired-name-access,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/b1-paired-utility,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/b1-penultimate-write,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/b1-risk-weighted-witness,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/b1-role-interference,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/b1-single-name-explanation,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/b1-swap-information,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/baseline1-image-image-ablations,087014db368c721c29c4445153ae55028fabbfbb,Replay the prescribed prompt protocol with matched controls and paired uncertainty,0
+research/basic-isolated-channels,e898c63242d483272754078e1b20c12141fae23d,Freeze projected fusion control after two paired Sketchy channel pilots,0
+research/bayesian-partition-control,167f30b1ff0207bb6ee70a713e0263775d3b23bd,Reject degenerate Bayesian partition control with algebraic explanation,0
+research/beta30-text-recovery,47c4385a3b07699540b755da2481f70dd7bb65b3,Archive research code and evaluation results for beta30-text-recovery,0
+research/bilateral-word-censoring,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/bipartite-closure-control,b11121f27b62cd9207a066a2333fc5a8ad0b865f,Reject bipartite closure control after verified three-benchmark pilot,0
+research/blank-cell-location,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/blind-ordinal-transfer,3ce413deca5975f84953693a5474233f7be5efa4,Archive research code and evaluation results for blind-ordinal-transfer,0
+research/blind-relative-anchors,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/branch-conditioned-query-readout,05fd611ef4774e9563e43869775e2032ba7ffc73,Archive research code and evaluation results for branch-conditioned-query-readout,0
+research/broadcast-sources,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/calibrated-concept-retrieval,b4554fd2f5516dd14a17c9ca684d7de3f38830af,"Publish measured concept-selection scores, controls and Sketchy lock",0
+research/calip-sbir-control,7b5f3cc5d81e4f08a5c08e1a390a3cd98d287bf5,Summarize verified prior-art controls and remaining contribution requirements,0
+research/candidate-style-counterfactual,9ccad56a0d5a0a4fb7dab1bfcde14a6b0d24deb0,Archive locked Colab results and per-query evaluation for candidate-style-counterfactual,0
+research/candidate-withheld-gallery-closure,cb11ceba20bed079afb113732b890ea2a82240fd,Archive candidate-withheld cycle results and cycle-convexity comparison,0
+research/canvas-response-diagnosis,c1f3333813c57762619dc790ffde945c61111767,Verify exact canvas-reference propagation identity before retrieval trials,0
+research/categorical-concept-control,142dca74ff2b7f3841fb9bc360eb72f462f556c6,Record CLIP research checkpoint and limits of recent prior-art controls,0
+research/category-conditional-evidence,8abdf31649f3a0f09aeedbe5d5536b8c703e1b2b,Archive full category oracle and actual ranking error counts,0
+research/causal-name-state,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/causal-noun-context,014999810eb5daef6ae3ae697818a71c65d9190d,Archive research code and evaluation results for causal-noun-context,0
+research/causal-response-identification,2eadba825095b8a1c3118e6f535b2340e59d8faf,Archive research code and evaluation results for causal-response-identification,0
+research/centered-mlp-response,f7a3a3e13710cbcad754a5cceab26265307fe881,Separate fixed seen-photo displacement from per-image MLP response at matched angle,0
+research/centered-query-controls,235b260f2f3a1d0c3feb335c78ea82679542e3ba,Disentangle direction and contraction with equal-angle and fixed-radius controls,0
+research/certified-text-reading,4a7a10ce9dca63b688af4cbba95bbe039834c7e7,Transfer an RGB noun only when a shared admissible angular radius exists,0
+research/chils-sbir-control,7ad7376fb7713bc404e5eb4a45b708d0d3fd7394,Evaluate CHiLS hierarchy with temperature and assignment controls,0
+research/chroma-rival,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/circuit-null-calibration,6d7e7284c95cf28c8ff2fb9b5219307aa8e02730,Archive research code and evaluation results for circuit-null-calibration,0
+research/clip-layer-evidence,723a79ff5f213155e2a8b11009ae0bbb2da077cd,Preregister causal final-block controls with fixed baseline and posterior readouts,0
+research/clip-retrieval-diagnosis,97a8a4b887a8deadc24ba0c7ea98706519a539b9,Record L4 ranking-error probes for both Sketchy splits,0
+research/common-ranking-bound,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/compact-calibrated,8dd4959a90fd25079aa1e66830de64016ed5a381,Record a separate Git branch for each research method,0
+research/compact-retrieval,2afae9f904c17043ce34e23227b4af18fe63d57a,Benchmark distinct training-free recipes with at most three paper mechanisms,0
+research/complementary-concept-witness,0942c6d77712e7660aa5658e340251202ed5c0ea,Clarify the scope of lexical diversification controls,0
+research/concept-causal-dependence,654862245f5d037342a1df07249db2455213427e,Archive research code and evaluation results for concept-causal-dependence,0
+research/concept-sufficiency-restoration,9db985523401d960700a9d9ff81975f99b6ba642,Reject concept sufficiency restoration after controlled frozen CLIP pilot,0
+research/concept-translation-retrieval,2b9765067c7bef3509b6c01f434051413b8ba414,Add Colab QuickDraw evaluation for concept translation,0
+research/conditional-concept-agreement,c868a2fa90ff4c75762d807f8ecaed62d8254090,Archive full Colab agreement interventions and paired retrieval diagnostics,0
+research/conditional-contrast-geometry,6c2b2310a69ca2856bd0da79b35d4efa1bfbd20c,Audit projection and permutation controls without changing cross-image coordinates,0
+research/conditional-foreground-evidence,aae245623768d3cf7d40cff0c2dc6cbbc679a00f,Document role likelihood calibration failure on held photographs and sketch rankings,0
+research/conditional-head-support,69b5aac6d62f557ba909e813fb20377ab7470afc,Measure information retained by assigning spatial word support to frozen attention heads,0
+research/conditional-inflow,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/conditional-name-residual,11fda4b5fc701984234d4c764d7dba582d673a95,Quantify shared-class uncertainty and single-class sensitivity at frozen rankings,0
+research/conditional-noun-concentration,2017123e93571c12cc51d908ad123b08d2e3e2ee,Explain the directional word effect with matched opponents and trace its rank costs,0
+research/conditional-pair-recovery,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/conditional-patch-context,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/conditional-patch-memory,d305b06596c45c37b4204f9e2e0c53c8353001ec,Archive conditional memory and text head diagnostics; record 21 goal groups,0
+research/conditional-patch-moment,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/conditional-patch-rank-transport,4a74a9389946a0a02329ca3d7d93f15c1b71ca2b,Archive conditional rank transport and distinguish preservation of order from recovery of content,0
+research/conditional-patch-response,6e6d5bc05c2d13656b31c9aaf58e7bdfaea5c2af,Audit per-image attention intervention and separate the exploratory withheld control,0
+research/conditional-photo-offset,8272d69c13ee1e7c4903d278e9e908af80439a14,Reconcile both offset pilots and reject the transfer gate despite better reference calibration,0
+research/conditional-semantic-index,cf4cb1039f9928496676705a3051d5ea6ca72c4f,Publish the fixed domain-blind conditional-mean transfer controls,0
+research/conditional-spatial-axis,6e37764f29fe4c01421546a4e38ec95fb9ee4218,Report the failed axis and vote pilots and explain the surviving spatial permutation mean,0
+research/conditional-sphere-completion,914da129f914eb8dfed45cffb8bb0dca4178856e,Restore the matched full-unseen conditional completion results and four-point comparison,0
+research/conditional-view-affinity,b96779e81b894c5c48a24c0bc019830fac5a222f,Use neighborhood agreement for conditional two-view graph fusion,0
+research/conditional-word-persistence,8149749e4565ac133c1127fe770823514f24009e,Publish full lexical persistence results with identity- and mass-matched controls,0
+research/conditional-zoom-innovation,39e92d4537ce506ddf853f3337976cc0a37256b0,Document contrastive zoom evidence against the pairing placebo on actual retrieval errors,0
+research/constrained-word-order,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/content-free-readout,1520d511d3609690244e8d53f74fbb4b20310f41,Archive layout mediation and reject content-free CLS readout after three-split diagnostics,0
+research/content-free-response,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/content-multiplicity,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/context-excluded-decoding,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/context-neighbor-witness,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/continuity-diagnostic,8a29a1ae390dc65ca4defc3f893f52f81e1853b8,Archive natural continuity diagnostic and adopt baseline compression focus,0
+research/contour-graph-index,32cd050281bba50b5ea43bc9bf52b4bf7c6c7689,Test restarted gallery smoothing on the contour retrieval graph,0
+research/contour-occupancy,0106b6e8e2dbd2ca14017c47e91db86bd28827d3,Archive research code and evaluation results for contour-occupancy,0
+research/contour-query-expansion,b43dc721ab350ad436fc3d629706e13a13c35293,Probe feedback gains and neighborhood-weighted query edges,0
+research/contour-side,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/contrast-lexical-support,13425df961200ba9d242fb314128e42f6b43a9b4,Verify the lexical support bounds and retain the failed pilot,0
+research/contrast-query-constraint,d7ac439cff432093fddb44b2053adc3f7fd03de5,Verify four-way effects and report the mean shift against the individual remainder,0
+research/contrastive-gallery-design,3fb971f80b5df36c0e5616dc4482a416a6c11ae8,Report the separation between predicting CLIP preferences and retrieving the category,0
+research/contribution-readout-control,26aaf5ff268413f063946f1137e1b785114ab364,Summarize verified negative controls and exclude gradient based prior art,0
+research/controlled-vocabulary,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/correlated-lexical-choice,ab57f576d5827279c97e11818ffe09475e61295f,Archive lexical multiplicity interventions and paired KD results,0
+research/correlated-view-errors,24bd8f07e8a15f384e1e2d849fd97fc2f6a64a85,Run the next Sketchy experiments on Colab,0
+research/counterfactual-attention-compatibility,81eea07eaf8fc875cf1bd0c1b40af3c507d7ea18,"Publish L4 attention pilot, original evaluator replay and simpler CLS-distance falsification",0
+research/counterfactual-concept-probing,6a39d6e1b2fc21e861dfd360d268cb1684331b20,Reject concept probing construction and record imperfect semantic lifting,0
+research/counterfactual-naming,f361d7ca4bac8d7b3d676a16c43dc0e8262ea965,Archive paired naming and fixed-marginal entropy controls on all unseen splits,0
+research/counterfactual-patch-witness,82f38dc41bde459f0c24eb07cccc864d007e3a4d,Archive full counterfactual-patch-witness trials and paired KD measurements,0
+research/counterfactual-text-contrast,6bf183a86533ff1d4607b227694ef65ec6e6732b,Archive original-evaluator full counterfactual retrieval and paired tests,0
+research/coupled-tree-inference-control,aa91f70ff14c9ed4151c439c5d1773c56e1c14ac,Verify coupled tree inference and isolate ranking-rule confound,0
+research/cross-class-distractor-audit,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/cross-domain-fragment-likelihood,c37404f28578c03476666f26404ed7ac4589d640,Preserve checked T4 word-interaction pilot and simpler fragment controls,0
+research/cross-domain-merge-diagnosis,f439aff24bbc9e7b18fb9f91969f0adc3a6f2f30,Preserve verified research checkpoint and updated two-method objective,0
+research/cross-language-relevance,7bce0423b5210802bf6c105459e6febd314ab3dd,Add Colab QuickDraw evaluation for cross-language relevance,0
+research/cross-photo-precision,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/cross-photo-word-audit,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/cross-prompt-coarsening,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/cross-query-competition,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/cross-view-lexical-evidence,0838638e0ff7bfe489246d5ecfa9656c6224bc2e,Archive research code and evaluation results for cross-view-lexical-evidence,0
+research/cross-view-region-verification,824f97909e3561cd0311458ef656d69022bb0a89,Archive locked Colab results and per-query evaluation for cross-view-region-verification,0
+research/crossed-class-distances,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/crossed-spectral-evidence,ee93685053bbdaad07239e52be33164671fdb625,Archive full crossed-spectral-evidence trials and paired KD measurements,0
+research/cyclic-description-verification,9217169845c7fd2fdcaa5738437e6fcd6a1656a6,Archive cyclic description tests against their unary and transitive counterparts,0
+research/dclip-description-control,6a603c3addb890d9b2fcd8995da407d33a04bbea,Verify fixed DCLIP description control and document negative evidence,0
+research/decision-preservation-audit,051d2092a80999e0e8f7ff1cb9ef082e455ba446,Archive decision preservation audit and bound its observed retrieval headroom,0
+research/dense-concept-graph-fusion,c88a61fe4bc1a7ef4f4f52ce546bcac091a5a2e4,Index Open Images concepts from ClearCLIP gallery patches,0
+research/dense-object-readout,e9c815c7bdae3d6cd355b55c07cd10ff725b88e1,Archive research code and evaluation results for dense-object-readout,0
+research/density-repair,b19c48f09dfa95f1693bd991e679658c7e3c17e6,Archive density repair rejection with independent LOF and exact retrieval replay,0
+research/depiction-cross-moments,2f7986b2f50b1088e194e174489e9606d6ad8488,Archive research code and evaluation results for depiction-cross-moments,0
+research/depiction-noise-posterior,2d60ed27e060570bc44d79b5e17ef0f1b2abaebc,Archive locked Colab results and per-query evaluation for depiction-noise-posterior,0
+research/depiction-order-substitution,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/depiction-posterior-bounds,e3b79a7e2d09fd72c44dafbdd465c370dca08ac7,Archive posterior-bound pilot with equal-KL and single-prompt controls,0
+research/depiction-role-prior,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/depiction-state-flow,6fc2604214427ecfd0427259d57e688a02fde92e,Archive paired unseen results and stop after collapse of the query representations,0
+research/depiction-token-paths,4acb0ec8676ef40604812a7501b00ea5785c5bb4,Publish official per-sketch scores and transfer for causal noun substitutions,0
+research/depiction-uncertainty,956ec0b4d7876713f998df89f46acc1e11007b23,Archive research code and evaluation results for depiction-uncertainty,0
+research/depth-asymmetry-controls,055d7a1180814dc9d1c67298459d6fe1861048fd,Audit independent depth controls and the contribution of one normalization scalar per patch,0
+research/depth-attribution,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/depth-evidence,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/depth-key-value,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/description-choice-blocks,22ce380217fe06acdbb047673f10928c9f92e9f4,Publish full official nomination ceilings and paired block controls,0
+research/description-gallery-transfer,700dd1e9c55c4678c73e366eee3f25e67785d1f7,Publish full-unseen certificates for one-rival repairs and conditional cross-domain confusions,0
+research/dictionary-partition-factorial,85f97dceb534c95808b41ae34e8042111d372837,Test public vocabulary interaction with fixed semantic partitions,0
+research/direct-patch-correspondence,739f865e811aefc7a0a1cc0c61c294fd9d1bd067,Archive research code and evaluation results for direct-patch-correspondence,0
+research/direct-visual-errors,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/directional-concept-coverage,6470b6dc3471722f4ee11a95989e029912a718be,Measure recovery of absent photo concepts across matched redraws,0
+research/directional-sketch-law,6b0dbc26239cda09eb28e9af2789907fdb94518c,Verify directional score equivalence and report the rejected angular law after quadrature checks,0
+research/discrete-description-search,ae0a47a11496a462d47bdc92a25556333877cb6e,Document restoration and description-search findings with uncertainty scope limits,0
+research/disjoint-support,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/displacement-internal-ablation,512125c3d707e49b66f73b6a32214a6b8bc56c95,Archive matched full-unseen internal ablations on Colab T4,0
+research/distinct-b1-witness,7501d69f222b4974d6ed76d5023296d31f580e5b,Archive research code and evaluation results for distinct-b1-witness,0
+research/distinct-latent-events,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/distinct-lexical-evidence,2d093c5ab06611deda7b71d7b9fd5fe4bc82d602,Archive the full paired-view distinct-word ablation and error analysis,0
+research/distinct-photo-support,e3bbe3cfdb7bc04e071ff2321752f2d09eb1b29b,Archive research code and evaluation results for distinct-photo-support,0
+research/domain-agnostic-word-feedback,2d6cbd9143314cde0b92b9de27c36c18049378f0,Report domain-neutral controls and exhaustive public API deletion checks,0
+research/domain-circuit-null,842a9c0d9548ca7c1da43c043003d55edc327d45,Archive research code and evaluation results for domain-circuit-null,0
+research/domain-group-identifiability,2335a8b35eb844aa948d0b053ec9d9fccca20802,Verify oracle-partition cross-domain identification and information boundary,0
+research/dominant-value-mediation,52e7bfc4409a9cb0544d57b058c679c4f1f2872e,Reject dominant-token value removal with causal replay checks,0
+research/drawing-size-crossover,bcbe071b65623916b070a706a160514f75145db3,Document display-size sensitivity on both complete Sketchy splits,0
+research/dual-role-moments,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/dualprompt-sbir-control,6886c2ce8f156abc1212669b80f227c7f65682b0,Evaluate low-novelty DualPrompt context control on complete Sketchy splits,0
+research/early-write-ablation,2156a40675f46b90d55962282aed41f96912cdf7,"Verify the locked 75.619 mean, full transfer replay and matched baseline gains including complete misses",0
+research/embedding-fisher-geometry,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/empty-patch-context,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/encoder-neighborhood-audit,5d8efcdd1d85496d42f913c4f5d364a6ebec1531,Audit local purity and conditional errors of frozen DINOv2,0
+research/endpoint-rotation-average,a1ce11fb1b6a56f944847b93342905c171579843,"Verify all crossed pair panels, redraws and donor controls against the invariant moments",0
+research/equal-semantic-information,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/exact-concept-probing,07aa4fc48dfb8d553ff6d29b703b940809ba6be0,Record nearby prior art and limits after rejecting concept probing,0
+research/exchangeable-concept-observations,6e39e604467ce1a2d79e12c910c0669f2f3082b3,Report full unseen matched-view evidence and stop after the negative result,0
+research/exchangeable-referents,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/exclusive-event-reader,c4cc712913cb3078f47a95a94454c584c3e9b4ff,Archive both complete Sketchy rival diagnostics on Colab L4,0
+research/exclusive-evidence,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/ext1-visual-error-audit,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/extrinsic-cls-write,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/ffn-output-null,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/fiber-key-retrieval,b115463adf9f892be8d416cf0c9dee5d9c09507d,Test reversing frozen MLP memory on the constrained sphere,0
+research/final-value-closure,c63c5992dea28bba69d2b1fc46f6bc89c22a534c,Archive rejected final value closure with independent replay,0
+research/finch-group-diagnosis,1ea2e53aae385e2327e2073da9c3b9a681a8d92e,Verify FINCH group control against released author implementation,0
+research/fine-partition-control,469a0f35baf339b713b191628643dfeff3957085,Summarize verified controls and unresolved contribution requirement,0
+research/finite-gallery-response,8fa1542105fd8775a6851ecdd5517866b611896e,Record successful random expansion forecasts and their failure to transfer symmetrically,0
+research/first-name-dominance,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/fixed-photo-reference-sbir,767b97355dbaa493d8c3a0425258720ef777bc16,Archive research code and evaluation results for fixed-photo-reference-sbir,0
+research/forced-pair-alignment,a0a463a4a35b621bb77054990814d3114496be73,"Archive full forced-pair retrieval, conditional and numerical controls",0
+research/foreground-fusion,ec346c81845791a7279753fe14e7222761925ebd,Isolate visual and lexical effects of foreground sketch crops,0
+research/foreground-support-sbir,db35d103e3f0b2012060a56e5141ff710184d7f6,Archive research code and evaluation results for foreground-support-sbir,0
+research/foreground-word-role,0b7c3aef0861fb504c79bf8b05a1f0363b6cec89,Clarify the balanced accuracy diagnostic,0
+research/formal-concept-feasibility,e95868dfb2c6d7fe2de107bc22915dd9704bc2c7,Reject exact formal-concept closure with verified support diagnostics,0
+research/fragment-rank-test,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/freecp-redundancy-sbir,0210e20863f3ad6650e348fccc90cce49a0e2627,Archive partial FreeCP SBIR redundancy controls and verified negative results,0
+research/frozen-coordinates-audit,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/frozen-photo-response,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/frozen-state-recurrence,32581849740daf59c293cccc8c3ff47f6d799e57,Archive research code and evaluation results for frozen-state-recurrence,0
+research/frozen-word-contrast,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/gallery-aspect-retrieval,267dedd1543b5526f7b2050d9167c93174270117,Archive locked measurements for a rejected transfer hypothesis,0
+research/gallery-calibrated-routing,1cdcde36e1b29240e364dd15af399a08e6a3fb43,Select a sketch ranking with cross-fitted retrieval utilities from its unlabeled gallery,0
+research/gallery-calibrated-window-extremes,c54c3704270e2d9addbd34547baa742cf381fe3a,Archive research code and evaluation results for gallery-calibrated-window-extremes,0
+research/gallery-concept-cover,a73b1c32fe7fa69225fe771997f2c53b01d34d06,Preserve experiment reproduction sources,0
+research/gallery-concept-exclusion,741fcd9c75859c8e11b664506422799de7622530,Archive both complete Sketchy rival diagnostics on Colab L4,0
+research/gallery-conditioned-word-senses,dce811838af9482a758760646131df953aafdccd,Archive locked Colab results and per-query evaluation for gallery-conditioned-word-senses,0
+research/gallery-context-margin-shrinkage,d6692d2a21aff031a3147ed9bfe324e665f1a2e7,Clarify sampling across the two overlapping Sketchy splits,0
+research/gallery-context-reversals,f5ff47e03d77a898d4d8c79926baa8405f35d0b5,Publish exact fixed-pair decomposition and both directional falsification controls,0
+research/gallery-convex-support,3c2be5ce98c380a4b9e083eb8166bc88cb4f7345,Archive matched geometry controls and full unseen Colab results,0
+research/gallery-diffusion-risk,31cb85d3f43341c638694ba319c88847ece4abcc,Publish official power-pooling controls and opposing signs on adjacent retrieval errors,0
+research/gallery-directed-region-acquisition,b53d3f4c1ae79df6ecb65dc6fb0996a016f7c7f8,Archive locked Colab results and per-query evaluation for gallery-directed-region-acquisition,0
+research/gallery-flow-direction,bee750426d8d953bf608c7ed558c74d4123c32d9,Archive stationary-flow controls and original KD evaluations on both Sketchy splits,0
+research/gallery-independent-text,cca8706992066e49d85f76d0a6b008b76306e10b,Establish gallery-independent zero-shot protocol and full public-text controls,0
+research/gallery-lexical-feedback,4e4ee206c6ec781b8794872bf05cc45dbc7b90c8,"Archive full word interventions, matched baseline and verified rank explanations",0
+research/gallery-mirror-identification,98959775ce44a49a00966a07edcc859fcf10b2a6,Preserve full query AP evidence locally with verified Kaggle archive hash,0
+research/gallery-name-rank-decomposition,a8663335addbe74315d7c029b7c28332d8cfbe89,Report why preserving gallery category composition reproduces the between-group gain,0
+research/gallery-pair-window-separation,916c7aa4106092ca3b5affa679b472ba91b38733,Compare photo-selected windows with difficulty-matched rival pairs,0
+research/gallery-semantic-balance,7f411f8f9d56479b45054d105c5ac184438574ae,Tune semantic gallery edges independently in the index and retrieval graph,0
+research/gallery-stable-region-evidence,bda5a7c538331cd754500d860bab277dd78bac6d,Close original-metric coverage across both Sketchy splits and the locked 30-class transfer,0
+research/gallery-substitution-alignment,d09823061b47f262f72ab6fb4a48e370c334e547,"Archive full substitution results, attribution and exact-match failure",0
+research/gallery-verified-text-interpolation,ba905c1f78fe88277443252f12b8231354d643a0,Archive locked Colab results and per-query evaluation for gallery-verified-text-interpolation,0
+research/gallery-visible-depiction,9650eaf24b96c9cf376d518ac1fe01cf6c7af74f,Report full gallery-observability audit and the transfer shortfall,0
+research/gallery-vocabulary-cover,7e5c2d97f16da945691c9343df7443b808790197,Archive locked measurements for a rejected transfer hypothesis,0
+research/gallery-vote-direction,f9663cfffed652cc744d5cf339492dd489989c0a,Archive research code and evaluation results for gallery-vote-direction,0
+research/gaussian-verification,898b12c86a063a09c3bc67d828c690039042d46a,Verify sketch crop proposals with gallery Gaussian evidence,0
+research/gcwe-conditioned-donor-test,f3c84f2f9aa5433f19c9de394a75b2d27fd7f51f,Archive paired Sketchy outcomes and report the prespecified test,0
+research/gcwe-expected-donors,622298377b56b8291feacbe836beffcc7ac7c44b,Archive paired Sketchy outcomes and report the prespecified test,0
+research/gcwe-relational-geometry,621128dc039edf4b6ccb02043121406338fec88b,Record differing evidence for eccentricity and relational verification across splits,0
+research/gcwe-semantic-donor-pairs,3f2f50d48b7d7845f11b4d5f4b4c977c3b5416ce,Record matched tests for semantic donor pairing on both Sketchy splits,0
+research/gcwe-semantic-prediction,6870b9a44e0e1e63599fba9a9f87669ffb0f1bd2,Report full GCWE geometry-to-meaning evaluation with transfer and semantic controls,0
+research/gcwe-semantic-rate-pooling,47c283e79fb7ccad81f0451621ccd5488ab48229,Record word enrichment pooling results against matched support controls,0
+research/gcwe-word-local-geometry,5943746681989101b14a5a895c210dbc0a57197e,Record word-specific geometry against matched noun and patch shuffles,0
+research/gcwe-word-null-variance,6c1b03ceb4af4ffb8f8debbf66709c27734837ec,Archive GCWE precision probe and matched-energy negative result,0
+research/generative-domain-factorial,dd3ac76404a85ec494ebc87d602f0109c88c317b,Close Florence reader diagnostic and return research focus to frozen CLIP,0
+research/generative-noun-likelihood,deb5cc47e645185398618871802300e7e278b799,Verify generative noun scoring and separate post hoc blank calibration,0
+research/generative-semantic-diagnosis,ba9d5c184247fc18221b7fe64850a0dd87c047c9,Record verified frozen caption evidence and negative SBIR pilot,0
+research/geometry-conditioned-word-evidence,8edd3b8e7398ff7414b8f8b532caed6e8fbbbe4e,Connect the locked result to the three mechanistic follow-up studies,0
+research/geometry-grounded-words,32671b8874e5e8c0aab65afcfe456f5302f209c6,Report matched and shuffled patch-to-word evidence and its retrieval effect,0
+research/geometry-word-flat,251629006d751a0e1785b287e4b309c88dbb0178,Record the locked semantic retrieval comparison on all three splits,0
+research/gramloop-sbir-control,17c10b319a4c20ab36657663880881685200416c,Track verified full results and separate mechanism novelty from pilot gains,0
+research/grammatical-number-invariance,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/grid-causal-audit,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/grounded-semantic-anchors,5eb34d2e0185d0383c8456492865ee91645a431a,Checkpoint each official grounded retrieval and its per-query metrics,0
+research/grouped-contour-expansion,4bdbc27a4f1c22abc5d2a95b4e54ffcaf0723ec7,Separate contour support into competing gallery neighborhoods,0
+research/head-binding-ratio,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/head-concept-stability,cfc9e21f993f18faa6ee6100421407f333866ffe,Archive rejected concept robustness with exact rank statistics,0
+research/head-conditional-null,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/head-contamination,5ef49829428dc4e2d00051288cd49352cdcb9460,Preserve experiment reproduction sources,0
+research/head-entropy-utility,90e26eb011b6c1c0ed70fe557e6615878cd8683e,Archive unsupported native head entropy utility hypothesis,0
+research/head-map-sharing,196345dd125495b91c93360215fbc50c52e0f3d8,Account for common and head-specific attention by switching each while holding the other fixed,0
+research/head-omission-risk,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/head-product-marginals,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/head-support-geometry,183224f3356de50c43248e27c79682b14e8e7b26,Archive head-support geometry rejection and explicitly exclude trivial winner contrasts,0
+research/held-head-prediction,4dc73ba652fc70183d79946ef9037773e4b0f465,Measure cross-head predictability and isolate cross-anchor errors among hard negatives,0
+research/held-out-patch-order,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/held-view-contextual-naming,6a090ba45288517d59dddf1cd6480591b3a06b0b,Archive research code and evaluation results for held-view-contextual-naming,0
+research/heldout-occlusion-correspondence,67ee5f0c64756e90af38aca67dd70713a23a1b77,"Archive intervention matching, matched controls and exact retrieval timings",0
+research/hidden-moment-transfer,b5dd874bc29e4cfd49ade25d23b9fa8cc832a78c,Archive research code and evaluation results for hidden-moment-transfer,0
+research/hierarchical-emission-diagnosis,8fb6f071f6f2b7a153aefe915e0c4b992231c16c,Record unsuccessful research status and distinguish oracle diagnostics from retrieval,0
+research/independent-cut-confirmation,b1d4918b594563fa1fd4354095e48e3f2f6c6c03,Attribute partition retrieval gains separately to sketch and photo grouping,0
+research/independent-encoder-diagnosis,e8a01b58c738d44c46ba7f4fea81c02468140358,Diagnose independent frozen DINOv2 representation on offline Kaggle,0
+research/independent-gallery-score-selection,5c252d598590c19367728ef77583a528a2649d2e,Test disjoint gallery agreement as a predictor of retrieval reliability,0
+research/independent-patch-frames,f9e76f43c12bdb67071159ef4e32949141c131d8,Match the rounded same-frame donor accuracy to the saved measurements,0
+research/independent-photo-memory,6fbeafe407010a9bdbd2ab987beca620b55b4d85,Record full independent encoder control and unmet novelty objective,0
+research/individual-order-transfer,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/initial-query-controls,b1a4d491c6d2e83efbae6c924f1cda3f93d63803,"Validate query bias attribution, matched logit controls and reassigned attention",0
+research/ink-locality-check,7b44cfd5d4d863836862398c14005aa2a823c39a,Archive research code and evaluation results for ink-locality-check,0
+research/ink-mlp-evidence,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/input-position-coupling,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/internal-report-audit,41091fbf09e812a58f3a5154e216bd845e5655a0,Archive research code and evaluation results for internal-report-audit,0
+research/interventional-concept-states,018fddb8f02be731ad2cfcae2617dc9a3f9f0068,Record retrieval and held-context fidelity on three unseen splits,0
+research/intrinsic-patch-relations,617e5df6a6c23c36ee3692c3e6526df3d60a47a1,Archive research code and evaluation results for intrinsic-patch-relations,0
+research/inversion-conditioned-text-directions,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/inversion-loss-attribution,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/isoclip-concept-bridge,93413404a00eb4144419cec2b5410075caf21a2b,"Archive exact layer attribution, causal controls, and full spectral bridge rejection",0
+research/isolated-word-response,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/joint-gallery-witnesses,19d6cb36ea78524caabf5bdb0d43a60ae8b5cc23,Report full unseen common-witness retrieval and matched corrections,0
+research/joint-layout-evidence,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/key-origin-controls,8f5ef98b0cd855ed2ee09aaad4a39cd1923dc21e,Demonstrate a sign reversal in key-norm correlation under identical spatial attention,0
+research/key-popularity,c564eff3c9ef8ee21d6c8c4118588049103593ad,Archive rejected key-popularity diagnostic with independent replay,0
+research/kurtotic-register-control,b4c523d9a3037f5885c401d63393a2bc0c49155c,Reject kurtotic register transfer with insertion deletion and neuron controls,0
+research/lame-cross-domain-control,bfb4d8750c7520cedb0b28961e79432eeca831b6,Record verified research state and remaining methodological gap,0
+research/last-affine-factors,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/last-query-geometry,8675f7d65a6beb1d7fe302344eb87956a0be3e45,Separate changes in late attention sharpness from changes in preferred patch locations,0
+research/last-query-specificity,579a08b1ec471aa04ea59bf1cdd66732f7d57d0b,Audit fixed and image-specific early read changes including the simpler earlier CLS control,0
+research/latent-address-decoding,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/latent-description-likelihood,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/latent-evidence-sbir,5d713ae75e38ff7345972ae9d50d4e5c13c1740b,Archive research code and evaluation results for latent-evidence-sbir,0
+research/latent-intent-ranking,03fd77a980c39317f4fb58c0cac53e09bbb37e15,Publish verified latent-intent-ranking measurements and interpretation,0
+research/latent-subject-inversion,fbdca27b054226b65885c3bd3375a856294b3479,Archive research code and evaluation results for latent-subject-inversion,0
+research/layer-domain-separability-audit,fc929cd178ade9176ab9f0c5edb026c0dd75a010,Preserve final integrity audit and unresolved research objective,0
+research/layernorm-fiber,ac2021bad84ee09dfebead38ad0584a1c9f8ca75,Replay original pixels with the inductive API and separate the roles of sketch and photo in 35 ablations,0
+research/layout-conditioned-word-evidence,0dde258373872b7805807e2da5f610b6f4ac3fcb,Archive locked Colab results and per-query evaluation for layout-conditioned-word-evidence,0
+research/layout-evidence,a056167d8242213a78e9024eea3b3e9b3cadb0e8,Preregister final-block CLS versus patch mediation of layout signal,0
+research/leading-name-ap-ceiling,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/leaking-room,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/leave-out-word-hubs,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/lexical-agreement-diagnosis,3d0264c167e7136efdbb3fe1498fd46ccd390bee,Measure lexical disagreement and label-assisted edge-removal controls,0
+research/lexical-centroid-control,4f136b59b9422f7f1bb998ebd3a4531d07347a7e,Reject lexical centroid transfer after verified three-split pilot,0
+research/lexical-circuit-sbir-control,88b4bd49cc13f3b5a35c7a20938b387838ec1f7d,Reject lexical circuit ablation after forward-only identification and SBIR checks,0
+research/lexical-competition-diagnosis,b191cb470694c28c0063f9077278aa380df20b0e,Verify exact lexical numerator and partition-function intervention,0
+research/lexical-counterfactual-support,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/lexical-key-response,3fa0f9264df3681c5bc447319c53a364deb553be,Verify head totals and mean logits and retain the unsuccessful lexical pilot,0
+research/lexical-miss-channel,da1700955772ebf27ed0a83b9a7a0c3fe2ed2c6b,Separate chance word agreement on redraws and certify when lexical erasure can recover a top-k hit,0
+research/lexical-numerics,341065d464547e1cdf0132fbd21f2086e99cc6ff,Retain an extreme underflow test and verify lexical agreement on every official sketch,0
+research/lexical-observability-residual,4e562da2230d8804ea7b07d98de668a0bf8080e1,Preserve paired T4 measurements for independent replay,0
+research/lexical-omission-recovery,bfb024f6c581b47cd67f3ec8f60ddf882469317d,Archive locked Colab results and per-query evaluation for lexical-omission-recovery,0
+research/lexical-order-ceiling,38af86ff163e523f777e4b36636ce95843d6c789,Measure the class and instance effects of lexical concentration apart from noun identity,0
+research/lexical-rank-calibration,85318f4a12ea2a96a21fb7831d5d89012880b95e,Archive research code and evaluation results for lexical-rank-calibration,0
+research/lexical-rank-decomposition,1ac5ad672719f2776336efef1ba4f29b492d3c4f,"Audit the candidate switch, complete misses and recurrence across independently scored human drawings",0
+research/lexical-reference-measure,b72a1d04629c4c89f9d758554fef178290e69bc7,Report gallery prior stability and retrieval transfer on full splits,0
+research/lexical-refinement-invariance,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/lexical-visual-crossings,34aadc3297046012a08a2c3ac6b869e9e761a39b,Audit exhaustive word and geometry transitions with an independent binary-search check,0
+research/lexicon-consideration-bound,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/literature-method-audit,c903b27f9d57c1114fb647ced6ecf73ab7e47879,Audit training constraints and reproducibility of recent prior art,0
+research/local-head-crossover,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/local-lexical-agreement,2bbc03f6db53d06584cb57410550953e58d7c6dd,"Report strict B1 replay, word-agreement controls, evidence limits and practical inference",0
+research/local-semantic-transport,1e120906737011844c3066b620066c752a9fd157,Archive rejected local semantic transport with pair outcome audit,0
+research/local-without-anchors,0c55b06c54fd07ac83e367070195a20322797690,Archive research code and evaluation results for local-without-anchors,0
+research/location-change-evidence,c3335c29330b721a62c10709a94db011ad9e2950,Audit conditional location evidence and separate metric rounding from the loss in category AP,0
+research/locked-z-transfer,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/map-retrieval-analysis,532202f6f1f84dafbd9b09e39cadd077330878cc,Publish six training-free retrieval transfers with mechanism tests and held-out results,0
+research/marginal-caption,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/matched-domain-contrast,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/matched-rival-shift,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/matching-capacity-audit,eb53cbafc3981406edb694a614e4f5c9baf61650,Measure oracle pair coverage limits of fixed one-to-one partitions,0
+research/mechanism-audit-20261130,efcaea80a352e5d60043efc165d447ea793cf280,Close OTI proposal after explicit prohibition of all gradients and training,0
+research/meronym-emission-audit,4c62a0c4370533e06346cd0f02bd47cc0a626aba,Reject part-whole emission hypothesis after ontology sense audit,0
+research/minimal-srg-patches,7754f69fa7400b154cf350f194448e3c6fbb6114,Archive minimal all-direct S/R/G results and matched controls,0
+research/mlp-gate-diagnosis,74a0a5b5a0c3a3028ca3ca99e12fcef9e4a68d8d,Archive research code and evaluation results for mlp-gate-diagnosis,0
+research/mlp-path-audit,de0ed29f42878650a770978e0cb098a505f2eb4f,Archive research code and evaluation results for mlp-path-audit,0
+research/mlp-route-factorial,6eee85b033ecefad584e41f876a9606599a0bfec,Archive recovered MLP routing factorial with exact AP replay and negative mechanism evidence,0
+research/multicut-sbir-control,4f86afde92d069d0b82d9651c8abac55c8087b47,Archive research code and evaluation results for multicut-sbir-control,0
+research/multicut-target-control,b10f3b80cb9fc32bdc9ef4171e95fd50225bd81e,Reject multicut transfer after restored Kaggle evaluation and graph replay,0
+research/multiview-anchor-transfer,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/name-concentration-origin,283a10ccad6d03563b1344651d2097db169ff7b6,Explain lexical spread and opposite head versus remainder effects on the same rankings,0
+research/naming-domain-transfer,f2c98bf3bf3f6cf7a995969d86cf60cfd8172653,Test domain dependence of vocabulary nomination,0
+research/naming-route-decomposition,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/native-block-depiction-diagnosis,be39f9e59f229912435c37eb306d9e2aa1b11eec,Quantify errors repeated across human redraws on fixed gallery decisions,0
+research/native-context-interaction,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/native-head-location-independence,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/native-patch-mixing,65f72b1e36de8ddb668f4b52a3ada91910768044,Archive native patch mixing diagnostic with corrected family tests,0
+research/native-pursuit-factorial,ad35930cfb424bda90db01f4ffc29c88fc40d66f,Archive rejected native pursuit factorial with exact certificates,0
+research/native-readout-factorial,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/native-register-recycling,fd2ed35e897b61154aa04b0495c8f5fe2c1f7b48,Reject native register recycling after receiver and neuron controls,0
+research/native-sketch-prediction,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/native-token-support,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/natural-depiction-donors,1dd06b4ee53e4f52a018434fc5927c795b1bc386,Preserve paired T4 measurements for independent replay,0
+research/negative-order-transfer,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/neighborhood-calibrated-likelihood,d202fa807ecbf673436490eb22646e9bfdfd7aa5,Add Colab QuickDraw evaluation for neighborhood likelihood,0
+research/nested-scale-word-evidence,7b391c132bbcfa7779c1096f6f6c8d4d3de63440,Archive locked Colab results and per-query evaluation for nested-scale-word-evidence,0
+research/nested-vocabulary,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/neuron-correspondence,eeb84702605b4080a46e63c8cc87aa93faa1b22d,Archive neuron correspondence rejection with independent replay and retained numerical audit,0
+research/normalized-gallery-pivot,c05cad8e4fef4a1dfcd77b9583c0e53542804d2b,Preserve paired T4 measurements for independent replay,0
+research/noun-attention-transfer,1cbbb61daa07261165355cd5a34be4e1536c2cab,Archive native noun attention mass and message ablations,0
+research/noun-conditioned-tangent,6bc246178e536b445346789d9a97f3ad99b09636,Test removing word-aligned patch evidence against shuffled seen-photo controls,0
+research/noun-eos-contribution-control,b829cef49bd21edef655501ac8a55a4595ec59ad,Summarize circuit and text readout controls without novelty claims,0
+research/noun-modifier-invariance,4b79b51bc5a1655df4c91a8295182f692bf46078,Archive full modifier-invariance benchmark and test within-class specificity,0
+research/noun-pair-ambiguity,699b0b667bd304eb889dcaf6d5ab04a919d2131b,Verify full-query noun-pair reversals and leave-category-out transfer,0
+research/noun-role-contrast,3b3ce10e29ab2460c044ba2ebab98b45588c3edd,Archive the failed noun-role comparison and its measured top-two ceiling,0
+research/null-direction-intervention,258ecbfc90d3e6f2bab0fab5011f879f714bbe01,Reject fixed null direction removal with matched activation control,0
+research/null-mlp-path-control,af33375fa34e699d7852918a23a099e92170c5df,Close MLP null path hypothesis after matched causal evaluation,0
+research/one-sketch-competition-audit,a11fdf2cfea1435dd3f1b28dcaa23a2f450a73ab,Archive research code and evaluation results for visual-direction-calibration,1
+research/one-sketch-intruder-audit,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/one-sketch-specificity,baec524065729b0b4fdd54f2df6d521c2a7dd369,Archive paired one-sketch specificity measurements and evaluation scripts,0
+research/one-sketch-word-dependence,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/opposed-side,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/opposing-query-margins,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/opposite-text-consistency,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/order-only-control,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/ordered-patch-cone,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/ordered-spatial-projection,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/ordinal-foreground-ranking,a67ed86fad4f3f6fcd995b6e59062d9e4079b3ea,Archive ordinal group projection pilots with fixed-score single-noun and position controls,0
+research/ordinal-pair-geometry,dc7588ff57de3c8b5d3b7f3f448dd4a20ab60dc4,Re-express pair decisions in score and rank coordinates to test the geometric interpretation,0
+research/ordinal-reversal,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/ordinal-rival-witness,b2e539ad0cd2cfda3a0b80ce2269ec56599212bc,Archive locked Colab results and per-query evaluation for ordinal-rival-witness,0
+research/ordinal-sketch-projection,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/original-only-baseline,44188d24acda2a484be46bac7673c13baed5ede6,Archive research code and evaluation results for original-only-baseline,0
+research/pair-context-interaction,f32c3612e5ea377766227cf4471c2419b7fd62d2,Archive fixed-white contextual interaction rejection and preserve conditional-cohort caveat,0
+research/pair-discriminating-word-witnesses,71ce51e879902bb60a1192ce7393a72bac769453,Evaluate unlabeled rival selection against matched concept controls,0
+research/pair-patch-context,117c0c844ffbcd35cc41d677afa6836aa3c2170d,Archive patch-context rejection with candidate adoption and exact score controls,0
+research/pair-side,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/paired-affine-nuisance,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/paired-angle-factors,2d396e9bd0a4c482e1e6d8f9c93fb66310c1ca20,Audit pairwise query angles and the competing effects on correct and reversed decisions,0
+research/paired-concept-response-geometry,6f565f0d322d470646dd1f6a188f1da2061d5107,Publish controlled collapse from photo identity to cross-depiction relevance and official pilot results,0
+research/paired-context-prompts,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/paired-contour-diffusion,0a257c8596c68e2e427d9fb553689b6265bfda6b,Test separate diffusion of contours and paired RGB offsets,0
+research/paired-depiction-choices,2aeb13ba9853cd0fb1cb39d920507e16511939df,Report exact matched-choice decomposition and full vocabulary controls,0
+research/paired-detailed-language,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/paired-direction-audit,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/paired-domain-geometry,b0cc446224fc18b3fbaebfff40cfb00e9fcd1c4c,"Report the paired CLIP domain gap, its redraw decomposition and mean interventions",0
+research/paired-gallery-connectivity,78059dba1b500f92ef1c3d993109321ecab340a4,Archive view-identity controls and rank repair limits on full unseen splits,0
+research/paired-neighborhood-scale,b01ad6b99926e7ce51b040566c8714806b83fbd5,Refine gallery radius and interpolate the two matched query fusion rules,0
+research/paired-patch-interaction-diagnosis,c7ff4b9454f1674e99a332d11cf48bfcc2efc18f,State the identification limit and held-slice test for the proposed next direction,0
+research/paired-patch-support,5114b539d306c8065548cff8fec697a34b245909,Compare sketch detail and the common map against source and same-class photo controls,0
+research/paired-photo-burden,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/paired-prefix-conditional,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/paired-prompt-agreement,63d514d88eb6c3aa2275ea92cff3f4b691c747e5,Archive research code and evaluation results for paired-prompt-agreement,0
+research/paired-prompt-head-intervention,04bc90d5ec134f741b3a0144e08ea35106651272,Publish factorial word-rank and spectrum evidence for every query,0
+research/paired-prompt-isometry,5102fb0b1d2a41e4f81aa57bdbcc3ceddc8f86db,Compare held-out prompt alignment with visual retrieval transfer,0
+research/paired-query-routing,9455345a4fc9a8d82457af6324c152325bd91a12,Archive paired-query routing rejection with exact attention and retrieval replay,0
+research/paired-reader-crossings,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/paired-reference-semantics,f0af2607b71d2915157b58ed53e19db3cdd00419,Archive paired-reference semantic headroom with oracle exclusions and exact replay,0
+research/paired-semantic-prior,8c757d32132d3a102a315323ba5730a39d254a70,Freeze paired prompt prior estimation with same-gallery alignment controls,0
+research/paired-support-weight,33c1e3af1e04cd70e78e90a1c75905c5a923a419,Archive support versus weight diagnosis with exact oracle endpoint and mixed-query replay,0
+research/panda-sbir-control,87d87608eedd1c0c40b4e13528b6dda45f79eb06,Reject Panda composite correction against original mean control,0
+research/paper-ink-factorial,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/partial-object-gallery-evidence,f6d09159f09702a43292c16ee331b42fd33ece1a,Archive balanced Sketchy mechanism pilot with per-query scores,0
+research/partition-information-audit,4ed03c2bab8275c26b4a8dba6b124d1be8dfdc54,Measure information loss in fixed sketch and photo groups,0
+research/penultimate-attention-bypass,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/penultimate-attention-route,9ad247d7cea743fc5e72e966e0dcf2f71b27da5e,Archive rejected native penultimate attention route deletion,0
+research/penultimate-cls-mediation,edc0960aea68de8e45b22faf971fe2df336a5f67,Separate penultimate CLS and final attention routes under a fixed projected readout,0
+research/penultimate-key-value,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/perception-context-sbir,36135a6a8e9b89a8b729af1a6dc0b478edf89c0d,Record verified PerceptionCLIP SBIR control and stopping evidence,0
+research/periphery-dose,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/persistent-drawing-evidence,5fca49357bde6d9aeb83ab61ff82157b937267e2,Archive full-gallery pilot and independent redraw evidence for the sufficient-part hypothesis,0
+research/phase-excess,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/phase-holdout,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/phase-information-flow,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/phase-null,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/phase-reversal,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/photo-competition-audit,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/photo-context-origin,935ecafc8d4463e980bdb1c40cce260c7ae3f97b,Verify class-paired domain asymmetry while preserving attention means in all eight blocks,0
+research/photo-dominance-audit,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/photo-error-coupling,349b1a498f630d07b43821c835a2d2caf249ee21,Measure the opposite effects of photo score dependence on true and false hits with exact assignment laws,0
+research/photo-inclusion-probability,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/photo-leader-mass,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/photo-mass-control,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/photo-moment-bisector,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/photo-name-interaction,71f84ee330b3634611644b0963dd07f8dd95e3f3,Archive the complete photo-name pilot and its negative mechanism tests,0
+research/photo-output-normalization,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/photo-phase-exchange,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/photo-posterior-pooling,8ff2a6134c4bc4153e3d21dc6078b3caa2bd757e,Archive research code and evaluation results for photo-posterior-pooling,0
+research/photo-preference-depth,07caa6baf43e38956360d75224ce384683f4e5e0,Trace shared selections separately from the causal contribution of the last photo message,0
+research/photo-word-depth,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/photo-word-intervention,a53779fe7dfbb21abf81e579acabb1663d9bede7,Check word-order and confidence controls after the failed photo query intervention,0
+research/photo-write-survival,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/polar-text-transfer,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/pose-conditional-layout,f177293d2ca18a7c1089c036089901c5bda85858,Archive locked Colab results and per-query evaluation for pose-conditional-layout,0
+research/position-leverage,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/positional-null-quotient,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/positional-prior-control,a212d0a7d644fae11268e55d8e083c804772cd36,Reject absolute positional repairs after verified frozen CLIP pilot,0
+research/positive-foil-evidence,7a8ce635102ade4e0db96f77c88c5f5eb62a1d62,Archive paired reference game and independent-query contradiction audit,0
+research/post-eos-semantic-control,bf65deb6a375974cf29feee1bcc5af2c6c35415d,Record neutral repeated EOS control and verified retrieval evidence,0
+research/ppom-control,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/pragmatic-gallery-competition,a2a82833db587b7a243e8c55b89e48f47977e061,Archive full pragmatic-gallery-competition trials and paired KD measurements,0
+research/predictable-gallery,706f992723dbdd910be4b08baf3106476270e52c,Remove candidate-domain residuals agreed on by disjoint reference galleries,0
+research/predictive-depiction-distance,fe9a32e19936d59aa5a5cc37c1e48d87b9217a13,Publish falsifiers on fixed slopes and actual category inversions,0
+research/predictive-visual-tail,2bcac9aa971097f61cc2252c6ea46ef52a2274da,Preserve paired T4 measurements for independent replay,0
+research/prefix-axial-bias,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/prefix-mass-transport,c5c33c95d2d0158db44427fbdfea2def1b14bc39,Report when prefix-size transport improves on common ranks but loses source wins,0
+research/preview-conditioned-region-acquisition,ad69ef3bbade4f8a4c7c431ed98ba79dfeca9594,Archive preview-to-zoom prediction diagnostics and retrieval counterfactuals,0
+research/prior-attribution,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/profiled-lexical-prediction,10249c50e97a294a6f0aa6a0a947cb048d99d5a3,Record paired profile-likelihood ablations and frozen transfer,0
+research/projector-controls,c39028c383c3c126e6c2638e159a612719cd8e54,Archive research code and evaluation results for projector-controls,0
+research/prompt-direction,fb5085218b5aed810f66a25ee2620c2bb4cccc6f,Record the user-defined protocol for training-free SBIR research,0
+research/prompt-emission-factorial,e6946ca0c4e20efbe22176e59609f864ffd1807e,Clarify labeled global calibration in LiRA applicability review,0
+research/prompt-invariant-choice-sets,85a14461f4149f6b20a12544272a7a8514250f1a,Preserve experiment reproduction sources,0
+research/prompt-mass-rank,6e4c2a0f5e4bdf7c0d6c8eaf60250788ba49346f,Archive research code and evaluation results for prompt-mass-rank,0
+research/prompt-transport-probe,613c409479c33e48aa6fca93baf795a55d7cd274,Archive research code and evaluation results for prompt-transport-probe,0
+research/public-cone-intercept,31b98c9703f7dd58e09ce02c106d61435eceaf07,Archive rejected public text cone intercept diagnostic,0
+research/public-context-standardization,d7cacfdc94a69ff1968f8c354f814d9455e87236,Archive the T4 matched-category audit and exact pair identities,0
+research/public-noun-control,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/public-semantic-feedback,58b1dac8d50123efe2d3f58abdaf5ce99bbfa161,Archive public semantic feedback rejection with exact query and metric replay,0
+research/public-semantic-translation,bada0bf72a4ff775a617d9cd7ba2f99545b2dfa4,Record locked QuickDraw retrieval results,0
+research/public-vocabulary-control,4728ca70e6de1e4b1b3aa91ef86c1750e9ee31a5,Verify public vocabulary expansion and diagnose recovered versus harmed classes,0
+research/public-word-calibration,9b197462a3bade66a71bfb8eca90e9412b908994,Publish cross-batch invariance of inverted softmax scores,0
+research/query-conditioned-gallery-partition,984d1866c837b92a97712bf3d1b2f384e28069d2,"Report all posterior-cut transfers, the fixed-depth control, and original per-query retrieval metrics",0
+research/query-conditioned-nuisance-projection,25c2850a3ba391fbb9ae6d484330e544a5caf2d5,"Publish official full projection results, per-query slope stability, and paired constant controls",0
+research/query-conditioned-observation,3501a460668b87afa8b1b11bfde458acc36711df,Archive matched-moment candidate rendering and its simpler direct control,0
+research/query-cue-dependence,f37717c9a23f20d4b29ddc016f19a9e009323572,Archive research code and evaluation results for query-cue-dependence,0
+research/query-depth-timing,d10f78b83af6c838acf989f722c01617db3f7770,Audit and plot image-specific and fixed final queries across all 23 CLS states,0
+research/query-domain-intervention,af62d69d35bbf455b9c4cbc938b5efbb13b8f8ce,Locate modality-specific gains and attribute their attenuation after adding frozen scores,0
+research/query-fragment-reference,a4cbe0e6cb60a914ed9927d363f7950aee723c76,"Publish frozen L4 retrieval results, matched rank interventions, and per-query evidence",0
+research/query-key-dependence,f76cee808d0325296648604c7ab097db2b51a4a9,Verify separate effects of fixed location and sketch key changes on category AP,0
+research/query-only-text-erasure,05524f348a1166326add6eabb090ebc374187be5,Archive research code and evaluation results for query-only-text-erasure,0
+research/query-ordinal-reliability,b8789c9c1504f2e7b956c90a18b17be72141631c,Archive official retrieval replays and held-panel reliability falsifiers,0
+research/query-shift-identification,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/query-support-risk,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/query-vocabulary-topk,abb7bc0a6c54655985b92b940a1e8a0edf790c6d,Archive research code and evaluation results for query-vocabulary-topk,0
+research/query-weighted-gallery-graph,062a22a226e7d7ffff4770309f3c3b19de493965,Weight gallery edge sources independently for each sketch,0
+research/radial-abstraction-diagnosis,a5452f6f40c82f09ca26d57b1aa5ce99c8d2a433,Reject radial abstraction transfer with verified source-pair diagnosis,0
+research/radial-patch-moment,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/radial-structure-bias,25a8f63bc475e6aeb628b5a4e2d5b863ea69e557,Check the radial expectation and preserve the failed semantic pilot with strength controls,0
+research/rank-identity-control,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/rank-preserving-crop-calibration,da0d229b17e0e9dfd7a05a3675d6381d799c9398,Archive rank-preserving and entropy-matched crop controls on Sketchy,0
+research/reachability-specificity,1884159f8efc0a7723b92cb29be238fc68087baf,Archive all-word specificity rejection and qualify prior oracle reachability claims,0
+research/readout-contrast-audit,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/readout-test,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/receiver-intersection,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/reciprocal-anchor-transfer,78e2028b4dae735951055c461ac8a5195bf81235,Test each gallery match in the opposite domain using out-of-sample anchor readouts,0
+research/reciprocal-layout-reassembly,3f61d61cd549bf335b5de332133b7e2ffa79b974,Archive the independent candidate reassembly screen and its negative result,0
+research/recoverable-patch-information,1bad3cf91f598ad04ece412406ebc353254f8539,"Archive exact hidden-patch retrieval scores, both-domain controls, and diagnostic limits",0
+research/recovering-tail-evidence,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/redistribution-paths,4f58f25915b228f374f9b8cca1ef6fcd66e1fd21,Disentangle self-value deletion from increased patch mass on both splits,0
+research/redistribution-text-transfer,5259ce5c5680c8189e3b3f42d0a99e430cd81853,Report the different effects of changing CLS for visual and dictionary retrieval,0
+research/redraw-angular-innovation,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/redraw-error-identity,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/redraw-noise-conditioning,04f3965fce697c8e843ecc2eaab40318ff4e3942,Archive research code and evaluation results for redraw-noise-conditioning,0
+research/redraw-path-interchange,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/redraw-rank-stability,2d015454eecfc493748574ed15b7f08d234239e6,Archive locked Colab results and per-query evaluation for redraw-rank-stability,0
+research/redraw-routing-factorial,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/reference-cue-precision,8993d9823847268c012a50b7851ba727e42ff2a7,Archive research code and evaluation results for reference-cue-precision,0
+research/reference-free-read,826085c9c80b868ed0ee021168f96572bd5955b0,Preserve the fully reference-free B1 controls and the failed second-split transfer criterion,0
+research/reference-rank-spectrum,7c19336c7299218c4a8d5303869e24121539ed4e,Record the rank-preserving common-spectrum pilot and its failed transfer gate,0
+research/referent-ambiguity,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/referent-or-string,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/reflection-pair-audit,7e67e1ce95473596e7255f96f15c3c9b2b1b6b8d,Preserve experiment reproduction sources,0
+research/reflection-paired-transfer,19bc037c54d8953c5b11f3f6247f2e98a47528f7,Run the next Sketchy experiments on Colab,0
+research/reflection-word-transfer,96cb0b9982fdd77d45501bd700e7048a3f4b72d5,Archive research code and evaluation results for reflection-word-transfer,0
+research/regional-evidence-interventions,e51374a92a9589df4c5d389e19bd0b05364ec284,Compare recovered B32 experiments to their controls and document redraw variation,0
+research/regional-held-word-attention,9a2033de558f74de6500acbded1936ec27ba7ddd,Archive paired Sketchy outcomes and report the prespecified test,0
+research/regional-predictive-observation,ff2cca1e80b66a0350ee2d053e750f5b5a3e1878,Report whether candidate evidence predicts an unseen sketch region,0
+research/regional-scale-position-contrast,4968808bf00280e3da5bf69ecdfab48609e14640,"Archive cross-gallery reversals, stabilized errors and representative paired decisions",0
+research/regional-semantic-reference,d420777e706395fb69227347bea6843af31f0227,Record semantic reference intervention and fixed sham on both Sketchy splits,0
+research/regional-word-location-agreement,d59b5edb90da5ce6900644220d73c344dea758d5,Archive the word-location agreement probe with rank-matched penalties,0
+research/register-mechanism-audit,454e3469b07722cb5bc92e8049427fb94bfc9fcb,Archive research code and evaluation results for register-mechanism-audit,0
+research/relation-origin,889591e8aaf22ad63c652bb63f3216a75f171323,"Audit directional margins, depth and original-pixel retrieval, including the failed transfer criteria",0
+research/relational-geometry-audit,6aed2d7e3b74b952958c0f4f1c5eb8d2517ec828,Diagnose class-conditional semantic emission mismatch with balanced samples,0
+research/repeated-name-intervention,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/repelling-cls-edge,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/replicated-concept-simplex,20471a50522869879217d0a8f5851b0326535072,Archive full unseen anchor experiments and test sketch reporting rates,0
+research/replicated-visual-geometry,c37f5760137f49b540e161222f5058910fa8031c,Archive matched cross-photo and same-photo covariance pilot,0
+research/residual-evaluation,4cc13f71528706bed1e88ecf971f5fc9a4fb10f8,Record why Sketchy tuning did not generalize and retain the rejected trials,0
+research/residual-evidence-audit,b842c36e77722af442aaf92c7a2b3dc18f93efd4,Archive research code and evaluation results for residual-evidence-audit,0
+research/residual-lexical-expansion,2273c1d981c6f41b14485c7d09b38b1db5e5be35,Archive full KD-SBIR text expansion and matched visual evidence,0
+research/residual-visual-pair-audit,a40d401d660f2a0725f9a4f71c9919b3b8ab4150,Archive research code and evaluation results for residual-visual-pair-audit,0
+research/residual-visual-pair-ties,107381b045d00ecfd9d33a145e94b3a1f64cab31,Archive research code and evaluation results for residual-visual-pair-ties,0
+research/residual-word-evidence,369b95a1423448266d698205ed7fe408d0729dae,Explain where same-word class and paired source evidence diverge,0
+research/retrieval-soft-assignment,06a6165baf2981286fbfbdb763f33f98d785d414,"Publish frozen bandwidth selection and full 29,003-query score-tie intervention",0
+research/reverse-prompt-diffusion,0ddb4e94f7fa8ca97fcc624c6771c8c65143ed00,"Report gallery-side prompt conversion, locked held-out results and exact metric checks",0
+research/rival-context-readout,9cc9db8eacc2bf620f8447800fbe62b737101564,Archive research code and evaluation results for rival-context-readout,0
+research/rival-region-deletion,365a079b7481b6f3210030e8c3a2a0e16ec579f7,Audit deletion against cosine on native versus regional disagreements,0
+research/role-cycle-reliability,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/role-exchange-control,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/role-shift-partition,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/role-span-limit,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/role-swap-support,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/rotation-correspondence,e51e13737b57b960fa954c7e1529a39dc7751d09,Archive research code and evaluation results for rotation-correspondence,0
+research/routed-weight-norm,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/routing-enrichment,8f773b150a2d55267197d666ec2f5a64adfc1cd3,Archive routing enrichment rejection with exact permutation moments and compact rank evidence,0
+research/routing-information-cost,56c1448aef5981da33e562cacf7fb678502e5494,Archive routing entropy specificity with exact convex certificates and descriptive uncertainty,0
+research/routing-value-projection,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/saliency-coordinate-transfer,ead74af1c12e6704f8ace05de10dc115afcd5d13,"Isolate foreground location by matching crop sizes, views and frozen retrieval weights",0
+research/sbir-csa-moments,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/sbir-gate-covariance,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/sbir-mass-gmp,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/scd-naming-control,96ff4c9cdc765577efcf8501282e6a6162934dd6,Evaluate frozen SCD naming stage as a low novelty SBIR control,0
+research/score-matched-patch-support,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/seam-contrast,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/second-order-cross-domain,c42e13bbe7e514fa4ef2408b23798c47c60a7c7b,Archive research code and evaluation results for second-order-cross-domain,0
+research/selective-concept-listener,810fcc92c6b62f06722dd4f81f228e30ffc6214d,Archive locked Colab results and per-query evaluation for selective-concept-listener,0
+research/selective-dc-readout,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/semantic-axis-orientation,3a1bfe4e3e34f1f4539d71b946806417ea63a76e,Report semantic retrieval under covariance and entropy controls,0
+research/semantic-bottleneck-audit,458c199e5e5bbce270c91af11c5078d34852e7dc,Preregister semantic support and RGB compatibility diagnostics,0
+research/semantic-boxable-drawing-photo,fdb72490382de284592a68cb6e4d7b8c96a05942,Set the drawing and photo templates as the default boxable S pair,0
+research/semantic-boxable-shared-photo-prompt,e9bbaabcf543d91fef74da9cd0b1f1644c845f39,Archive the matched 601-word shared-photo-prompt results from Colab,0
+research/semantic-boxable-single-prompt,f62d31a46c7c886d5a2e159ef9a87db32e7863b1,Save the full-unseen boxable prompt ablation from Colab,0
+research/semantic-boxable-sparse,4cb1427fcba4d94bfbe2ecdca6ad1dee724776bd,Archive full-unseen cosine and top-K scores from Colab T4,0
+research/semantic-code-control,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/semantic-code-identifiability,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/semantic-coverage-transport,df71fd958141db9fb977de96318ad23400a08288,Report original evaluator results and sparse adoption for coverage control,0
+research/semantic-cross-view-geometry,4232760703e23538418b5a4781ebb4effc662ecf,Test cross-view coordinate prediction on the fixed semantic boxable baseline,0
+research/semantic-decision-distance,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/semantic-diffusion-word-mass,80cf0666e61709c7a9169bf0d783c6b492363748,Report semantic recovery versus matched linear mass transport,0
+research/semantic-disputed-word-risk,5e2a712e900c6d88c94fddd2bb8e91277838b82f,Archive the S-only prompt dispute experiment and full KD-SBIR diagnostics,0
+research/semantic-donor-specificity,ac72b974074d2354c0be3221e3c0900cdd2e9c6f,Archive three full donor audits and quantify class and subject changes,0
+research/semantic-garbling-audit,dd71f0b0f6d94ad3d6015d380c70da7b733b9e51,Bound class-independent garbling explanations using empirical TV contraction,0
+research/semantic-geometry-word-update,4232760703e23538418b5a4781ebb4effc662ecf,Test cross-view coordinate prediction on the fixed semantic boxable baseline,0
+research/semantic-hypothesis-intervention,8b3406a3b301c67c969f8685c08b2edee5bc7af5,Archive research code and evaluation results for semantic-hypothesis-intervention,0
+research/semantic-identification,7018494fb310868b728e09936aa12001faef8f36,Report sharp word-order bounds and the reproducibility-versus-identity gap,0
+research/semantic-moment-feasibility,8cc65a2a9404045fc6253bfaccec2b047f7c4f10,Verify semantic moment infeasibility and restore offline Kaggle caches,0
+research/semantic-name-redundancy,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/semantic-neighbor-contrast,570b096c7679e12c004be72e0e4cb691ee61a7df,Measure lexical neighborhood effects against temperature and permutation controls,0
+research/semantic-norm-diagnostic,47339adaa1b5bf7d568096a25f327b74531493d2,Verify text norm recovery from affine LayerNorm manifold,0
+research/semantic-null-evidence,d9abf79148b463614d380c9c2c4c61ed97d92ccb,Record failed semantic null correction and entropy-matched controls,0
+research/semantic-open-images-vocabulary,af87d4c1b477b48337a0cb914e057e8b1c803bc2,Archive three full-unseen S vocabulary comparisons from Colab T4,0
+research/semantic-operator-identifiability,a1246c477fb5fa499c4ec66a9b7354af0c451534,Report how native CLIP ranks the same added distractors,0
+research/semantic-patch-neuron-replacement,c41024b19cb1a8f284dba4fb7da493644781634a,Archive original evaluator on all three splits and quantify drawing-specific failure ceilings,0
+research/semantic-patch-response,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/semantic-photo-completion,6d483f144d7a0584d2aa5e70c9435a7a7dea60c0,Archive research code and evaluation results for semantic-photo-completion,0
+research/semantic-posterior-geometry,4a07aed9e9396305bcccfeb935d14c92f05943a1,Record the negative gallery-independent geometry test on the prespecified splits,0
+research/semantic-preimage-feasibility,e7cafc3f9dc4971d63edd880d57168769cc15ff8,Verify exact affine LayerNorm projection preimage without gradients,0
+research/semantic-prior-incidence,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/semantic-regional-mass-witness,336827efc707b0fe0323d3546ad91155e04e8712,Archive adaptive lexical restoration and query-level coverage outcomes,0
+research/semantic-retrieval-baselines,4c4487f4115a26e112b4f6fb7697fd6692dfb2ee,Archive research code and evaluation results for semantic-retrieval-baselines,0
+research/semantic-role-contrast,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/semantic-visual-information-audit,44cf3b102d12ffa86e74f774e78185743978200e,Archive research code and evaluation results for semantic-visual-information-audit,0
+research/semantic-vocabulary-bottleneck,9db8aca9be1db5a4a2581fa75246afa9a72f6085,Diagnose target-name vocabulary bottleneck with explicit information boundary,0
+research/semantic-witness-covers,756d846a9deccae8c421df435e8ac8be59dce8ca,Archive complete pilot and marginal-preserving controls,0
+research/semantic-witness-partitions,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/semantic-word-contrast,0d8b20c40a5232facd019292000f6ac43e3c9ee0,Quantify which word identity changes matter at matched probability mass,0
+research/shape-conditioned-caption,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/shape-evidence-graph-fusion,253cae1420f6469a3badca53062dfb932e76df7f,Evaluate a direct contour retrieval source beside two-view RGB,0
+research/shared-candidate-concepts,813a54e26869cdda3c56f36b5cfb2abd6a27d237,Compare shared semantic evidence on identical candidate groups,0
+research/shared-competition-readout,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/shared-concept-agglomeration,afc51fa8cf53f4f0135e797f168036364dc4d2a3,Normalize supplemental audit JSON line endings,0
+research/shared-concept-likelihood,dd6d73d7b661f3a56b2fc8eba4e3b2e23c186046,Report which semantic retrieval gains transfer and which rely on gallery priors,0
+research/shared-intruders,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/shared-noun-races,3f7ad723ca34a18d64a4c30abb143e18a3ca23bc,Archive research code and evaluation results for shared-noun-races,0
+research/shared-part-caption,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/shared-private-name-evidence,2f744ff20c0e36378fc334b2df68d859f8ad6ed1,"Archive the shared-name pilot, paired identity controls, and post-ranking explanations for actual errors",0
+research/shared-prompt-error,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/shared-query-distractors,c5d0eb7100b32ef226d53ac9417e0c642f744c9d,Disentangle the metric cutoff and gallery effects with identical positive sets,0
+research/shared-reference-choice,1fbbe9a0e7adda9e4844a693a436bee53eaf1c1a,Archive full unseen identification games and image-level tests,0
+research/shared-semantic-operators,1874ebbd97a1c90127d2d3f39e7699f0a574fb03,Archive full locked gallery-operator comparisons and associations,0
+research/shared-support-diagnosis,74054fe8819c997a8d02d9616be0983b9beebb97,Reject shared latent support after oracle correspondence controls,0
+research/shared-token-competition,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/shared-token-gain,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/sibling-key-value,5c90a3f898d4ecd488046779867aa5ad9f0f4e6c,Archive verified sibling key value mechanism diagnostic,0
+research/sibling-patch-components,a216945a0da32d82f4cb116e698be719372d7666,Archive sibling patch component analysis with independent reconstruction and exact metric replay,0
+research/sibling-read-factorial,2e5eac1b7f7c53584f94c7eac10d553998aacc92,Archive verified sibling query-memory-residual factorial,0
+research/sibling-state-interchange,088cc84b8005ce327048ac77723747f8bb7b9d35,Archive complete sibling-state curves with independent suffix and exact retrieval replay,0
+research/sibling-value-geometry,0a4d723e403a84cc9fe4c77b66f9a1bd7b0bc905,Archive verified value direction versus amplitude mechanism diagnostic,0
+research/sibling-value-sources,cd6f994320260a57578bf1e249be7946e71b9257,Archive verified penultimate sources of sibling patch value rescue,0
+research/side-fp49-b1-z,1684e00faebbba84d7efffae395245a71cde9b41,Archive the Ext-1 fixed-prefix checks with separate B1 and Z dictionaries,0
+research/signed-spatial-evidence,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/single-address-evidence,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/single-word-fragility,fa50adc2192a6f6db03ed7e827ee396a02cba2ee,Audit every single-word counterfactual and quantify top-K selection bias,0
+research/sith-dictionary-identification,851c2c323144b3f621043dd69a0a2d9cbfe46c49,Normalize the archived evaluator source trailing newline,0
+research/sith-query-task-control,7062b59533c13e12e73ef510fb472b676dd8e0f5,Archive SITH query-task control and failed semantic decomposition,0
+research/sketch-affine-evidence,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-asymmetric-support,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-attention-marginal,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-axis-ceiling,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-axis-factorial,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-axis-permutation,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-axis-rescue,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-axis-transfer,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-bilinear-evidence,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/sketch-both-hard,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-candidate-bound,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-canvas-fusion,ee6cb3083b3863880ce239f4bd33acec0185edb8,Fuse additional full-ink scales and mirrored sketch rankings,0
+research/sketch-centering,4c96226690cd8aa4da3d94f8fc45e223ca05a30a,Test the off-center hypothesis using natural redraws with spread held fixed,0
+research/sketch-channel-deletion,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-clue-centering,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-cluster-mass,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-common-order,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-competitive-evidence,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-competitor-loss,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-competitor-votes,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-conditional-mass,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-conditional-reserve,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-constant-response,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/sketch-contrast-transport,d06116ebb4e16758e30fc71041730363859baf24,"Audit contrast transport on full Sketchy, including unchanged geometry and failed interventions",0
+research/sketch-cosine-boundary,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-crossed-readouts,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/sketch-cutoff-control,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-dpp-marginal,dfd6b331b583d63046d360ab160e7375dab4398a,Archive research code and evaluation results for sketch-dpp-marginal,0
+research/sketch-evidence-constraint,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/sketch-evidence-projection,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-first-hit,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/sketch-fixed-word,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-flat-origin,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/sketch-full-protection,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-full-query-control,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-gate-divergence,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/sketch-head-confirmation,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-head-prediction,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-identity-exchange,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-ink-intercept,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/sketch-inverse-clues,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-inverse-specificity,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-inversion-span,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-layer-rivals,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-literal-protection,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-local-metric,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-name-absence,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-name-redundancy,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-odds-factorial,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-offset-attention,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-only-spatial,ba44317bf9ac962b0c5fbd31667386af66011cb8,Separate radial and remaining gains with the photo path fixed,0
+research/sketch-oracle-geometry,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-order-opportunity,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-pair-direction,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-path-intercept,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-photo-overlap,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-polarity-decomposition,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-power-control,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-prefix-competition,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-principal-transport,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/sketch-promoted-competition,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-protect-controls,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-proxy-reversal,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-query-factorial,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-rank-boundary,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-rank-budget,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-readout-disagreement,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-recovery-null,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-residual-expectation,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/sketch-residual-suppression,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-response-geometry,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-rival-all,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-rival-margin,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-routing-null,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-same-pair,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-selection-harm,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-set-containment,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/sketch-shape-binding,c0764cc2545043766a04f7b2ae936645ad15caad,Archive full KD-SBIR shape intervention and exact noun-selection headroom,0
+research/sketch-sibling-components,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-sibling-control,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-sign-null,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-stream-interaction,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-tail-mediation,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-tail-reserve,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-tail-substitution,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-text-collision,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-text-query,87f05d86a2d3623ea6018fc02bb229f8e063a120,Verify public text retrieval v23 and preserve causal controls,0
+research/sketch-text-reach,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-utility-order,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-view-graph-fusion,61be0cc9b06447d18312422730b36cb244630884,Separate sketch-view candidate unions from graph seed weighting,0
+research/sketch-visual-gain,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-vocabulary-control,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-vocabulary-turnover,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-word-agreement,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-word-balance,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-word-enrichment,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-word-neighbor-test,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-word-redundancy,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-word-specificity,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-word-sufficiency,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-word-swap,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-word-transfer,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketch-wrong-target,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/sketched-word-switch,f0b4677e968432e8158d0ae1b8d3d52fe650aa45,"Validate the source-specific localization, endpoint rotation and crossed word-pair controls",0
+research/source-ap-bound,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/source-diagnostics,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/source-excluded-kernel,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/sparse-concept-inversion,c84b32be5859eba98f5c46e32c2706b92dae9e0b,Archive research code and evaluation results for sparse-concept-inversion,0
+research/sparse-null-code-audit,96f968c74db38cf73a8dbae521ffbb0c4ce89681,Verify sparse activation patterns in frozen CLIP before causal intervention,0
+research/spatial-evidence-crossover,6f68c8147d70311d63e5e658aabb513ac9635213,"Reproduce the head crossover, word-spectrum exchange and projection controls from paired results",0
+research/spatial-prior-test,58852d6a03c8a32efedacb39117c68821eae0645,Estimate the contribution of a shared radial bias without reading any test-set statistics,0
+research/spatial-vote-mediation,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/spatial-word-dependence,6f044a5b4ed79928d3629bae0efb5ca3cc1b026d,Archive research code and evaluation results for spatial-word-dependence,0
+research/spatial-write-coupling,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/spectral-object-retrieval,4bc247df53132ba4da77dd353d904bf1624368a2,Archive locked measurements for a rejected transfer hypothesis,0
+research/spherical-partition-control,cbed809a4cbfd6d0e8c034a8474f5930b419e71e,Reject fixed-concentration spherical partition control with verified inference,0
+research/splice-sbir-transfer,f69c36fb48a1e6ee36d0d77966d5647a45336ccf,Preserve experiment reproduction sources,0
+research/split-contour,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/state-interchange,ded20c14177339cf3bcdb374fa5c1c0c481aa0e5,Archive research code and evaluation results for state-interchange,0
+research/static-patch-order,b07389b69bd66a3f85cbc543cccecc50d38aef60,Separate the visual retrieval effects of patch ordering and logit concentration,0
+research/static-patch-read,52a47b93865ba6e30ca7c8dd6e41a5f13e148c85,"Verify and report the locked static patch method on all 29,003 original queries",0
+research/static-score-attribution,d2dc0707658c51ead5e931b22d9cec9a8a4196a6,Account for the shift from direct cosine to the locked method over all 24 orders,0
+research/static-spatial-bias,dcd5f3b43cd5153f35569657f99629172e606fb8,Show opposite effects of between-ring and within-ring attention on class and location evidence,0
+research/stitch-isolated-alignment,1eee261cee53f1b7308c0c95ad021e2afdf0e1b2,Compare both STiTch transport directions and competing interpretations on clean CLIP,0
+research/stochastic-routing-control,66c02fcc10ef16855f71d2fb3fb65c852d655f75,Record failed forward-only stochastic routing control and verified evidence,0
+research/stroke-continuity-text,8169dcd87b805280950c8af20c60f35eeac86809,Verify and archive the stroke-continuity diagnostic against exact beta30,0
+research/stroke-cut-phase,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/stroke-gap-probe,0303287e24c4956d18a9a4ce56586a5fcebd5e25,Archive research code and evaluation results for stroke-gap-probe,0
+research/stroke-opacity-factorial,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/structural-rank-evidence,fe5a50070c69dca3f547eedf414cdbf28be92ee5,Audit the reference-tail hypothesis and preserve the negative conditional result,0
+research/structure-conditioned-agreement,31ce28e463fa6ab0186bab18462636ab53977469,Verify identical static replays and report the limited category effect of conditional agreement,0
+research/subspace-alignment-audit,a5db9ddb5bc4f85effe3527a2fc2aab7b99d2216,Archive negative canvas multiplicity result and contextual-token evidence,0
+research/successive-patch-writes,94537029a9cbbdab2b3d312b169df1c686ab24d9,Print the signed interaction for original queries and all five diagnostic controls,0
+research/support-contrast-diagnostic,9f28a545f0a4493fea72fc415229ecb627074c89,Archive support contrast diagnosis and distinguish compression from recoverable retrieval evidence,0
+research/tail-transport,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/target-mediated-context,020e8c16f7dc512faf54ad7fe2d03eae763e6f83,Reject target-mediated context after matched-position frozen text pilot,0
+research/target-side-oracle-audit,b63b51835fe206964986ed1c491f312492355a28,Identify sketch-side category errors with verified target-name oracle audit,0
+research/target-vocabulary-full,ab0a231f7bb6be72002e366cf71332a2811a47eb,Document overlapping vocabulary and donor gains and evaluation scope,0
+research/taxonomic-abstraction-diagnosis,fa39e699a3955597fd497fd66dc450f8dd376ce2,Verify lexical taxonomy diagnosis and document limited abstraction evidence,0
+research/taxonomic-naming-diagnosis,901eb1cab7639d78d9f7f553dc520a1900c3b016,Check taxonomic group naming against existing semantic evidence,0
+research/tca-independent-sbir,90b238d8394ee6a29fd9bca3fb1d6c886bfc0ea7,Archive independent TCA SBIR controls and resolve FP16 batch instability,0
+research/tda-stream-control,88bf1aba93b0d44c8a98ecc2832274c73a5cd6a8,Reject TDA stream adaptation with verified cache equations and order controls,0
+research/terminal-evidence-birth,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/test-time-register-control,a79a5ba4d4b6233757c66460074b2849472b2977,Audit published register selection threshold on frozen B32,0
+research/text-anchored-partition-control,a1804cf6357fbac873683979bef3db045bbb23e4,Reject text-anchored tree partition after verified three-benchmark pilot,0
+research/text-axis-nonlinearity,be5e2ac50cc7cb1db051aa7018fa687cf14aedfa,State the precise scope of the own-noun ceiling,0
+research/text-bottleneck-fibers,e4f64c4a143ceecd9cdf4f55cc16e7a723866ffa,Archive research code and evaluation results for text-bottleneck-fibers,0
+research/text-compression-audit,8419f435cfa02475a990529a3ede36d7646e0dd2,Archive full-query text compression findings and exact pair verification,0
+research/text-conditioned-visual-response,7b298e3457a8075894387e13e8c2f9af0f4aa5a9,Archive research code and evaluation results for text-conditioned-visual-response,0
+research/text-head-score,924ee97484b8adaee1d8e563728a11974984bf1c,Archive text-head offset audit and reject normalization interventions,0
+research/text-mediation,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/text-only-mmr,12ec1ec61b53a7e285a1544584af4475097ae9dd,Fix median convergence using safeguarded affine-space Newton refinement,0
+research/text-query-visual-fusion,4edcfec68e2ff0ca504bed559610b28218f7d56f,Evaluate frozen text queries with independent CLIP visual readouts,0
+research/text-residual-inverse-audit,794b69330288c072a9a7a68be0ddc7e58c00e331,Preserve experiment reproduction sources,0
+research/text-response-inversion,0c1432bf101a189b930db02b54ddbe76d594c24d,Archive nonlinear patch necessity audit and its negative inference gate,0
+research/text-retrieval-utility,27c8e9bc7153a77112d6cf6996323988ecc7fb16,Verify full official RGB results of text-only retrieval utility selection,0
+research/three-component-factorial,b4222a2c26c0da5902bccfa78412458249f45cdf,Archive full unseen factorial scores and paired query metrics,0
+research/token-grid-identification,6bd654613fdb66cd9e9fe3aa974f741957c77fb3,Record token-grid negative control and identify absent raster-detail contrast,0
+research/topfive-oracle,9c786f4517c259ee74fff0c2d0351d04058c7c93,Archive research code and evaluation results for multiview-anchor-transfer,0
+research/transfer-reconstruction,2a9d8513a017b7fa3b346202ffbf2fd3d8f1e93a,Measure held-out pair transfer and tune residual transport on a wider support,0
+research/transported-word-witness,648680790cb32e61a6ae7f4bbe8a12d39e566614,Archive full transported-word-witness trials and paired KD measurements,0
+research/two-mechanism-feasibility,3f285e902366acf43300c51c1268702c78012132,Verify full three-benchmark paired prior-art feasibility and ablations,0
+research/typographic-interaction-control,0b992e45ef5307f10d82d9e35040bfe03c019caa,Record typographic control rejection and adjacent prior art boundaries,0
+research/typographic-role,9bde85b33cbc5c13dc7dab53ce5ad494f7d21d33,Map diagnostic labels through official split indices and preserve failed sources,0
+research/uniform-write-origins,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/universal-self-similarity,81116309a3d589772cca5458c52ed0c4625c5eb0,Freeze a domain-neutral CLIP self-similarity graph on both Sketchy splits,0
+research/unseen-candidate-coverage,964014d87a8639d2bb410f646d56162f23f840fc,Archive equal-budget photo coverage and query-level failure examples for both full Sketchy splits,0
+research/value-origin-invariance,1934286cd29c0be7faeb1cd5c20797b042904f40,"Verify equivalent CLIP expressions, radial effects and robustness of the sketch query gain",0
+research/value-reachability,81816d68affb9a3085f7e56469333d8af5306c2d,Archive value reachability certificate and label-oracle utility with exact metric replay,0
+research/value-spectrum-control,a48c1e156e039132d9293715fbff873c00360e6e,Archive failed VO spectrum controls and exact paired evidence,0
+research/value-transfer-specificity,458f125a94688931a00a59d6abdf049398f4675f,Record donor specificity interpretation and next native evidence requirement,0
+research/view-consensus-retrieval,22b2033e1f4b464761b083911e71e50b85bf29ce,Archive locked measurements for a rejected transfer hypothesis,0
+research/view-hypotheses,d9f225607b92b9d52bd467af03192a8347fa2e05,Propose and select independently ranked sketch crops,0
+research/visible-attribute-context,e2c2261d8650aefeb3878ee93e205cfadab1e17b,"Archive visible-detail controls, class-conditioned errors and limits of the evidence",0
+research/visual-locked-transfer,8542ca242018ac9619d37586ea504e0eec38d9ea,P117 | Preserve locked transfer experiments and evaluation checks,0
+research/waffle-error-attribution,1a1604b53310e80c2ad40f418741ebd67191a0ea,Measure full WaffleCLIP side effects and finite-reader oracle limits,0
+research/waffle-seed-robustness,df22984b51f778f1e4b4249e744998bf8cb3dea7,Verify WaffleCLIP descriptor seed variability without selecting the best seed,0
+research/weight-moment-null,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/withheld-word-context,80345f727285fb0ef1988068cbde0884af21552c,Separate gallery dependence from cutoff changes for single decisive words,0
+research/within-image-redraw-subspace,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/within-source-direction,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/within-source-tradeoff,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/word-attribution-agreement,d9a2c02809da29958817d900ab4ed8e4d7ac26e5,Report conditional head agreement and score-matched failure cases,0
+research/word-bridge,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/word-channel-audit,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/word-competition-reference,033f6caec4e989e16ef8dfdbac1a201b9adbbcf5,Verify pilot retrieval and exact hard and expected deletions from fixed seen references,0
+research/word-conditional-patch-response,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/word-conditional-visual-verification,9ca1bb0860b2c1facc1da43c2003ef27373cd640,Archive locked Colab results and per-query evaluation for word-conditional-visual-verification,0
+research/word-disagreement,1e1980e798c145f39b37cd0d7debcb59b0538e3d,Verify top competitor and AP denominator effects on every pilot query,0
+research/word-layout-evidence,1da03b031eab185e11327543fbe102423887330d,Verify that sketch concentration drives the increase in lexical margins without increasing retrieval quality,0
+research/word-localization,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/word-null-control,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/word-order-intervention,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/word-order-transfer,7f332b1e79b8d001096f9d306c1b0e3a5a2e1906,Quantify rank and confidence damage separately across all six lexical factors,0
+research/word-order-transfer-test,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/word-path-intervention,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/word-response-parity,11d2661a26164bb02f04bf8d95c49f50e2744fdd,Archive research code and evaluation results for paired-detailed-language,1
+research/word-role-trajectory,2636716929f56078079a4ec1d7495b5af16c6c74,"Check matched log odds, residual contributions and opposite lexical roles across redraws",0
+research/word-spatial-agreement,c2dafe02ae145037b3fdf268b1fdaff2a88e2a50,"Verify full spatial evidence, decompose source gains and audit posterior-side limits",0
+research/word-specificity,0ea211b10fab34291054b6f35bd30bbf091179db,P163 | visual-attraction-specificity,1
+research/word-support-orthogonal,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/word-support-saturation,76c40fd015ad9a993c163aac8415488af012c46f,Prove a saturation confound for local word support and test its prior-invariant limit,0
+research/wordnet-description-renaming,1029e8b8232bffc17fbd5c37f2455da7d4e78436,"Archive negative WordNet pilot, full-gallery bounds, matched sources and blinded review",0
+research/writer-association,e04f01ef40504c31c564b8cfdf6853175ac83488,Allow task-specific adaptations as contributions and document the verified Ext-1 layer effects,1
+research/z-semantic-competition,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/z-without-open-images,4922e2062bfe5a10ca2e4fd114e44c05987736e5,Verify aggregate z transfer against frozen reference runs,1
+research/zero-crop-size-control,4f62879958516d2eb323987809b5180d2f809889,Close ZERO entropy selection with matched crop size ablation,0
+research/zero-sbir-control,4b1e97b6106d77da3f8fb186f6996074bea788ce,Evaluate ZERO voting with entropy and augmentation controls on Kaggle,0
+research/zero-target-control,61cec2f77fb7c6c976377243791a628593608451,Reject target-name ZERO control with verified voting and crop ablations,0
+research/zlap-sbir-control,b7c1e994c52d8eaa009a779b72f7ca4b51d7794f,Evaluate ZLaP semantic propagation without gradient solvers,0

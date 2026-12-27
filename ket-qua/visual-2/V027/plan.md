@@ -1,0 +1,7 @@
+# V027 · Đổi hướng patch hay đổi tỷ lệ với mã vị trí?
+
+Khóa 2026-12-27T18:50:54.911679+07:00. Trong nhóm cả 15 AP của V022 dưới 50, nguồn V016 lọt top 200 ở 495/3212 và 380/3047 sketch. Trên nhóm khó của V025, Uniform tăng 1,852 và 4,205 nhưng B trừ Uniform đạt −0,255 và 0,254. Dự đoán thành phần hướng tăng AP nhóm khó thêm trên 2 ở Ext‑2 và dương ở Ext‑1, tăng biên đúng ngoài nguồn trên cả hai split. Nếu chỉ thay đổi tỷ lệ nội dung so mã vị trí, Radial cũng làm được.
+
+Tái dùng Uniform V025. Theo SimAM (Yang và cộng sự, ICML 2021, Hình 3), μ=mean(X), d=(X−μ)², G=sigmoid(0,5+d/(4(Σd/48+0,0001))). Đặt U=X−unit(μ)‖mean(XG)−μ‖. Trước mã vị trí, C trừ trung bình theo chiều kênh từng patch. X và U sau C có hướng e, f và chuẩn r, t. B thay phần này bằng rf, Radial dùng te, Uniform dùng tf, V016 dùng re. Null khớp góc từng patch bằng dịch vòng hướng can thiệp một kênh, Angle khớp góc đầu ra theo Radial. Giữ P01. Tách Q/P so FP và CQ/CP so CLS. Không dò. Chi phí thêm O(49×768) một sketch, không thêm lượt encoder cho riêng B. Khác patch-style-invariance ở vị trí trước ln_pre và khớp chuẩn từng patch.
+
+Mẫu 23, 12 sketch mỗi lớp, đủ gallery. Nhóm khó chỉ hậu kiểm. Giữ khi hơn V016, SR, QprojSR và QprojSham ít nhất 2 điểm Ext‑1 với CI95 dương và bỏ lớp vẫn dương, bền Ext‑2, vượt đối chứng cơ chế, tăng top 200 và sửa hơn phá AP ngoài nguồn. Bootstrap lớp 10000 seed 42. TU khóa. Hai T4, 8 luồng đọc và 2 luồng chấm mỗi split.

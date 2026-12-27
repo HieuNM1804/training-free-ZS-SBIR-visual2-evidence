@@ -1,0 +1,1 @@
+Kiểm tra V014. Trên 512 ảnh và hai sketch kiểm thử mỗi split, đường tính bỏ phép chiếu phải khớp FP từng bit. Giữ sáu ca cách ly. So toàn bộ bảng điểm với V014 đã lưu. Không chấm thêm phương pháp.

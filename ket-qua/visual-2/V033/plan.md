@@ -1,0 +1,7 @@
+# V033 · Tách hướng và mẫu số LayerNorm ở value của sketch
+
+Khóa 2026-12-27T20:16:08.845438+07:00. V032 lặp mẫu V031 thấy nhóm luôn sau hạng 1.000 ngoài nguồn trên Ext‑1 mất 0,240 điểm khi đổi riêng value, mất 0,003 khi đổi riêng key. Trừ cùng một vector d trước LayerNorm vừa làm đổi nội dung từng patch vừa thay đổi tỷ lệ. Dự đoán giữ tỷ lệ mới mà trả nội dung cũ sẽ giảm phần mất. Có thể tỷ lệ mới không mang tín hiệu hữu ích. V013 kiểm tra tích chéo tại key. V033 xét phần chung do kênh đổi dấu ở V030. Chưa khẳng định mới.
+
+Giữ photo P01 và Qproj. d như V031. Gọi u là residual từng patch sau block 11, C trừ trung bình trên kênh, σ(x)=sqrt(mean(C(x)²)+eps). Mọi biến thể dùng key từ LN(u−d). B thay value bằng γC(u)/σ(u−d)+β, Numerator dùng γC(u−d)/σ(u)+β. KeyOnly giữ LN(u) ở value, BothPaths dùng LN(u−d) ở value. Kiểm tra tái dựng. Null tráo tỷ lệ σ(u)/σ(u−d), Angle cùng góc quanh KeyOnly theo Null. Thêm hai phép lấy moment mỗi patch và c_fc, c_proj gộp. Không dò. Giữ bảy mốc, CQ/CP, Q/P.
+
+Mẫu 28 không trùng, 300/252 sketch, seed 42, toàn gallery. Dự đoán B vượt BothPaths trên Ext‑1 ít nhất 0,20 điểm trong nhóm luôn sau hạng 1.000 ngoài nguồn so với V016 theo phân rã V032, giữ tăng ở Ext‑2. Đo riêng BothPaths so V016 trên Ext‑2. Giữ khi B vượt cả V016, SR, Psham, QprojSR, QprojSham ít nhất 2 mAP@all Ext‑1 và trên 1 mAP@200 Ext‑2, CI95 ghép theo lớp 10.000 lần và khi bỏ từng lớp dương, hơn các đối chứng cơ chế, tăng ròng trên một ảnh đúng ngoài nguồn mỗi sketch ở top 200 và sửa hơn phá khối lượng AP ngoài nguồn. Thiếu thì loại. TU khóa.

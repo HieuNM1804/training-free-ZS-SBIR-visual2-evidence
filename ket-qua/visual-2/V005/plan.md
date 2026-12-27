@@ -1,0 +1,7 @@
+# V005 · Đồng thuận về phần do chọn patch
+
+27/12/2026. Trước khi gửi. V004 hạ trọng số patch có ảnh hưởng lớn, làm hỏng 66,69 triệu cặp so SR ở Ext‑1. P139 thay hình học theo trọng số cố định. Kiểm tra khả năng chỉ phần do chọn patch thiếu xác nhận giữa các head gây sai. Giả thuyết ngược là từng head độc lập chọn đúng chi tiết hiếm mà các head khác bỏ qua.
+
+Giữ nguyên attention FP. Với m_h là value đã gộp, u_h là trung bình đều, L_h là cột ánh xạ FP của head h, đặt d_h=L_h(m_h−u_h). Đặt r_h bằng cosine của d_h với tổng d_j của các head còn lại, bằng 0 khi một vector bằng 0. Đọc m_h + r_h (m_h−u_h) rồi chiếu FP như cũ. Tổng ảnh hưởng khi attention đều bằng 0. Chỉ có một vector tại đầu ra mỗi phương pháp. Không thay pixel, không dùng thông tin chéo ảnh. Chi phí thêm 12 phép chiếu 64×512 và 12 cosine nội bộ mỗi ảnh, không điều chỉnh tham số.
+
+Mẫu thứ tư không trùng 3 pilot, RNG 42 tiếp sau V004, 12 mỗi lớp và toàn bộ photo, hai split phát triển. Giữ bảy mốc V003. B hai phía, Q và P riêng trên FP, CQ và CP riêng trên CLS. Null tráo r giữa head, Angle cùng góc đổi với B theo Null, Raw dùng m thay m−u để tính r. Không tuyển ablation. B phải hơn từng mốc mạnh ≥2 điểm Ext‑1, CI95 ghép lớp 10.000 lượt seed 42 dương, bỏ từng lớp không đảo dấu, tăng Ext‑2 CI dương. Dự đoán B thắng các đối chứng cơ chế với CI dương, tăng biên cặp sai sâu ở SR, tăng ròng số dương top 200 và sửa hơn phá ngoài ảnh nguồn. Trượt thì loại. Giữ kiểm tra hòa, cách ly, ngưỡng và cách dựng góc pilot2 V004. Khóa TU. Phép thử tự đề xuất, chưa khẳng định mới.

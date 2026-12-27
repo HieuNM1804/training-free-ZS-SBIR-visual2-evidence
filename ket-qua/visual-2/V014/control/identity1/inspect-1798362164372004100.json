@@ -1,0 +1,104 @@
+{
+  "sha": "ab2f5d5817f63a606bb531da3ea683d8c278d48bfdf7e11b68d7e53bb8c4efb2",
+  "ps": "    PID S     ELAPSED COMMAND\n   4650 Z       02:22 python3\n",
+  "1": {
+    "done": {
+      "scores": {
+        "0-0.npy": "5c7e4dc04f7ebdce395d7f5c3a80e122f8ac25d1bd278380ffccda7dda1faf12",
+        "1-0.npy": "5c7e4dc04f7ebdce395d7f5c3a80e122f8ac25d1bd278380ffccda7dda1faf12",
+        "1-1.npy": "2ea523034c1bb2098285b574c79366fdb98fcc9cb16140dc519af945efec5eb8",
+        "1-2.npy": "5c7e4dc04f7ebdce395d7f5c3a80e122f8ac25d1bd278380ffccda7dda1faf12",
+        "2-0.npy": "2ea523034c1bb2098285b574c79366fdb98fcc9cb16140dc519af945efec5eb8",
+        "2-1.npy": "5c7e4dc04f7ebdce395d7f5c3a80e122f8ac25d1bd278380ffccda7dda1faf12",
+        "3-0.npy": "87b7765c90030d7def0ba2d8ebf930a0734bf10869457d3d9487b0b003d3044c",
+        "4-0.npy": "6607e2544ce42d1702407452e5c86122a9296928f2d8f6b2876e26c96865264d",
+        "5-0.npy": "8b1d15f0c7500cce547f7b9c5f8cdded6f771071021afd7201cdcdb0a138eec3"
+      },
+      "proof": {
+        "numeric_and_fixed": true,
+        "exact_rank_metrics": true,
+        "passed": true
+      },
+      "identity_exact": true,
+      "devices": "0"
+    },
+    "log": "20, 12512, 12514, 12515, 12600, 12640, 12707, 12743, 12802, 12857, 12898, 12939, 12948, 13140, 13290, 13371, 13372, 13443, 13465, 13515, 13537, 13541, 13563, 13569, 13612, 13628, 13644, 13648, 13677, 13725, 13769, 13800, 13831, 13939, 13940, 14032, 14109], 'denied': ['AF_INET', 'AF_INET6'], 'torch': '2.11.0+cu130', 'numpy': '2.1.3', 'ids_sha': ['29a43dcf5f73b526c875d793e8d761fe9177a87569c4e56ba862c08c39825b7e', '2ceb483d56e3367320ce7c4df566fa72fc73595c260dd4e963d4ef4f7b175b12'], 'config': '067036fb3fcc129044705dafdae62e51a1c307e72346a1130cc208aa2ac92071'}\naudit ok\ncomplete\n",
+    "exits": [
+      {
+        "status": 0,
+        "rejected": true
+      },
+      {
+        "status": 0,
+        "rejected": true
+      },
+      {
+        "status": 0,
+        "rejected": true
+      },
+      {
+        "status": 0,
+        "rejected": true
+      },
+      {
+        "status": 0,
+        "rejected": true
+      },
+      {
+        "status": 0,
+        "rejected": true
+      }
+    ],
+    "stderr": []
+  },
+  "2": {
+    "done": {
+      "scores": {
+        "0-0.npy": "192836b541aaad0502f1e40a897578db7a466f29621a3dc2f359b05d1a34c4b6",
+        "1-0.npy": "192836b541aaad0502f1e40a897578db7a466f29621a3dc2f359b05d1a34c4b6",
+        "1-1.npy": "3ef2c9e699e634db4e3114d15c0eca2356d27a27d14ce3cbd47a3787b6ca145f",
+        "1-2.npy": "192836b541aaad0502f1e40a897578db7a466f29621a3dc2f359b05d1a34c4b6",
+        "2-0.npy": "3ef2c9e699e634db4e3114d15c0eca2356d27a27d14ce3cbd47a3787b6ca145f",
+        "2-1.npy": "192836b541aaad0502f1e40a897578db7a466f29621a3dc2f359b05d1a34c4b6",
+        "3-0.npy": "13f3a66b2e1973433b787fde6bdc6cdb2d9daaed4fb8bd7205255f05d2a4ab69",
+        "4-0.npy": "d8cb7f9cf8c930dd86eaecaeb21832caf0a46aa808e61fe2ed4f69b64b5400bb",
+        "5-0.npy": "e4e44b93565089a125f0ed0c15deaceb7bac410854b4a9227547ed864533f805"
+      },
+      "proof": {
+        "numeric_and_fixed": true,
+        "exact_rank_metrics": false,
+        "passed": true
+      },
+      "identity_exact": true,
+      "devices": "1"
+    },
+    "log": "73, 11059, 11072, 11128, 11169, 11229, 11230, 11303, 11351, 11442, 11451, 11504, 11533, 11543, 11610, 11614, 11628, 11639, 11672, 11706, 11740, 11780, 11852, 11857, 12059, 12153, 12197, 12208, 12220, 12248, 12355, 12405, 12457, 12520, 12625, 12649, 12683], 'denied': ['AF_INET', 'AF_INET6'], 'torch': '2.11.0+cu130', 'numpy': '2.1.3', 'ids_sha': ['4121b063536b15de769a78833bcfda71c7c42f2cd0438125c8a0ed2cffac457e', 'c3efb0634fb6a0072690a01ba06952c855873a941a74c6299193ccb69f4822c6'], 'config': '067036fb3fcc129044705dafdae62e51a1c307e72346a1130cc208aa2ac92071'}\naudit ok\ncomplete\n",
+    "exits": [
+      {
+        "status": 0,
+        "rejected": true
+      },
+      {
+        "status": 0,
+        "rejected": true
+      },
+      {
+        "status": 0,
+        "rejected": true
+      },
+      {
+        "status": 0,
+        "rejected": true
+      },
+      {
+        "status": 0,
+        "rejected": true
+      },
+      {
+        "status": 0,
+        "rejected": true
+      }
+    ],
+    "stderr": []
+  }
+}

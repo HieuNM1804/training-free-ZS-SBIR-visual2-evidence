@@ -1,0 +1,7 @@
+# V014 · Tín hiệu hình ảnh theo hướng mã vị trí
+
+Khóa trước khi chạy 2026-12-27T15:50:13.339505+07:00. Trên toàn tập V003, SR và Psham cùng dưới 50 AP ở 3695 và 4010 sketch. Nếu biết trước hàng tốt hơn cho từng sketch chỉ thêm 0,111 và 0,315 điểm so với SR. V011 thay key ở cuối thất bại. Kiểm tra cơ chế khác ở đầu vào Transformer. Nhánh patch-input-domain tách năng lượng bộ lọc, patch-style-invariance chuẩn hóa theo kênh trong từng ảnh. Ở đây chỉ thay phần conv1 đã mã hóa có hướng mà encoder dùng để phân biệt vị trí.
+
+Trừ trung bình kênh C. Từ 49 mã vị trí p lấy Q trực chuẩn bằng QR của C(p_i−p_49) cho i=1..48. Với c=C(conv1), chiếu u=c−QQᵀc. Khôi phục chuẩn u bằng chuẩn c, cộng lại trung bình kênh và mã vị trí gốc, chạy tới FP. Chi phí hai phép nhân với Q 768×48 mỗi patch, QR một lần cho checkpoint. Không đổi pixel. Null dịch vòng Q một hàng cùng hạng. Angle dùng hướng Null cùng góc với B so FP. Unscaled bỏ bước khớp chuẩn. Chạy bốn trạng thái CLS, hai phía riêng so FP và 7 mốc V003. Các can thiệp dùng chung conv1, chạy riêng phần sau. Không tuning.
+
+Nếu tín hiệu nội dung giả vị trí làm đảo biên, B cần vượt SR và Psham ≥2 điểm Ext‑1, CI95 dương và bỏ từng lớp vẫn dương, bền trên Ext‑2, hơn Null và Angle, thêm đúng ròng top 200 cả hai, khôi phục khối lượng AP ngoài nguồn nhiều hơn phá. Loại nếu thiếu. Giả thuyết ngược là các hướng này mang hình dạng hữu ích. Mẫu thứ 12, 12 sketch/lớp không trùng, gallery đủ. Bootstrap 10000 lần theo lớp, seed 42. TU khóa. Hai GPU như V012. Chưa có kết luận về tính mới.

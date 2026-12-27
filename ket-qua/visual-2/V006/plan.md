@@ -1,0 +1,5 @@
+# V006 · Đếm mềm patch ở block đầu
+
+27/12 trước pilot. V005 phá 30.270.753 cặp so SR Ext‑1. Lặp nội dung có thể làm mất nét hiếm, hoặc bảo vệ tính liên tục. Từ conv1 trước vị trí, trừ trung bình kênh và chuẩn hóa từng patch z. Đặt d_i = max(1, sum_j max(z_i·z_j,0)^2). Trong attention 1, chia trọng số patch cho d rồi chuẩn hóa lại để giữ khối lượng CLS. Các block sau giữ nguyên tới FP. Không gộp hay bỏ patch. Xem Jégou và Zisserman CVPR 2014 và ToMe 2210.09461. Ý tưởng chống lặp đã có. Thêm Gram 49×49 mỗi ảnh. Mỗi phép một lần qua encoder, ba đối chứng riêng ngoài B.
+
+Mẫu thứ năm 12 mỗi lớp seed 42 như V005. Giữ bảy mốc và bốn trạng thái. Null tráo d, Angle cùng góc theo Null chỉ để chẩn đoán, Reverse nhân d. B hơn từng mốc mạnh ít nhất 2 điểm Ext‑1, bỏ lớp dương, thắng đối chứng và tăng Ext‑2 với CI95 dương, bootstrap cụm lớp 10.000 seed 42. Phải sửa hơn phá ngoài nguồn và tăng dương top 200. Nếu trượt loại. Không tuning. Khóa TU.
