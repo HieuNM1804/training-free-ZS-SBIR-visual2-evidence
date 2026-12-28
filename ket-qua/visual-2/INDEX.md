@@ -72,6 +72,7 @@ Cập nhật 28/12/2026. [Lô V058–V066](STATUS-V066.md) · [Kết quả tới
 |[V066](V066/README.md)|visual2-directional-envelope|Loại. So QprojSR −7,605 và −3,009. [Lô](V066/pilot1/launch.json)|
 |[V067](V067/README.md)|visual2-fp-factorial|Full. FAR−AR +11,101 và +7,023. [Lô](V067/full2/launch.json)|
 |[V068](V068/README.md)|visual2-query10-relay|Loại. B−FP −0,089 và +0,190. [Lô](V068/pilot1/launch.json)|
+|[V069](V069/README.md)|visual2-content-reread|Loại. B−FP −6,748 và −2,096. [Lô](V069/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
