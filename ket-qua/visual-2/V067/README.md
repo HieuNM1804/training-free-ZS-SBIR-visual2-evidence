@@ -87,3 +87,7 @@ Trên 14.179 sketch Ext‑1, với mỗi cấu hình cố định, đẩy mọi 
 Cả 28 hàng đều dưới 80. QprojSR cao nhất đạt 79,652 với CI95 theo lớp [75,641 đến 83,482]. Bỏ từng lớp được 78,945 đến 80,404, có 19/25 lần dưới 80. Kết luận chỉ đúng trên tập cố định. Không áp dụng cho AP@200. Với Ext‑2, ngay cả cho AP tuyệt đối ở nhóm cả 28 hàng đều có tối đa 50 ảnh đúng trong top 200 cũng chỉ đưa QprojSR tới 77,063 nếu giữ nguyên các sketch khác.
 
 [Giới hạn 1.000](tail_bound.csv) · [Mã](tail_bound.py) · [Nhóm](hit_groups.csv) · [Mã](hit_groups.py) · [Cận lỏng](order_bound.csv) · [Mã](order_bound.py). Giải nén V067/full2 và V094/pilot1 trước khi tính lại.
+
+## Đổi gallery và bản vẽ
+
+Kaggle xác nhận 2.231 sketch, 400 nguồn và 2.205 photo chung thuộc 4 lớp. Với QprojSR, 323 sketch có ảnh nguồn sau hạng 1.000 ở Ext‑1. Lặp ở Ext‑2 với 273 lượt (84,5%). Thay bằng bản vẽ khác cùng nguồn cho kỳ vọng 145,42 (45,0%). Tính trên toàn bộ 2.231 lượt, chênh 5,72 điểm phần trăm [4,88 đến 6,62], bỏ lớp còn 5,37 đến 6,13. Bốn lớp cùng dấu, bootstrap lớp 10.000 lần, seed 42. Hai gallery có phần chung, đây là liên hệ hậu kiểm. [Bảng](same_source_summary.csv) · [Mã](same_source_control.py).
