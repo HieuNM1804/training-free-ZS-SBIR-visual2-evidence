@@ -23,3 +23,11 @@ Tương quan giữa tăng AP chính V085 so QprojSR và tăng phần mất APall
 Khoảng tin cậy 95% dùng bootstrap ghép theo lớp 10.000 lần. B chỉ hơn Equal 0,020 và 0,018 điểm. Chưa thể quy lợi ích cho việc cô lập các cặp head. V086 giảm 3,269 mAP@all so FP ở Ext‑1, riêng sửa photo giảm 3,178. Cần giữ thông tin CLS phía photo khi kiểm tra cơ chế mới.
 
 [Ví dụ](pilot1/examples.csv) · [Biên nhận](pilot1/receipt.sha256) · [Mẫu cũ V085](../V085/README.md) · [Mẫu cũ V086](../V086/README.md)
+
+## Hậu kiểm theo hạng ban đầu của ảnh đúng
+
+Cố định nhóm theo hạng QprojSR ban đầu và theo dõi từng ID sang bảng V085. Trên mẫu V087, ảnh đúng ngoài nguồn trong các nhóm 1–200, 201–1.000 và sau 1.000 đóng góp lần lượt +0,076, +0,177 và +0,028 điểm vào thay đổi mAP@all Ext‑1. Ảnh nguồn đóng góp trực tiếp +0,0006. Ở Ext‑2 các giá trị tương ứng là +0,177, +0,332, +0,030 và +0,0018 trên mAP@all. Phép phân rã này chỉ áp dụng cho AP toàn bảng. Chỉ số chính của Ext‑2 vẫn là mAP@200.
+
+Ở Ext‑1, tổng số cặp sửa ít hơn số cặp hỏng. Với mỗi ảnh đúng, phần mất APall bằng số ảnh sai đứng trước chia cho tích giữa số ảnh đúng và hạng của ảnh. Vì vậy hai cặp đảo thứ tự có thể ảnh hưởng khác nhau đến AP. Ở nhóm 201–1.000, CI95 của phần tăng là [0,031 đến 0,340] và [0,053 đến 0,622]. Nhóm sau hạng 1.000 có CI95 chứa 0 trên cả hai split.
+
+[Bảng chi tiết](rank_cost.csv) · [Tính lại](rank_cost.py)
