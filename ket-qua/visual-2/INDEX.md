@@ -75,6 +75,7 @@ Cập nhật 28/12/2026. [Lô V058–V066](STATUS-V066.md) · [Kết quả tới
 |[V069](V069/README.md)|visual2-content-reread|Loại. B−FP −6,748 và −2,096. [Lô](V069/pilot1/launch.json)|
 |[V070](V070/README.md)|visual2-readout-components|Loại. [Lô](V070/pilot2/launch.json)|
 |[V071](V071/README.md)|visual2-tangent-support|Loại. [Lô](V071/pilot1/launch.json)|
+|[V072](V072/README.md)|visual2-channel-tail|Loại. [Lô](V072/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
