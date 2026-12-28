@@ -1,0 +1,7 @@
+# V104 · Tách hướng do các patch ít được chọn ở từng ảnh
+V103 chiếu cùng hướng lên ảnh và sketch nên hạng trùng khi chỉ chiếu photo. V079 đổi nguồn query. V078 giữ thứ tự hay phân bố. Ở đây kiểm tra thành phần trên các vùng ít được chọn có gây nhầm giữa lớp. Giải thích ngược là các vùng này mang hình dạng nhận diện hoặc chỉ trừ hướng chung cũng đủ.
+
+Với logit FP L và value V trên 49 patch, đặt d là vector đọc FP từ softmax(−L)V trên cùng ảnh. Thay x bằng unit(x−〈x,d〉d), giữ x nếu phần dư gần 0. x là Qproj cho sketch, SR cho photo. B cả hai, Q và P từng bên, CQ CP ghép CLIP. Null tráo 49 vị trí của −L, Angle khớp góc theo Null. Reverse nhân đôi thành phần d. Equal dùng đọc đều. Opposite dùng d thay x. Thêm một lần softmax và gộp value mỗi ảnh. Không thêm tham số. Cần B hơn Equal, Null, Angle, Reverse và QprojSham, thu ≥0,5 APall ngoài nguồn từ nhóm ban đầu sau 1000 và ≥1 ảnh đúng ngoài nguồn top 200 mỗi sketch ở cả hai. Kiểm tra trực tiếp B−P và B−Q.
+
+
+Khóa 2026-12-29T03:45:23.169419+07:00. Nhánh research/visual2-opposite-read, commit gốc 7ee6c8f5203f671a52f20676eb41a09d3bffa725. Dùng mẫu V103, 300 và 252 sketch, toàn gallery, seed 42, bootstrap ghép theo lớp 10.000 lần và bỏ từng lớp. Dự đoán hơn Null, Angle với CI95 dương, tăng ròng ảnh đúng ngoài nguồn top 200 và khối lượng AP, hơn đối chứng mạnh ≥2 điểm Ext‑1 với CI95 dương và bền trên Ext‑2. Nhắm +5 so với đối chứng mạnh nhất trên cả hai. TU khóa. Chạy python -B visual2/submit.py pilot1 rồi fetch.py pilot1 từ worktree trên train.ipynb. Chưa xác lập mới.
