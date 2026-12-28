@@ -5,8 +5,8 @@ from contextlib import contextmanager
 import shutil, sys, hashlib, subprocess, json, zipfile, urllib.request
 
 REPO = 'HieuNM1804/training-free-ZS-SBIR-visual2-evidence'
-COMMIT = '48e1796aef2a3b5761c98aab7e8541c1daed200a'
-INDEX = 'e1f9f939a215c08cadd3842243e4396c00e1149bb350eeb38d08cadc716effef'
+COMMIT = '74736c7b2ddee329b688fac8ee1539b5b103d882'
+INDEX = '968a9f22c045f9680b2a04d5afc9cb9d39c6b24415a0d28497a5c7b69625c747'
 
 def fetch(name, expected):
     url = f'repos/{REPO}/contents/ket-qua/visual-2/{name}?ref={COMMIT}'
@@ -40,6 +40,10 @@ def open_run(key):
                 if hashlib.sha256(data).hexdigest() != h:
                     raise ValueError(name)
                 store(name, data)
+        if key == 'V108/pilot1':
+            for name, digest in {'split1/moves.csv': '38195338cc6adf7b13a07d098bc328402eecdab7eae139220447dbbac5de0577', 'split2/moves.csv': '848cb50deead263aa19964b0e0971d3cf849d71830911d5d4487197a6d2c22fd'}.items():
+                if not (root / name).exists():
+                    store(name, fetch(key + '/' + name, digest))
         yield root
 
 @contextmanager
