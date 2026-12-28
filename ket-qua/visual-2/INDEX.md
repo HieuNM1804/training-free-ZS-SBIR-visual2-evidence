@@ -109,6 +109,7 @@ Cập nhật 29/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 |[V103](V103/README.md)|visual2-isotropic-write|Loại phép chiếu từ MLP11, kiểm tra tương đương khi chiếu photo. [Lô](V103/pilot1/launch.json)|
 |[V104](V104/README.md)|visual2-opposite-read|Loại chiếu theo các patch ít được chọn. [Lô](V104/pilot1/launch.json)|
 |[V105](V105/README.md)|visual2-spatial-gate|Loại thay đổi phân bố nhận CLS theo vị trí. [Lô](V105/pilot1/launch.json)|
+|[V106](V106/README.md)|visual2-joint-tail|Lặp lỗi theo photo. [Lô](V106/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
