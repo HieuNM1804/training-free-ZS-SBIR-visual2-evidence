@@ -7,3 +7,11 @@ Ngoài nguồn, 45.158/51.153 và 40.922/46.581 lượt sau hạng 1.000 của Q
 Loại cả hai nguồn khỏi từng cặp sketch cùng lớp. Với một lượt bị bỏ sót chung, sketch khác cũng bỏ sót photo đó trong 48,05% và 54,10% lượt. Kỳ vọng khi tráo ID photo trong lớp là 29,63% và 35,31%. Chênh +18,42 [13,24 đến 24,77] và +18,79 [12,39 đến 27,28] điểm phần trăm. Tất cả lớp cùng dấu, bỏ từng lớp còn 17,27 đến 20,15 và 17,11 đến 20,67. Bootstrap 10.000 lần theo lớp. Liên hệ này chưa xác định nguyên nhân.
 
 [Đề cương](plan.md) · [Đối chiếu](overlap.py) · [Số liệu](overlap.csv) · [Tập trung lỗi](concentration.csv) · [Mã](pilot1/code.tgz) · [Biên nhận](pilot1/receipt.sha256)
+
+## Giữ riêng từng sketch để kiểm tra độ lặp
+
+Trong lớp, bỏ cả 12 photo nguồn. Với mỗi sketch, đánh dấu một photo khó nếu cả ba cách đọc xếp nó sau hạng 1.000 ở ít nhất 6 trong 11 sketch khác. Đo lại trên sketch được giữ riêng rồi lấy trung bình. Đây là hậu kiểm trong cùng mẫu phát triển. Không dùng thông tin nhóm để truy hồi.
+
+Ở Ext‑1, tỷ lệ cả ba cách đọc cùng bỏ sót là 72,85% trong nhóm khó và 15,56% ở phần còn lại, chênh 57,29 điểm phần trăm [48,95 đến 64,92]. Ở Ext‑2 là 70,74% và 17,49%, chênh 53,25 [44,12 đến 62,03]. Tất cả lớp cùng dấu. Với QprojSR chỉ 1,63% và 2,75% nhóm khó vào top 200. Nhãn nhóm được định nghĩa từ lỗi lặp nên chưa chứng minh nguyên nhân thuộc về encoder photo.
+
+[Mã](held_out.py) · [Chênh lệch theo phương pháp và bỏ từng lớp](held_out.csv)
