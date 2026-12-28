@@ -89,6 +89,7 @@ Cập nhật 28/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 |[V083](V083/README.md)|visual2-repeat-sign|Loại. So QprojSR −3,717 và −3,647. [Lô](V083/pilot1/launch.json)|
 |[V084](V084/README.md)|visual2-permutation-covariance|Loại. [Lô](V084/pilot1/launch.json)|
 |[V085](V085/README.md)|visual2-cross-head-moment|Loại. [Lô](V085/pilot1/launch.json)|
+|[V086](V086/README.md)|visual2-cls-transition|Loại. [Lô](V086/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
