@@ -78,6 +78,7 @@ Cập nhật 28/12/2026. [Lô V058–V066](STATUS-V066.md) · [Kết quả tới
 |[V072](V072/README.md)|visual2-channel-tail|Loại. [Lô](V072/pilot1/launch.json)|
 |[V073](V073/README.md)|visual2-tail-denominator|Loại. [Lô](V073/pilot1/launch.json)|
 |[V074](V074/README.md)|visual2-hidden-increment|Loại. [Lô](V074/pilot1/launch.json)|
+|[V075](V075/README.md)|visual2-position-quantiles|Loại. [Lô](V075/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
