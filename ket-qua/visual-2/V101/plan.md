@@ -1,0 +1,7 @@
+# V101 · Hướng và chuẩn query từng head trước khi nhân key
+
+V067 FP hơn NP 5,420 và 2,539, nhưng chỉ hơn đồng thời cả hai đối chứng mạnh ở 5/25 và 5/21 lớp. P175 tách độ lệch chuẩn logit sau nhân key. V078 đổi thứ tự logit. V101 dùng chuẩn Euclid query ở checkpoint gốc. Chuẩn này phụ thuộc tham số hóa QK, không khẳng định bất biến.
+
+Với F là query CLS khởi tạo và N là query tự nhiên ở block 12, B dùng unit(F)‖N‖ riêng từng head, Reverse dùng unit(N)‖F‖. Đối chiếu FP, NP, B, Reverse khi thay cả hai phía, khi chỉ đổi sketch và khi chỉ đổi photo so với FP. Giữ 49 key và value và đầu đọc tuyến tính FP. Nếu chuẩn 0 giữ query gốc. Null dịch vòng hướng F một head, giữ chuẩn N. Angle theo Null cùng góc với B quanh FP. Equal dùng hướng hằng Wq beta+bq và chuẩn N. CQ và CP ghép CLIP. Một lần CLIP, thêm 12 chuẩn và 49 tích vô hướng mỗi head, vector 512. Dự đoán B−Reverse ≥2 và FP−B trong ±1 trên cả hai split với CI95. Đối thuyết hiệu do chuẩn hoặc tương tác.
+
+Khóa 2026-12-29T02:53:25.014807+07:00. Nhánh research/visual2-query-factor, commit gốc 7ee6c8f5203f671a52f20676eb41a09d3bffa725. Dùng mẫu 39, 300 và 252 sketch, toàn gallery, seed 42, bootstrap ghép theo lớp 10.000 lần và bỏ từng lớp. Dự đoán hơn Null, Angle với CI95 dương, tăng ròng ảnh đúng ngoài nguồn top 200 và khối lượng AP, hơn đối chứng mạnh ≥2 điểm Ext‑1 với CI95 dương và bền trên Ext‑2. Nhắm +5 so với đối chứng mạnh nhất trên cả hai. TU khóa. Chạy python -B visual2/submit.py pilot1 rồi fetch.py pilot1 từ worktree trên train.ipynb. Chưa xác lập mới.
