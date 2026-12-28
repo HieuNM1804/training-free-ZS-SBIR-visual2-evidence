@@ -73,3 +73,9 @@ Với đầu đọc NP, số lớp tăng điểm ở cả hai phép thử riêng
 ## So sánh FP với hai đối chứng mạnh
 
 [Hiệu A trừ B](stronger.csv) · [Mã tính lại](stronger.py) sau khi giải nén full2/results.zip. Hậu kiểm trên toàn bộ từng split. Dùng 10.000 bootstrap ghép theo lớp, seed 42. Kiểm tra bỏ từng lớp. So cả hai đối chứng để tránh chỉ báo cáo hàng thuận lợi.
+
+## Giới hạn nếu chỉ sửa sketch mà CLIP gốc thắng
+
+Dùng nhãn sau chấm, CLIP thắng QprojSR trên 501/14.179 và 1.601/12.694 sketch. Chọn CLIP đúng ở các trường hợp này chỉ tăng 0,123 [0,038 đến 0,238] và 1,580 [0,586 đến 2,737] điểm. Nếu gán AP tuyệt đối cho mọi sketch ấy và giữ nguyên phần còn lại, mức cao nhất là 74,390 và 76,807. Thay QprojSR bằng QprojSham cho 74,298 và 76,817. Đây là các cận có điều kiện trên toàn bộ hai split, không dùng để chọn cấu hình khi suy luận. Bootstrap 10.000 lần theo lớp, seed 42.
+
+[Mã](recovery.py) · [Bảng](recovery.csv)
