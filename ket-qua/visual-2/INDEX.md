@@ -1,6 +1,6 @@
 # Nhật ký visual‑2
 
-Cập nhật 28/12/2026. [Lô V058–V066](STATUS-V066.md) · [Kết quả tới V057](STATUS-V052.md) · [Pilot V047](V047/README.md) · [Báo cáo V046](STATUS-V046.md) · [Báo cáo V038](STATUS-V038.md) · [Tiến độ V031](STATUS-V031.md) · [Tiến độ V030](STATUS-V030.md) · [Tiến độ V029](STATUS-V029.md) · [Tiến độ V028](STATUS-V028.md) · [Tiến độ V026](STATUS-V026.md). [Giao thức](GOAL-visual.md) · [Lịch sử Sketchy](history.csv). Các worktree `visual2-*` cùng xuất phát từ P120 `7ee6c8f5203f671a52f20676eb41a09d3bffa725`, nhánh tương ứng `research/visual2-*`. Không dùng checkout chung để chạy. Khóa TU. Từ V058 chỉ dùng `train.ipynb`. Lần chạy mới phải dùng tên chưa tồn tại. Chưa có ứng viên đủ điều kiện.
+Cập nhật 28/12/2026. [V067–V079](STATUS-V079.md) · [Lô V058–V066](STATUS-V066.md) · [Kết quả tới V057](STATUS-V052.md) · [Pilot V047](V047/README.md) · [Báo cáo V046](STATUS-V046.md) · [Báo cáo V038](STATUS-V038.md) · [Tiến độ V031](STATUS-V031.md) · [Tiến độ V030](STATUS-V030.md) · [Tiến độ V029](STATUS-V029.md) · [Tiến độ V028](STATUS-V028.md) · [Tiến độ V026](STATUS-V026.md). [Giao thức](GOAL-visual.md) · [Lịch sử Sketchy](history.csv). Các worktree `visual2-*` cùng xuất phát từ P120 `7ee6c8f5203f671a52f20676eb41a09d3bffa725`, nhánh tương ứng `research/visual2-*`. Không dùng checkout chung để chạy. Khóa TU. Từ V058 chỉ dùng `train.ipynb`. Lần chạy mới phải dùng tên chưa tồn tại. Chưa có ứng viên đủ điều kiện.
 
 |Mã và kế hoạch|Nhánh|Quyết định và bước tiếp|
 |---|---|---|
