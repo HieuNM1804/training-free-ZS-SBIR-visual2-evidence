@@ -1,0 +1,8 @@
+# V107 · Giới hạn trọng số patch theo phần chung của hai lần đọc
+V106 ghi nhận lỗi lặp theo photo, nhưng nhóm khó của CLIP không cho cùng kết luận với nhóm ba hàng. Tách hiệu FP thay riêng SR phía photo, giữ sketch Qproj, và ngược lại. Giả thuyết mới là vùng hút chú ý muộn mà CLS ở block 11 không xác nhận gây nhầm lớp trên photo. Đối thuyết vùng mới mang thông tin cần thiết. Khác V105 sửa key nhiều tầng.
+
+Đặt a là phân bố FP block 12 và c là phân bố CLS tự nhiên block 11 trên 49 patch, mỗi phân bố lấy trung bình 12 head sau softmax. Tính g_i=min(1,c_i/a_i). Nhân trọng số patch theo g rồi chuẩn hóa lại mỗi head, giữ nguyên value. Cùng g cho ba thành phần của SR. B=P chỉ sửa photo, Q chỉ sketch trên Qproj, Opposite hai bên. Null tráo c, Angle cùng góc theo Null, Reverse đổi a và c, Equal thay c bằng đều. Một vector 512 chiều, một cosine. Chi phí thêm đọc hàng CLS và tính 49 tỷ số. Không chỉnh hệ số.
+
+Dự đoán B hơn QprojSham và Reverse, tăng tỷ lệ vào top 1.000 nhóm khó ≥1 điểm phần trăm ở cả hai định nghĩa V106, không mất ở nhóm khác và tăng ròng top 200. Nhóm xác định bằng 11 sketch còn lại chỉ sau khi chấm. Không dùng nhãn hoặc thống kê gallery để tính điểm.
+
+Khóa 2026-12-29T04:29:55.361612+07:00. Nhánh research/visual2-shared-mass, commit gốc 7ee6c8f5203f671a52f20676eb41a09d3bffa725. Dùng mẫu V106, 300 và 252 sketch, toàn gallery, seed 42, bootstrap ghép theo lớp 10.000 lần và bỏ từng lớp. Dự đoán hơn Null, Angle với CI95 dương, tăng ròng ảnh đúng ngoài nguồn top 200 và khối lượng AP, hơn đối chứng mạnh ≥2 điểm Ext‑1 với CI95 dương và bền trên Ext‑2. Nhắm +5 so với đối chứng mạnh nhất trên cả hai. TU khóa. Chạy python -B visual2/submit.py pilot1 rồi fetch.py pilot1 từ worktree trên train.ipynb. Chưa xác lập mới.
