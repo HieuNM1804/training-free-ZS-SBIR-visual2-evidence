@@ -1,0 +1,1 @@
+{"path": "/kaggle/working/visual2/V068/pilot1", "sha": "80abbf567d671be627b74cb72a016cef608f47d89b19ebc24f001d3ec68b6b10", "queue": 2936, "progress": {"split1": "04000.npz", "split2": "04000.npz"}, "jobs": [3084, 2949], "note": "Staged only on first attempt, queued per free GPU after V067."}

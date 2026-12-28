@@ -1,0 +1,18 @@
+cpus 4
+index, name, utilization.gpu [%], memory.used [MiB]
+0, Tesla T4, 21 %, 1623 MiB
+1, Tesla T4, 23 %, 1411 MiB
+
+1 6 ['check.json', 'index.json', '02000.json', '01000.json'] coverage ['29a43dcf5f73b526c875d793e8d761fe9177a87569c4e56ba862c08c39825b7e', '2ceb483d56e3367320ce7c4df566fa72fc73595c260dd4e963d4ef4f7b175b12']
+audit ok
+index ready 1c56a8027beed19f91037273bdedb48e56ea789898de79700a146ca5b21dd91b 66.99970482199933
+sealed 1000
+sealed 2000
+
+2 6 ['check.json', 'index.json', '02000.json', '01000.json', '03000.json'] coverage ['4121b063536b15de769a78833bcfda71c7c42f2cd0438125c8a0ed2cffac457e', 'c3efb0634fb6a0072690a01ba06952c855873a941a74c6299193ccb69f4822c6']
+audit ok
+index ready 380531501a0f2d006e998b4acdeb4c85ecef951f95f2e375a88f4bc4841911bb 47.5469618169991
+sealed 1000
+sealed 2000
+sealed 3000
+

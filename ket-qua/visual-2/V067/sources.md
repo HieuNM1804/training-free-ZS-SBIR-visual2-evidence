@@ -1,0 +1,7 @@
+# V067 · Nguồn và giới hạn của phép so sánh
+
+[Chew và cộng sự, mục 5.2](https://arxiv.org/html/2604.05971v1#S5.SS2) loại tự chú ý của CLS cuối và phân phối lại khối lượng lên patch. V067 thực hiện AR bằng softmax trên 49 patch ở từng head, giữ đầu ra CLS với residual và MLP. [Đối chiếu P148](https://github.com/HieuNM1804/training-free-ZS-SBIR/blob/ab3dc7ddd394a71ec54b1e827ae4a19908be98a3/docs/results/visual-study/P148/README.md). Không dùng visual prompting.
+
+[Gandelsman và cộng sự, mục 3–4](https://arxiv.org/abs/2310.05916) phân rã cập nhật CLS theo patch và head. [ClearCLIP, mục 3.3](https://arxiv.org/abs/2407.12442) tách attention khỏi đường residual và MLP để đọc đặc trưng cho dự đoán dày. Đầu đọc NP/FP giữ phép QK cho một query tổng hợp, dùng thông điệp đã trừ tâm và chiếu với hệ số gamma, bỏ bias và phần còn lại của đường CLS. Chênh lệch NP−AR kết hợp nhiều thay đổi. Phép thử không quy toàn bộ hiệu ứng cho residual, cũng không phải tái lập đầu đọc QQ cho từng patch của ClearCLIP.
+
+[FP nội bộ](https://github.com/HieuNM1804/training-free-ZS-SBIR/blob/d1c724f3/tf_sbir/static_patch_read.py) dùng query từ CLS khởi tạo kèm vị trí, giữ key và value từ ảnh đang đọc. FP−NP và FAR−AR cô lập thay đổi query ở hai cách đọc. Hiệu hai chênh lệch đo tương tác. Kiểm tra tác động khi thay từng phía bằng 4 cấu hình trên từng cạnh của bảng 2×2. Đây là kiểm chứng trên hai tập phát triển, chưa chứng minh tính mới của phép toán hoặc khả năng tổng quát ra ngoài Sketchy.

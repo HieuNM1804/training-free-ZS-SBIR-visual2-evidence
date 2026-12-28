@@ -70,6 +70,8 @@ Cập nhật 28/12/2026. [Lô V058–V066](STATUS-V066.md) · [Kết quả tới
 |[V064](V064/README.md)|visual2-coherence-recurrence|Tái lập V062. Ảnh đúng mới vào cũng vào sai lớp nhiều hơn 11,86 và 15,59 điểm phần trăm. [Lô](V064/pilot1/launch.json)|
 |[V065](V065/README.md)|visual2-pair-coherence|Loại. So QprojSR −0,307 và −0,440. [Lô](V065/pilot1/launch.json)|
 |[V066](V066/README.md)|visual2-directional-envelope|Loại. So QprojSR −7,605 và −3,009. [Lô](V066/pilot1/launch.json)|
+|[V067](V067/README.md)|visual2-fp-factorial|Full. FAR−AR +11,101 và +7,023. [Lô](V067/full2/launch.json)|
+|[V068](V068/README.md)|visual2-query10-relay|Loại. B−FP −0,089 và +0,190. [Lô](V068/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
