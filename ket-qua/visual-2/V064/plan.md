@@ -1,0 +1,5 @@
+# V064 · Một photo có tăng hạng cho nhiều sketch khác lớp?
+
+Khóa 2026-12-28T15:29:56.833216+07:00. Hậu kiểm V062. Tại Ext‑2, 96 sketch tăng 1.532 lượt và 103 sketch mất 1.531 lượt trong top 200 so QprojSR. V053 đếm ảnh thường tìm thấy. V064 dùng cùng pilot 39 đã biết, đối chiếu V016 vì V062 chỉ nhân điểm V016 với hệ số theo photo. Giả thuyết cùng một photo được kéo lên ở cả sketch đúng và sai lớp. Đối thuyết thành viên mới chủ yếu phù hợp một lớp.
+
+Chạy lại nguyên worker V062, không đổi điểm. Evaluator sau chấm lưu ID top 200 của V016, B và QprojSR, lớp photo và tỷ lệ điểm B/V016 trên sketch có mẫu số tuyệt đối lớn nhất cho mỗi photo. Kiểm tra từng điểm và từng ID. Đếm số lượt vào mới và số ảnh khác biệt. Đếm tỷ lệ lượt vào đúng có cùng photo cũng vào mới ở ít nhất một sketch khác lớp và đối chiếu với ảnh đúng còn giữ. Loại từng ảnh nguồn theo truy vấn. Ghép lớp 10.000 lần, seed 42, dùng tỷ lệ theo lớp có mẫu số dương. Chỉ giữ giả thuyết về lỗi lặp nếu chênh lệch dương ở cả hai split và CI95 dương. Không gán nguyên nhân dựa vào tương quan. Không tăng cỡ mẫu hoặc dùng thống kê khi truy hồi. Chi phí thêm lưu ID tại evaluator. TU khóa.

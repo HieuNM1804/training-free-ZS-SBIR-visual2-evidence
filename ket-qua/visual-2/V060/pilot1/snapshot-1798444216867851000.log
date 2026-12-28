@@ -1,0 +1,7 @@
+cpus 4
+index, name, utilization.gpu [%], memory.used [MiB]
+0, Tesla T4, 0 %, 0 MiB
+1, Tesla T4, 0 %, 0 MiB
+
+1 0 [] 
+2 0 [] 

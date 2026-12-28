@@ -1,0 +1,6 @@
+work /kaggle/working kaggle True input True python 3.13.16
+CPUs 4 free GiB 19.5 existing False
+checkpoint 1
+gpu=index,name,memory.used,memory.total,utilization.gpu 0 0, Tesla T4, 0, 15360, 0
+1, Tesla T4, 0, 15360, 0
+compute-apps=pid,used_gpu_memory 0 

@@ -1,6 +1,6 @@
 # Nhật ký visual‑2
 
-Cập nhật 28/12/2026. Goal đang mở. [Kết quả tới V057](STATUS-V052.md) · [Pilot V047](V047/README.md) · [Báo cáo V046](STATUS-V046.md) · [Báo cáo V038](STATUS-V038.md) · [Tiến độ V031](STATUS-V031.md) · [Tiến độ V030](STATUS-V030.md) · [Tiến độ V029](STATUS-V029.md) · [Tiến độ V028](STATUS-V028.md) · [Tiến độ V026](STATUS-V026.md). [Giao thức](GOAL-visual.md) · [Lịch sử Sketchy](history.csv). Các worktree `visual2-*` cùng xuất phát từ P120 `7ee6c8f5203f671a52f20676eb41a09d3bffa725`, nhánh tương ứng `research/visual2-*`. Không dùng checkout chung để chạy. Khóa TU. Chỉ dùng 2.ipynb. Lần chạy mới phải dùng tên chưa tồn tại. Chưa có ứng viên đủ điều kiện.
+Cập nhật 28/12/2026. [Lô V058–V066](STATUS-V066.md) · [Kết quả tới V057](STATUS-V052.md) · [Pilot V047](V047/README.md) · [Báo cáo V046](STATUS-V046.md) · [Báo cáo V038](STATUS-V038.md) · [Tiến độ V031](STATUS-V031.md) · [Tiến độ V030](STATUS-V030.md) · [Tiến độ V029](STATUS-V029.md) · [Tiến độ V028](STATUS-V028.md) · [Tiến độ V026](STATUS-V026.md). [Giao thức](GOAL-visual.md) · [Lịch sử Sketchy](history.csv). Các worktree `visual2-*` cùng xuất phát từ P120 `7ee6c8f5203f671a52f20676eb41a09d3bffa725`, nhánh tương ứng `research/visual2-*`. Không dùng checkout chung để chạy. Khóa TU. Từ V058 chỉ dùng `train.ipynb`. Lần chạy mới phải dùng tên chưa tồn tại. Chưa có ứng viên đủ điều kiện.
 
 |Mã và kế hoạch|Nhánh|Quyết định và bước tiếp|
 |---|---|---|
@@ -61,6 +61,15 @@ Cập nhật 28/12/2026. Goal đang mở. [Kết quả tới V057](STATUS-V052.m
 |[V055](V055/README.md)|visual2-read-write-pair|Loại. So V016 giảm 8,043 và 6,069. Cùng mẫu V052. [Lô](V055/pilot1/launch.json)|
 |[V056](V056/README.md)|visual2-frame-residual|Loại. So Recon giảm 0,947 và 1,688. Mẫu V052. [Lô](V056/pilot1/launch.json)|
 |[V057](V057/README.md)|visual2-cls-competition|Loại. So V016 giảm 0,057 và tăng 0,147. [Lô](V057/pilot1/launch.json)|
+|[V058](V058/README.md)|visual2-interleaved-patches|Loại. So QprojSR −1,935 và −3,667. [Lô](V058/pilot1/launch.json)|
+|[V059](V059/README.md)|visual2-signed-evidence|Loại. So QprojSR −1,112 và −0,600. [Lô](V059/pilot1/launch.json)|
+|[V060](V060/README.md)|visual2-conditional-moment|Loại. So QprojSR −0,164 và −0,260. [Lô](V060/pilot1/launch.json)|
+|[V061](V061/README.md)|visual2-region-repetition|Loại. So QprojSR −1,551 và −0,646. [Lô](V061/pilot1/launch.json)|
+|[V062](V062/README.md)|visual2-patch-coherence|Loại. So QprojSR −5,025 và +0,457. [Lô](V062/pilot1/launch.json)|
+|[V063](V063/README.md)|visual2-filter-centroid|Loại. So QprojSR −0,152 và −0,405. [Lô](V063/pilot1/launch.json)|
+|[V064](V064/README.md)|visual2-coherence-recurrence|Tái lập V062. Ảnh đúng mới vào cũng vào sai lớp nhiều hơn 11,86 và 15,59 điểm phần trăm. [Lô](V064/pilot1/launch.json)|
+|[V065](V065/README.md)|visual2-pair-coherence|Loại. So QprojSR −0,307 và −0,440. [Lô](V065/pilot1/launch.json)|
+|[V066](V066/README.md)|visual2-directional-envelope|Loại. So QprojSR −7,605 và −3,009. [Lô](V066/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 

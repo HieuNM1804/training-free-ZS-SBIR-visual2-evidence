@@ -1,0 +1,9 @@
+cpus 4
+index, name, utilization.gpu [%], memory.used [MiB]
+0, Tesla T4, 11 %, 0 MiB
+1, Tesla T4, 0 %, 0 MiB
+
+1 2 ['check.json'] ed': ['AF_INET', 'AF_INET6'], 'torch': '2.11.0+cu130', 'numpy': '2.1.3', 'ids_sha': ['29a43dcf5f73b526c875d793e8d761fe9177a87569c4e56ba862c08c39825b7e', '2ceb483d56e3367320ce7c4df566fa72fc73595c260dd4e963d4ef4f7b175b12'], 'config': '603f5d108acc9f1075dd6441578e2871052b8ad6ff232725c885ef97978350e8'}
+
+2 4 ['check.json'] ed': ['AF_INET', 'AF_INET6'], 'torch': '2.11.0+cu130', 'numpy': '2.1.3', 'ids_sha': ['4121b063536b15de769a78833bcfda71c7c42f2cd0438125c8a0ed2cffac457e', 'c3efb0634fb6a0072690a01ba06952c855873a941a74c6299193ccb69f4822c6'], 'config': '603f5d108acc9f1075dd6441578e2871052b8ad6ff232725c885ef97978350e8'}
+

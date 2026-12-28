@@ -1,0 +1,5 @@
+# V065 · Độ đồng thuận có phù hợp giữa hai miền?
+
+Khóa 2026-12-28T15:39:30.027115+07:00. V064 thấy ảnh đúng mới vào top 200 cũng vào với sketch sai lớp thường hơn 11,86 và 15,59 điểm %. Kiểm tra hệ số tương thích riêng cho mỗi cặp. Đối thuyết lợi ích chỉ do giảm biên độ thay đổi điểm. Kế thừa độ dài trung bình của V062 và tích tensor V060. Vector độc lập 1024 chiều (c x, sqrt(1−c²) x) với x là hướng V016, c là độ đồng thuận riêng từng ảnh V062. Một cosine bằng cosine V016 nhân cos chênh lệch góc arccos(c). Chi phí chỉ mục gấp đôi V016.
+
+Null tráo chuẩn theo vùng photo như V062. Angle dùng c sketch 1/√2 cố định. Reverse dùng c sketch bằng 1 như V062. Equal bỏ chuẩn vùng photo khi tính c. Opposite đổi hai tọa độ hệ số photo. Giữ mốc gốc, sửa riêng và cả hai trên CLIP và FP. Dự đoán B hơn ba đối chứng đầu, giảm chênh lệch lặp sai lớp V064 và thu thêm ròng trên 1 ảnh đúng ngoài nguồn mỗi sketch so QprojSR. Giữ nếu tăng ít nhất 2 điểm Ext-1 và trên 1 Ext-2 so V016, SR, Psham, QprojSR và QprojSham với CI95 bootstrap lớp 10.000 và bỏ lớp dương. Mẫu 39, 300/252, seed 42, đủ gallery. Không dùng thống kê khi suy luận. TU khóa. Chưa tuyên bố mới.
