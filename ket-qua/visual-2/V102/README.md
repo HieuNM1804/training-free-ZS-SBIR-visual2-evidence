@@ -27,3 +27,11 @@ Từ QprojSR sang B, top 200 theo evaluator có 7.964/10.107 và 5.446/7.127 lư
 Trung vị 39,60 và 41,21 ms mỗi sketch cho 27 hàng. Không tinh chỉnh hệ số theo hai tập này. Chưa có bằng chứng về tính mới. Tiếp theo cần kiểm tra liệu hệ số chung có làm đổi hạng các ảnh đúng nằm sâu hay chỉ tái hiện kết quả FP. Để chạy lại phân tích, giải nén kết quả V067/full2 và pilot1 của V087, V101, V102 theo đúng thư mục.
 
 [Kế hoạch](plan.md) · [Mã](pilot1/code.tgz) · [Biên nhận](pilot1/receipt.sha256) · [Kiểm thử](test_factor.py) · [Tái lập](replicate.py) · [Hiệu ghép](replicate.csv) · [Hai phía](factors.csv) · [Thứ tự](order.csv) · [Hạng](crossings.csv) · [Chi phí](pilot1/cost.csv)
+
+## Hậu kiểm hạng sâu và giới hạn của việc chọn hệ số
+
+Trên Ext‑1, chênh lệch phần mất AP toàn bảng do ảnh đúng sau hạng 1.000 đóng góp +0,815 [0,325 đến 1,341] trong +1,156 của FP so Q. Với RelativeQ so Q là +0,779 trong +1,130. Trên Ext‑2 phần sau 1.000 đóng góp +0,746 [0,228 đến 1,318] trong +1,184 mAP@all của FP so Q. Phép tách này chỉ dùng AP toàn bảng, không phân rã AP@200. Tập ảnh sau hạng 1.000 có thể thay đổi giữa các hàng.
+
+Ngay cả khi dùng nhãn sau chấm để chọn hàng tốt nhất trong FP, Q, CommonQ, RelativeQ riêng cho từng sketch, điểm chỉ đạt 70,370 và 66,975. So QprojSham vẫn −1,750 [−3,404 đến −0,159] và −0,685 [−2,987 đến 1,331]. Đây là giới hạn của việc chọn trong bốn bảng đã đo trên mẫu này. Dừng hướng chọn hệ số. Cần thay đổi thông tin được chiếu vào embedding.
+
+[Mã hậu kiểm](depth.py) · [Điểm và khoảng tin cậy](depth.csv)
