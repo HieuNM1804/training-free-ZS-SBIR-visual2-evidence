@@ -1,6 +1,6 @@
 # Nhật ký visual‑2
 
-Cập nhật 28/12/2026. [V067–V079](STATUS-V079.md) · [Lô V058–V066](STATUS-V066.md) · [Kết quả tới V057](STATUS-V052.md) · [Pilot V047](V047/README.md) · [Báo cáo V046](STATUS-V046.md) · [Báo cáo V038](STATUS-V038.md) · [Tiến độ V031](STATUS-V031.md) · [Tiến độ V030](STATUS-V030.md) · [Tiến độ V029](STATUS-V029.md) · [Tiến độ V028](STATUS-V028.md) · [Tiến độ V026](STATUS-V026.md). [Giao thức](GOAL-visual.md) · [Lịch sử Sketchy](history.csv). Các worktree `visual2-*` cùng xuất phát từ P120 `7ee6c8f5203f671a52f20676eb41a09d3bffa725`, nhánh tương ứng `research/visual2-*`. Không dùng checkout chung để chạy. Khóa TU. Từ V058 chỉ dùng `train.ipynb`. Lần chạy mới phải dùng tên chưa tồn tại. Chưa có ứng viên đủ điều kiện.
+Cập nhật 28/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STATUS-V066.md) · [Kết quả tới V057](STATUS-V052.md) · [Pilot V047](V047/README.md) · [Báo cáo V046](STATUS-V046.md) · [Báo cáo V038](STATUS-V038.md) · [Tiến độ V031](STATUS-V031.md) · [Tiến độ V030](STATUS-V030.md) · [Tiến độ V029](STATUS-V029.md) · [Tiến độ V028](STATUS-V028.md) · [Tiến độ V026](STATUS-V026.md). [Giao thức](GOAL-visual.md) · [Lịch sử Sketchy](history.csv). Các worktree `visual2-*` cùng xuất phát từ P120 `7ee6c8f5203f671a52f20676eb41a09d3bffa725`, nhánh tương ứng `research/visual2-*`. Không dùng checkout chung để chạy. Khóa TU. Từ V058 chỉ dùng `train.ipynb`. Lần chạy mới phải dùng tên chưa tồn tại. Chưa có ứng viên đủ điều kiện.
 
 |Mã và kế hoạch|Nhánh|Quyết định và bước tiếp|
 |---|---|---|
@@ -83,6 +83,7 @@ Cập nhật 28/12/2026. [V067–V079](STATUS-V079.md) · [Lô V058–V066](STAT
 |[V077](V077/README.md)|visual2-repeated-pair|Loại. So QprojSR −0,311 và −0,446. [Lô](V077/pilot1/launch.json)|
 |[V078](V078/README.md)|visual2-order-mass|Loại. Thứ tự không đủ giải thích chênh FP và NP. [Lô](V078/pilot1/launch.json)|
 |[V079](V079/README.md)|visual2-affine-query|Loại. So FP −6,204 và −2,257. [Lô](V079/pilot1/launch.json)|
+|[V080](V080/README.md)|visual2-head-quantiles|Loại. So QprojSR −2,089 và −2,219. [Lô](V080/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
