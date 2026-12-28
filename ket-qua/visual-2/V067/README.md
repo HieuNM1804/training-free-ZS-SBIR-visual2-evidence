@@ -32,3 +32,9 @@ Thay query riêng phía photo khi đọc patch tăng 2,922 điểm Ext‑1 và c
 [Phương pháp](plan.md) · [Nguồn](sources.md) · [Mã](full2/code.tgz) · [So sánh](full2/contrasts.csv) · [Tách hai phía](full2/sides.csv) · [Lỗi](full2/changes.csv) · [Ví dụ](full2/examples.csv) · [Chi phí](full2/cost.csv) · [Biên nhận](full2/receipt.sha256) · [Kiểm tra](audit.py)
 
 Lượt hợp lệ dùng tag full2. Cấu hình full1 dừng trước khi chạy vì công cụ cũ trỏ sai notebook. Hai T4 dùng 2.031 và 1.642 giây theo đồng hồ đánh giá gồm 28 cấu hình, trung vị 45,82 và 42,15 ms mỗi sketch. Chạy từ train.ipynb, 14.179 và 12.694 sketch, gallery 17.100 và 12.552 photo, TU khóa.
+
+## Phân tích hậu nghiệm về 28 bảng xếp hạng
+
+Nếu dùng nhãn thật để chọn một bảng xếp hạng tốt nhất riêng cho từng sketch, điểm tăng từ 73,70 lên 74,92 trên Ext‑1 và từ 73,54 lên 77,12 trên Ext‑2 khi mở rộng từ 15 lên 28 bảng. Trong nhóm từng có AP dưới 50 ở cả 15 bảng, chỉ 211/3.212 và 529/3.047 sketch vượt lên mức 50. Đây chỉ là giới hạn của phép chọn giữa những bảng đã đo. Không dùng để suy luận hay đánh giá mô hình mới.
+
+[Số liệu](oracle.csv) · [Mã](oracle.py) · Giải nén results.zip trong full2 trước khi chạy.
