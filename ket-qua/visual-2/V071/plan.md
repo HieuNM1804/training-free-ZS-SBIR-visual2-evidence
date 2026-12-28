@@ -1,0 +1,9 @@
+# V071 · Khớp phương sai theo hướng tiếp tuyến
+
+Khóa 2026-12-28T17:49:37.772630+07:00. V067 quan sát khi cho phép chọn 28 bảng bằng nhãn chỉ 211/3212 và 529/3047 sketch có AP dưới 50 trước đó vượt lên 50. V060 chỉ biểu diễn profile head. V066 cộng cực trị vô hướng. Thử giữ hướng trong 512 kênh của từng vùng. Tham khảo [Bilinear CNN](https://arxiv.org/abs/1504.07889), không nhận mới ở phép tích ngoài.
+
+Sửa trước chạy 2026-12-28T17:51:21.629539+07:00. Loại bản nháp vì ghép hai cosine. Thử biểu diễn một moment bậc hai không tâm. Dùng q=Qproj và p=P01. D_i là phần đóng góp của patch i vào p trước chuẩn hóa. Đặt u_i=unit(p + t_i / ‖D_i‖) với t_i = D_i − p(pᵀD_i). Tính Φ(x) bằng tam giác trên của tích ngoài [1/√8, x_g] với chính nó trên 8 nhóm 64 kênh liên tiếp, nhân √2 ngoài đường chéo. Mã sketch là unit(Φ(q)), mã photo là unit(Σ ‖D_i‖ Φ(u_i)). Chỉ một cosine giữa hai mã độc lập. Hằng số để phân biệt x và −x. Không dùng các tích chéo khác nhóm để vừa bộ nhớ.
+
+Null quay phần tiếp tuyến trong hệ tọa độ đưa p về trục đầu bằng phản xạ Householder, giữ đúng góc và Gram các vùng. Angle dùng Φ(p) khi bỏ toàn bộ t_i. Reverse đảo dấu t_i. Equal thay ‖D_i‖ bằng 1. Opposite thay q bằng FP. Q/P chỉ thay một phía so FP, CQ/CP so CLIP, phía giữ nguyên qua Φ. Identity vẫn là V016. Tách riêng tác dụng của phép nâng bằng Angle. 17.160 số fp32 mỗi ảnh và mỗi cách đọc.
+
+Dự đoán giảm hạng sâu và tăng ròng ảnh đúng ngoài nguồn top 200 nếu vùng bổ sung ngữ nghĩa. Đối thuyết phương sai chỉ phản ánh nền, hoặc tăng cả điểm sai. Phải thắng Null và V016 với CI95 dương, tăng ≥2 điểm Ext‑1 so các đối chứng mạnh và dương Ext‑2. Nhắm +5 ở cả hai. B cũng cần hơn Angle. Mẫu 39, 300/252 sketch, cả gallery. Seed 42, bootstrap ghép lớp 10.000 lần và bỏ lớp, TU khóa. python -B visual2/submit.py pilot1 rồi fetch.py pilot1.

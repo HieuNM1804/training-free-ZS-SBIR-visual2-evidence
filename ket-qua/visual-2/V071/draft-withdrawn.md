@@ -1,0 +1,7 @@
+# V071 · Khớp phương sai theo hướng tiếp tuyến
+
+Khóa 2026-12-28T17:49:37.772630+07:00. V067 quan sát khi cho phép chọn 28 bảng bằng nhãn chỉ 211/3212 và 529/3047 sketch có AP dưới 50 trước đó vượt lên 50. V060 chỉ biểu diễn profile head. V066 cộng cực trị vô hướng. Thử giữ hướng trong 512 kênh của từng vùng. Tham khảo [Bilinear CNN](https://arxiv.org/abs/1504.07889), không nhận mới ở phép tích ngoài.
+
+V016 cho q=Qproj và p=P01. Gọi D_i là phần đóng góp của patch i qua attention và phép chiếu P01, t_i = D_i − p(pᵀD_i). Chuẩn hóa Frobenius sau trừ trace/512 lần I, ký hiệu H. Chấm một cosine của [q, H(qqᵀ)] và [p, H(Σ t_i t_iᵀ)] đã chuẩn hóa. Nén tam giác trên nhân căn 2 ngoài đường chéo. Không cập nhật theo cặp. Null xoay q từng cặp kênh chỉ ở phần bậc hai. Angle dùng đối chứng dịch vòng 1 kênh. Reverse đổi dấu phần bậc hai. Equal chỉ đo hướng bậc hai. Opposite dùng FP thay q. Một phía còn lại FP hoặc CLIP đệm 0, Identity là V016.
+
+Dự đoán giảm hạng sâu và tăng ròng ảnh đúng ngoài nguồn top 200 nếu vùng bổ sung ngữ nghĩa. Đối thuyết phương sai chỉ phản ánh nền, hoặc tăng cả điểm sai. Phải thắng Null và V016 với CI95 dương, tăng ≥2 điểm Ext‑1 so các đối chứng mạnh và dương Ext‑2. Nhắm +5 ở cả hai. Chi phí mỗi ảnh 131840 số fp32. Mẫu 39, 300/252 sketch, cả gallery. Seed 42, bootstrap ghép lớp 10.000 lần và bỏ lớp, TU khóa. python -B visual2/submit.py pilot1 rồi fetch.py pilot1.
