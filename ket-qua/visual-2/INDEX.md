@@ -98,6 +98,7 @@ Cập nhật 28/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 |[V092](V092/README.md)|visual2-matched-azimuth|Không còn ưu thế khi ghép độ dịch chuyển. [Lô](V092/pilot1/launch.json)|
 |[V093](V093/README.md)|visual2-cls-prior|Loại thay query CLS cố định theo độ sâu. [Lô](V093/pilot1/launch.json)|
 |[V094](V094/README.md)|visual2-detail-sign|Loại thay dấu tích chi tiết trong attention đầu. [Lô](V094/pilot1/launch.json)|
+|[V095](V095/README.md)|visual2-unique-choice|Loại điều kiện chọn riêng patch. [Lô](V095/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
