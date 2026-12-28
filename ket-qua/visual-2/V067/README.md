@@ -79,3 +79,11 @@ Với đầu đọc NP, số lớp tăng điểm ở cả hai phép thử riêng
 Dùng nhãn sau chấm, CLIP thắng QprojSR trên 501/14.179 và 1.601/12.694 sketch. Chọn CLIP đúng ở các trường hợp này chỉ tăng 0,123 [0,038 đến 0,238] và 1,580 [0,586 đến 2,737] điểm. Nếu gán AP tuyệt đối cho mọi sketch ấy và giữ nguyên phần còn lại, mức cao nhất là 74,390 và 76,807. Thay QprojSR bằng QprojSham cho 74,298 và 76,817. Đây là các cận có điều kiện trên toàn bộ hai split, không dùng để chọn cấu hình khi suy luận. Bootstrap 10.000 lần theo lớp, seed 42.
 
 [Mã](recovery.py) · [Bảng](recovery.csv)
+
+## Có thể chỉ sửa thứ tự đầu bảng không?
+
+Trên 14.179 sketch Ext‑1, với mỗi cấu hình cố định, đẩy mọi ảnh đúng trong 1.000 hạng đầu lên trước mọi ảnh sai ở đó. Giữ nguyên phần sau. Với mỗi ảnh đúng ở hạng r sau 1.000, số ảnh sai đứng trước nó không đổi. Phần mất AP của nó vẫn bằng số đó chia cho Rr. Điểm tối đa bằng 100 trừ toàn bộ phần mất sau 1.000, theo điểm phần trăm. Phép tính dùng thứ tự toàn bảng kể cả hòa. Kiểm tra vét cạn danh sách ngắn, đối chiếu 300 sketch V094. Không dùng nhãn trong suy luận.
+
+Cả 28 hàng đều dưới 80. QprojSR cao nhất đạt 79,652 với CI95 theo lớp [75,641 đến 83,482]. Bỏ từng lớp được 78,945 đến 80,404, có 19/25 lần dưới 80. Kết luận chỉ đúng trên tập cố định. Không áp dụng cho AP@200. Với Ext‑2, ngay cả cho AP tuyệt đối ở nhóm cả 28 hàng đều có tối đa 50 ảnh đúng trong top 200 cũng chỉ đưa QprojSR tới 77,063 nếu giữ nguyên các sketch khác.
+
+[Giới hạn 1.000](tail_bound.csv) · [Mã](tail_bound.py) · [Nhóm](hit_groups.csv) · [Mã](hit_groups.py) · [Cận lỏng](order_bound.csv) · [Mã](order_bound.py). Giải nén V067/full2 và V094/pilot1 trước khi tính lại.
