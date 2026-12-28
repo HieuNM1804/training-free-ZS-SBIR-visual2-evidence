@@ -63,3 +63,9 @@ Cố định thứ tự các ảnh còn lại, kể cả hòa điểm. Trên hai
 Với k ảnh đúng, tử số AP@200 ban đầu là k nhân AP@200. Khi bỏ nguồn trong top 200, hạng tử của nguồn mất từ 1/200 đến 1. Mỗi ảnh đúng thứ i ở hạng r đứng sau nguồn mất i/r − (i−1)/(r−1) = (r−i)/(r(r−1)), tối đa 1/(4i−2) cho i ≥ 2. Nếu ảnh hạng 201 đúng lớp, cộng k/200 và chia cho k. Nếu sai lớp, chia cho k−1 và quy ước AP bằng 0 khi không còn ảnh đúng. Xét cả trường hợp nguồn ngoài top 200 nếu chưa xác định. Dòng moves dùng trạng thái nguồn vào/ra đã lưu, dòng agnostic bỏ thông tin này. Kiểm thử hết các dãy nhị phân với ngưỡng từ 1 đến 10 và đối chiếu thêm 120.000 danh sách ngẫu nhiên dài 201.
 
 [Bảng cận](drop_source.csv) · [Mã và kiểm thử](drop_source.py). Giải nén full2/results.zip trước khi chạy.
+
+## Đổi riêng query ở mỗi phía
+
+Với đầu đọc NP, số lớp tăng điểm ở cả hai phép thử riêng là 16/25 trên Ext‑1 và 7/21 trên Ext‑2. Số lớp chỉ tăng khi đổi sketch là 3 và 7, chỉ tăng khi đổi photo là 4 và 3. Khi sửa cả hai cùng lúc, có 19 và 13 lớp tăng so với NP. Đây là mô tả hậu kiểm trên hai chỉ số chính. Không dùng lớp để chọn cấu hình.
+
+[Bảng đầy đủ](side_overlap.csv) · [Mã](side_overlap.py)
