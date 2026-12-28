@@ -1,0 +1,9 @@
+# V090 · Giữ góc giữa mọi patch qua MLP10
+
+V089 thấy góc cạnh giảm 0,0820 và 0,0814 radian qua MLP10. Giả thuyết là chỉ cần hướng chung mà MLP viết, co góc mất chi tiết. Đối thuyết là thay đổi riêng từng patch cần cho ngữ nghĩa. Khác V071 quay vector sau chiếu, V089 chỉ sửa đầu vào MLP. Dùng phép quay phẳng cổ điển, không nhận mới ở phép toán.
+
+Gọi X và Y là 49 patch ngay trước và sau MLP10, trừ trung bình kênh, chuẩn hóa từng hàng. Quay X bằng phép quay chung góc nhỏ nhất từ hướng trung bình X sang hướng trung bình Y trong mặt phẳng hai hướng, giữ mọi hướng vuông góc. Phục hồi trung bình kênh và chuẩn của Y gốc từng patch, CLS giữ nguyên. B sửa sketch Qproj, giữ SR photo. P chỉ sửa photo, Opposite cả hai. CQ và CP ghép CLIP. Null tráo hàng X, Angle khớp góc theo Null, Reverse đảo chiều quay, Equal không quay. Chi phí tuyến tính theo số patch và số kênh. Dự đoán B hơn Equal và Reverse và thu ≥0,5 điểm APall ngoài nguồn hạng 201–1.000 ban đầu trên hai split.
+
+Chẩn đoán sau chấm điểm ở 22 bước. Mỗi cạnh có hướng (i,j) ghép với (i,k) không kề, k khác i, có góc ban đầu gần nhất, cho phép lặp. Đo chênh co có dấu, cả 168 cạnh và phần ghép lệch ≤0,01 rad. Dự đoán MLP10 vẫn co ít hơn ở cạnh gần. Các bước khác là thăm dò.
+
+Khóa 2026-12-28T23:38:38.749959+07:00. Nhánh research/visual2-mean-rotation, commit gốc 7ee6c8f5203f671a52f20676eb41a09d3bffa725. Dùng mẫu 39, 300 và 252 sketch, toàn gallery, seed 42, bootstrap ghép theo lớp 10.000 lần và bỏ từng lớp. Dự đoán hơn Null, Angle với CI95 dương, tăng ròng ảnh đúng ngoài nguồn top 200 và khối lượng AP, hơn đối chứng mạnh ≥2 điểm Ext‑1 với CI95 dương và bền trên Ext‑2. Nhắm +5 so với đối chứng mạnh nhất trên cả hai. TU khóa. Chạy python -B visual2/submit.py pilot1 rồi fetch.py pilot1 từ worktree trên train.ipynb. Chưa xác lập mới.
