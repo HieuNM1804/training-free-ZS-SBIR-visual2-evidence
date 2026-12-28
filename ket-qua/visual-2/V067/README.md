@@ -95,3 +95,11 @@ Kaggle xác nhận 2.231 sketch, 400 nguồn và 2.205 photo chung thuộc 4 l�
 ## FP theo lớp
 
 Trên toàn bộ hai split, FP vượt cả QprojSR và QprojSham ở 5/25 và 5/21 lớp. Chỉ một lớp mỗi split vượt cả hai từ 5 điểm trở lên. Đây là so sánh hậu kiểm theo lớp. [Bảng](fp_classes.csv) · [Mã](fp_classes.py)
+
+## Mất AP ở đầu và cuối bảng trên toàn bộ Ext‑1
+
+QprojSR mất 8,446 điểm mAP@all do các ảnh đúng nằm trong 1.000 hạng đầu và 20,348 do các ảnh đúng còn lại. Để từ 71,205 lên 80, nếu giữ nguyên phần mất ở đầu bảng thì phải giảm 8,795 điểm ở phần sau, tức 43,22% phần mất đó. Ngay cả khi xóa hết phần mất đầu bảng, phần sau vẫn cần giảm 0,348 điểm. Hai phần thay đổi đồng thời khi một ảnh đi qua ngưỡng 1.000.
+
+Dùng nhãn chỉ sau khi chấm 14.179 sketch. Nếu với mỗi sketch lấy phần mất nhỏ nhất trong 28 hàng riêng cho từng đoạn rồi cộng hai phần mất, điểm tính ra là 79,600 [75,748 đến 83,316]. Bỏ từng lớp còn 78,907 đến 80,362. Hai phần có thể thuộc hai thứ tự khác nhau và không tương ứng với một bảng xếp hạng có thật. Nếu chỉ chọn một hàng tốt nhất mỗi sketch thì được 74,918 [70,223 đến 79,447]. Các số này mô tả 28 hàng đã đo, không giới hạn một encoder mới. Không áp dụng phép tách này cho mAP@200.
+
+[Mã](depth_budget.py) · [Kết quả](depth_budget.csv)
