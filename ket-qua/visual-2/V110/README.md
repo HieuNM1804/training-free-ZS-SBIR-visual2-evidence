@@ -22,3 +22,11 @@ So với SR trừ FP, độ lệch chuẩn trong lớp của dịch cosine sai l
 So với QprojSR, ngoài ảnh nguồn, 388/394 và 218/234 lượt ảnh đúng vào/ra top 200 theo evaluator. Cắt bảng đầy đủ ở Ext‑2 cho 217/233, tổng ròng giữ nguyên. Ảnh nguồn vào/ra 1/0 và 2/1. Sửa/hỏng 1.373.607/1.703.909 và 924.271/970.968 cặp ngoài nguồn. Trung vị 33,83 và 35,63 ms mỗi sketch cho 21 hàng. Dừng hướng cố định này.
 
 [Kế hoạch](plan.md) · [Mã](pilot1/code.tgz) · [Biên nhận](pilot1/receipt.sha256) · [Đối chứng](side_check.csv) · [Độ dịch](axis_effect.csv) · [Hạng sâu](rank_cost.csv) · [Vào ra](crossings.csv) · [Thứ tự](order.csv) · [Chi phí](pilot1/cost.csv)
+
+## Độ dịch cosine và lượt lọt nhầm top 200
+
+Tách lớp truy vấn thành hai phần chẵn và lẻ theo mã evaluator. Với mỗi photo ngoài 12 nguồn, đo thay đổi cosine trung bình ở các sketch sai lớp thuộc một phần, rồi thay đổi số lượt lọt nhầm top 200 ở phần kia. So với QprojSR, tính Pearson trong mỗi lớp photo rồi lấy trung bình hai chiều và các lớp. Nếu số lượt không biến thiên thì gán 0. Hậu kiểm trên tập truy vấn cố định, CI95 theo lớp photo.
+
+Tương quan của V110 chỉ 0,053 [0,025 đến 0,081] và 0,051 [0,022 đến 0,081]. Với các photo V108 chọn FP, tương quan 0,112 [0,075 đến 0,152] và 0,086 [0,038 đến 0,134]. Tính lặp của dịch cosine không đủ để suy ra thay đổi thứ hạng lớn.
+
+[Mã](wrong_top.py) · [Các lớp và độ nhạy](wrong_top.csv)
