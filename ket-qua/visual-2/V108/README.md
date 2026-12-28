@@ -19,3 +19,9 @@ B hơn CLIP 41,846 và 31,764. So QprojSR −0,455 [−1,118 đến 0,149] và �
 Ngoài nguồn, top 200 có 5.708/5.901 và 3.627/3.608 lượt đúng vào/ra. Sửa/hỏng 17.012.212/18.386.443 và 10.575.401/12.659.107 cặp. Nhóm photo chuyển sang FP mất ròng 12,41 và 8,55 lượt đúng mỗi sketch. Nhóm giữ SR tăng 11,77 và 8,63. Các ảnh cạnh tranh vị trí nên thay đổi ở từng nhóm không phải điểm của một mô hình độc lập. Chưa có đóng góp mới.
 
 [Kế hoạch](plan.md) · [Mã](pilot1/code.tgz) · [Biên nhận](pilot1/receipt.sha256) · [Hai phía](side_check.csv) · [Chọn](choice.csv) · [Vào ra](entrants.csv) · [Chi phí](pilot1/cost.csv)
+
+## Tần suất xuất hiện ở lớp đúng và lớp sai
+
+Bỏ cả 12 nguồn mỗi lớp. Chỉ xét photo có số lần xuất hiện trong top 200 thay đổi ròng ở cả hai nhóm sketch đúng lớp và sai lớp. Trong nhóm chuyển sang FP, 726/984 và 678/846 photo đổi cùng chiều. Ghép cùng lớp, cùng đường đọc và cùng tổng tần suất ban đầu, tỷ lệ cùng chiều vượt kỳ vọng tráo ID 5,82 và 9,34 điểm phần trăm. Nếu ghép riêng cả tần suất đúng và sai ban đầu, chênh còn 2,56 và 2,83 điểm phần trăm. Chỉ 103 và 65 ảnh thuộc nhóm có đủ cả hai dấu ở hai biến. Ở SR chỉ có 0 và 2. Kiểm tra có điều kiện trên truy vấn đã xét, lấy lại mẫu theo lớp photo. Chưa kết luận về sự dịch chuyển cosine trên toàn bộ gallery.
+
+[Mã](joint_direction.py) · [Các mức ghép](joint_direction.csv)
