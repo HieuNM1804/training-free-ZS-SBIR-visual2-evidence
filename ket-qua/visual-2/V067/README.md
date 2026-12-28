@@ -47,3 +47,11 @@ Chỉ đổi query bên photo khi đọc patch, mAP@200 tăng 1,005 [0,177 đế
 Nếu giữ đầu ra CLS, tác dụng trên mAP@200 của đổi query bên photo lớn hơn khi đọc patch 3,005 [2,256 đến 3,811] và 3,098 [2,061 đến 4,156] điểm. Thắng 25/25 và 19/21 lớp, bỏ từng lớp vẫn còn ít nhất 2,828 và 2,815 điểm. Đây là chênh lệch tác dụng của can thiệp. QprojSR so với QprojSham trên hai chỉ số chính chỉ +0,063 [−0,014 đến +0,142] và −0,117 [−0,443 đến +0,107].
 
 [Bảng](metric_check.csv) · [Mã](metric_check.py). Giải nén full2/results.zip trước khi chạy.
+
+## Phần tăng ở ảnh khác cùng lớp khi đổi NP thành FP
+
+Trên toàn bộ 14.179 và 12.694 sketch, 91.239/91.458 (99,76%) và 79.577/80.156 (99,28%) lượt ảnh đúng tăng ròng trong top 200 là ảnh khác cùng lớp với ảnh nguồn. Mỗi sketch có thêm trung bình 6,435 [2,666 đến 10,371] và 6,269 [0,947 đến 12,392] ảnh như vậy. Thắng 19/25 và 15/21 lớp. Khi bỏ lần lượt từng lớp, mức tăng trung bình vẫn ít nhất 5,236 và 4,297. Bootstrap ghép theo lớp 10.000 lần, seed 42.
+
+Tỷ lệ này chỉ mô tả số lượt tăng ròng. Trên Ext‑1, 0,0076 trong +5,4202 điểm mAP@all là thay đổi trực tiếp của hạng tử ảnh nguồn khi giữ nguyên hai bảng xếp hạng. Các hạng tử khác vẫn có thể chịu ảnh hưởng gián tiếp từ vị trí ảnh nguồn. Không suy ra tỷ lệ đóng góp vào mAP@200 Ext‑2 vì mẫu số phụ thuộc số ảnh đúng trong top 200. Không dùng nhãn hoặc quan hệ nguồn để tính embedding.
+
+[Bảng](source_delta.csv) · [Mã](source_delta.py). Giải nén full2/results.zip trước khi chạy.
