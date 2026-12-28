@@ -106,6 +106,7 @@ Cập nhật 29/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 |[V100](V100/README.md)|visual2-position-prior|Loại trừ thiên lệch vị trí ở đầu đọc cuối. [Lô](V100/pilot1/launch.json)|
 |[V101](V101/README.md)|visual2-query-factor|Loại hướng cố định với chuẩn tự nhiên. [Lô](V101/pilot1/launch.json)|
 |[V102](V102/README.md)|visual2-norm-replay|Lặp FP−Q trên nguồn khác, loại giả thuyết độ lớn riêng từng head. [Lô](V102/pilot1/launch.json)|
+|[V103](V103/README.md)|visual2-isotropic-write|Loại phép chiếu từ MLP11, kiểm tra tương đương khi chiếu photo. [Lô](V103/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
