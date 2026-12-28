@@ -15,3 +15,9 @@ Trong lớp, bỏ cả 12 photo nguồn. Với mỗi sketch, đánh dấu một 
 Ở Ext‑1, tỷ lệ cả ba cách đọc cùng bỏ sót là 72,85% trong nhóm khó và 15,56% ở phần còn lại, chênh 57,29 điểm phần trăm [48,95 đến 64,92]. Ở Ext‑2 là 70,74% và 17,49%, chênh 53,25 [44,12 đến 62,03]. Tất cả lớp cùng dấu. Với QprojSR chỉ 1,63% và 2,75% nhóm khó vào top 200. Nhãn nhóm được định nghĩa từ lỗi lặp nên chưa chứng minh nguyên nhân thuộc về encoder photo.
 
 [Mã](held_out.py) · [Chênh lệch theo phương pháp và bỏ từng lớp](held_out.csv)
+
+## Độ nhạy theo cách xác định ảnh khó
+
+FP so với QprojSR trên nhóm khó do ba hàng xác định, tăng tỷ lệ vào top 1.000 thêm 7,712 và 4,707 điểm phần trăm, nhưng mất 2,297 và 1,812 điểm phần trăm trên phần còn lại. Đóng góp mAP@all ở nhóm khó tăng 0,380 và 0,176 điểm. Ở nhóm còn lại giảm 2,533 và 2,047. Tuy nhiên khi đánh dấu ảnh khó bằng riêng CLIP gốc trên 11 sketch khác, tỷ lệ vào top 1.000 của FP so QprojSR giảm 1,609 và 1,605 điểm phần trăm, CI95 chứa 0. Định nghĩa ban đầu có QprojSR và các biến thể của chính nó. Không suy ra lợi thế FP tổng quát từ một cách chia. Phân tích này chưa tách phía photo và sketch.
+
+[Mã](paired_tail.py) · [Kết quả ghép](paired_tail.csv)
