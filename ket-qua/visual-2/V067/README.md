@@ -91,3 +91,7 @@ Cả 28 hàng đều dưới 80. QprojSR cao nhất đạt 79,652 với CI95 the
 ## Đổi gallery và bản vẽ
 
 Kaggle xác nhận 2.231 sketch, 400 nguồn và 2.205 photo chung thuộc 4 lớp. Với QprojSR, 323 sketch có ảnh nguồn sau hạng 1.000 ở Ext‑1. Lặp ở Ext‑2 với 273 lượt (84,5%). Thay bằng bản vẽ khác cùng nguồn cho kỳ vọng 145,42 (45,0%). Tính trên toàn bộ 2.231 lượt, chênh 5,72 điểm phần trăm [4,88 đến 6,62], bỏ lớp còn 5,37 đến 6,13. Bốn lớp cùng dấu, bootstrap lớp 10.000 lần, seed 42. Hai gallery có phần chung, đây là liên hệ hậu kiểm. [Bảng](same_source_summary.csv) · [Mã](same_source_control.py).
+
+## FP theo lớp
+
+Trên toàn bộ hai split, FP vượt cả QprojSR và QprojSham ở 5/25 và 5/21 lớp. Chỉ một lớp mỗi split vượt cả hai từ 5 điểm trở lên. Đây là so sánh hậu kiểm theo lớp. [Bảng](fp_classes.csv) · [Mã](fp_classes.py)
