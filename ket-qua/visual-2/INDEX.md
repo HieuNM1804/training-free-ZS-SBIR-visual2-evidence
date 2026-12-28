@@ -84,6 +84,7 @@ Cập nhật 28/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 |[V078](V078/README.md)|visual2-order-mass|Loại. Thứ tự không đủ giải thích chênh FP và NP. [Lô](V078/pilot1/launch.json)|
 |[V079](V079/README.md)|visual2-affine-query|Loại. So FP −6,204 và −2,257. [Lô](V079/pilot1/launch.json)|
 |[V080](V080/README.md)|visual2-head-quantiles|Loại. So QprojSR −2,089 và −2,219. [Lô](V080/pilot1/launch.json)|
+|[V081](V081/README.md)|visual2-repeat-values|Loại. So QprojSR −3,858 và −4,919. [Lô](V081/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
