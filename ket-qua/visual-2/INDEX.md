@@ -97,6 +97,7 @@ Cập nhật 28/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 |[V091](V091/README.md)|visual2-patch-azimuth|Tách góc và hướng tiếp tuyến MLP10. Loại phương án truy hồi. [Lô](V091/pilot1/launch.json)|
 |[V092](V092/README.md)|visual2-matched-azimuth|Không còn ưu thế khi ghép độ dịch chuyển. [Lô](V092/pilot1/launch.json)|
 |[V093](V093/README.md)|visual2-cls-prior|Loại thay query CLS cố định theo độ sâu. [Lô](V093/pilot1/launch.json)|
+|[V094](V094/README.md)|visual2-detail-sign|Loại thay dấu tích chi tiết trong attention đầu. [Lô](V094/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
