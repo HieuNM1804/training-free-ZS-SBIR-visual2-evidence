@@ -1,6 +1,6 @@
 # Nhật ký visual‑2
 
-Cập nhật 28/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STATUS-V066.md) · [Kết quả tới V057](STATUS-V052.md) · [Pilot V047](V047/README.md) · [Báo cáo V046](STATUS-V046.md) · [Báo cáo V038](STATUS-V038.md) · [Tiến độ V031](STATUS-V031.md) · [Tiến độ V030](STATUS-V030.md) · [Tiến độ V029](STATUS-V029.md) · [Tiến độ V028](STATUS-V028.md) · [Tiến độ V026](STATUS-V026.md). [Giao thức](GOAL-visual.md) · [Lịch sử Sketchy](history.csv). Các worktree `visual2-*` cùng xuất phát từ P120 `7ee6c8f5203f671a52f20676eb41a09d3bffa725`, nhánh tương ứng `research/visual2-*`. Không dùng checkout chung để chạy. Khóa TU. Từ V058 chỉ dùng `train.ipynb`. Lần chạy mới phải dùng tên chưa tồn tại. Chưa có ứng viên đủ điều kiện.
+Cập nhật 29/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STATUS-V066.md) · [Kết quả tới V057](STATUS-V052.md) · [Pilot V047](V047/README.md) · [Báo cáo V046](STATUS-V046.md) · [Báo cáo V038](STATUS-V038.md) · [Tiến độ V031](STATUS-V031.md) · [Tiến độ V030](STATUS-V030.md) · [Tiến độ V029](STATUS-V029.md) · [Tiến độ V028](STATUS-V028.md) · [Tiến độ V026](STATUS-V026.md). [Giao thức](GOAL-visual.md) · [Lịch sử Sketchy](history.csv). Các worktree `visual2-*` cùng xuất phát từ P120 `7ee6c8f5203f671a52f20676eb41a09d3bffa725`, nhánh tương ứng `research/visual2-*`. Không dùng checkout chung để chạy. Khóa TU. Từ V058 chỉ dùng `train.ipynb`. Lần chạy mới phải dùng tên chưa tồn tại. Chưa có ứng viên đủ điều kiện.
 
 |Mã và kế hoạch|Nhánh|Quyết định và bước tiếp|
 |---|---|---|
@@ -105,6 +105,7 @@ Cập nhật 28/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 |[V099](V099/README.md)|visual2-distance-support|Loại tương quan khoảng cách với nội dung. [Lô](V099/pilot1/launch.json)|
 |[V100](V100/README.md)|visual2-position-prior|Loại trừ thiên lệch vị trí ở đầu đọc cuối. [Lô](V100/pilot1/launch.json)|
 |[V101](V101/README.md)|visual2-query-factor|Loại hướng cố định với chuẩn tự nhiên. [Lô](V101/pilot1/launch.json)|
+|[V102](V102/README.md)|visual2-norm-replay|Lặp FP−Q trên nguồn khác, loại giả thuyết độ lớn riêng từng head. [Lô](V102/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
