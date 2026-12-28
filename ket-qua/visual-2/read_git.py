@@ -5,8 +5,8 @@ from contextlib import contextmanager
 import shutil, sys, hashlib, subprocess, json, zipfile, urllib.request
 
 REPO = 'HieuNM1804/training-free-ZS-SBIR-visual2-evidence'
-COMMIT = '989c75f7bccbf25eca3c5e5415bdedf85da5939a'
-INDEX = '41754bcae6e86d2bb611cc461b032021536f5320088c882bbc9124b54da372ab'
+COMMIT = '74d04c81fcd4b15554b15d49c191d154e8f0ec29'
+INDEX = '3472885faf5948cde6abf8e2c128fb151cc2431f2ac74747f5dccd8dc1cae254'
 
 def fetch(name, expected):
     url = f'repos/{REPO}/contents/ket-qua/visual-2/{name}?ref={COMMIT}'
