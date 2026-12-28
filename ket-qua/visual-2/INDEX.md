@@ -114,6 +114,7 @@ Cập nhật 29/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 |[V108](V108/README.md)|visual2-cls-choice|Loại chọn FP hoặc SR theo hướng CLS. [Lô](V108/pilot1/launch.json)|
 |[V109](V109/README.md)|visual2-cosine-shift|Đo dịch cosine khi đổi SR và FP. [Lô](V109/pilot1/launch.json)|
 |[V110](V110/README.md)|visual2-axis-control|Loại giữ tọa độ theo hướng từ trọng số. [Lô](V110/pilot1/launch.json)|
+|[V111](V111/README.md)|visual2-joint-errors|Đếm cặp sai chung trên toàn gallery. [Lô](V111/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 

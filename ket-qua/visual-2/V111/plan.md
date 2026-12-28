@@ -1,0 +1,5 @@
+# V111 · Cặp ảnh sai thứ tự ở mười cách đọc patch
+Mẫu 16 cặp ngoài nguồn mỗi sketch có 83/214 và 69/187 lỗi chung được CLIP sửa. Kiểm tra lại trên mọi cặp ngoài nguồn của cùng 552 sketch. Đếm lỗi và hòa nghiêm ngặt theo cosine ở FP, Qproj, SR, QprojSR, QprojSham và B của V104, V105, V107, V108, V110. Đối chiếu mã băm từng hàng hoặc các chỉ số và biên cũ. Mỗi hàng một cosine. Không thay xếp hạng. Dùng nhãn chỉ sau chấm. Hậu kiểm, không phải ứng viên mới.
+Dự đoán CLIP đảo đúng trên 30% lỗi chung và hơn 20% phần mất AP toàn bảng của nhóm đó trên cả hai, song phá nhiều cặp đồng thuận đúng hơn số sửa. Đối thuyết chỉ lật được cặp ít quan trọng ở hạng sâu. Tách nhóm có ảnh đúng sau hạng 1.000 QprojSR. Báo biên, hòa, bootstrap và bỏ lớp. Chi phí đếm O(10 R N).
+
+Khóa 2026-12-29T05:32:48.658759+07:00. Nhánh research/visual2-joint-errors, commit gốc 7ee6c8f5203f671a52f20676eb41a09d3bffa725. Dùng mẫu V110, 300 và 252 sketch, toàn gallery, seed 42, bootstrap ghép theo lớp 10.000 lần và bỏ từng lớp. TU khóa. Dùng train.ipynb, submit.py pilot1 và fetch.py pilot1.
