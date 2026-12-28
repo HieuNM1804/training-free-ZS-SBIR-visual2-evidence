@@ -69,3 +69,7 @@ Với k ảnh đúng, tử số AP@200 ban đầu là k nhân AP@200. Khi bỏ n
 Với đầu đọc NP, số lớp tăng điểm ở cả hai phép thử riêng là 16/25 trên Ext‑1 và 7/21 trên Ext‑2. Số lớp chỉ tăng khi đổi sketch là 3 và 7, chỉ tăng khi đổi photo là 4 và 3. Khi sửa cả hai cùng lúc, có 19 và 13 lớp tăng so với NP. Đây là mô tả hậu kiểm trên hai chỉ số chính. Không dùng lớp để chọn cấu hình.
 
 [Bảng đầy đủ](side_overlap.csv) · [Mã](side_overlap.py)
+
+## So sánh FP với hai đối chứng mạnh
+
+[Hiệu A trừ B](stronger.csv) · [Mã tính lại](stronger.py) sau khi giải nén full2/results.zip. Hậu kiểm trên toàn bộ từng split. Dùng 10.000 bootstrap ghép theo lớp, seed 42. Kiểm tra bỏ từng lớp. So cả hai đối chứng để tránh chỉ báo cáo hàng thuận lợi.
