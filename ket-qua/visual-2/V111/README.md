@@ -15,3 +15,9 @@ Tỷ lệ sửa 37,40% [30,07 đến 43,99] và 36,48% [27,08 đến 46,95]. B�
 CLIP gốc và QprojSR đạt lần lượt 29,805 / 35,803 và 72,106 / 67,599 trên cùng mẫu. Phần mất do các cặp đảo được tính riêng theo hạng từng hàng, không diễn giải như mức tăng có thể đạt. Trong common.csv, broken_per_fixed tính trên 100 cặp sửa. APcost là phần mất ở cặp bị phá theo hạng CLIP trừ phần mất ở cặp sửa theo hạng QprojSR. Phép tách chỉ dùng mAP@all. Thử tiếp phần ghi riêng của CLS cuối với đối chứng cùng góc. Chưa có bằng chứng mới cho một phương pháp. Trung vị 64,28 và 66,90 ms mỗi sketch cho 25 hàng.
 
 [Kế hoạch](plan.md) · [Mã](pilot1/code.tgz) · [Biên nhận](pilot1/receipt.sha256) · [Đếm cặp](common.py) · [Số liệu](common.csv) · [Kiểm thử](test_joint.py) · [Thứ tự](order.csv) · [Chi phí](pilot1/cost.csv)
+
+## So với thứ tự ngẫu nhiên trên cặp đã chọn
+
+Cho hòa nửa điểm, xác suất một thứ tự ngẫu nhiên độc lập xếp đúng một cặp là 50%. CLIP kém mức này 12,60 [6,01 đến 19,93] và 13,52 [3,05 đến 22,92] điểm phần trăm trong nhóm mười hàng đều sai. Trên nhóm mười hàng đều đúng, CLIP hơn mức này 33,05 và 31,68 điểm phần trăm. Đây là đối chiếu có điều kiện, không phải điểm của mô hình ngẫu nhiên trên toàn tập. Không suy ra cách chọn cặp khi suy luận. Trên nhóm lỗi chung, biên CLIP trung bình là −0,0274 và −0,0331, QprojSR là −0,1103 và −0,1142. Trường margin trong cột percent là biên cosine gốc.
+
+[Mã](chance.py) · [Số liệu](chance.csv)
