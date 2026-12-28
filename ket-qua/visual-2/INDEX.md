@@ -95,6 +95,7 @@ Cập nhật 28/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 |[V089](V089/README.md)|visual2-edge-separation|Loại sửa góc trước MLP10. [Lô](V089/pilot1/launch.json)|
 |[V090](V090/README.md)|visual2-mean-rotation|Loại phép quay chung, giữ chẩn đoán co góc có ghép. [Lô](V090/pilot1/launch.json)|
 |[V091](V091/README.md)|visual2-patch-azimuth|Tách góc và hướng tiếp tuyến MLP10. Loại phương án truy hồi. [Lô](V091/pilot1/launch.json)|
+|[V092](V092/README.md)|visual2-matched-azimuth|Không còn ưu thế khi ghép độ dịch chuyển. [Lô](V092/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
