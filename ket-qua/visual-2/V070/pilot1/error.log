@@ -1,0 +1,38 @@
+log1 e "/kaggle/working/visual2/V070/pilot1/image/audit/launch.py", line 48, in stage
+    return next(ast.literal_eval(x.value) for x in tree.body if isinstance(x, ast.Assign)
+                and isinstance(x.targets[0],ast.Name) and x.targets[0].id=='MODES')
+  File "/kaggle/working/visual2/V070/pilot1/image/audit/launch.py", line 48, in <genexpr>
+    return next(ast.literal_eval(x.value) for x in tree.body if isinstance(x, ast.Assign)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.13/ast.py", line 110, in literal_eval
+    return _convert(node_or_string)
+  File "/usr/lib/python3.13/ast.py", line 102, in _convert
+    left = _convert_signed_num(node.left)
+  File "/usr/lib/python3.13/ast.py", line 83, in _convert_signed_num
+    return _convert_num(node)
+  File "/usr/lib/python3.13/ast.py", line 74, in _convert_num
+    _raise_malformed_node(node)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/ast.py", line 71, in _raise_malformed_node
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string on line 17: <ast.List object at 0x7fee7dbc4c90>
+
+log2 e "/kaggle/working/visual2/V070/pilot1/image/audit/launch.py", line 48, in stage
+    return next(ast.literal_eval(x.value) for x in tree.body if isinstance(x, ast.Assign)
+                and isinstance(x.targets[0],ast.Name) and x.targets[0].id=='MODES')
+  File "/kaggle/working/visual2/V070/pilot1/image/audit/launch.py", line 48, in <genexpr>
+    return next(ast.literal_eval(x.value) for x in tree.body if isinstance(x, ast.Assign)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.13/ast.py", line 110, in literal_eval
+    return _convert(node_or_string)
+  File "/usr/lib/python3.13/ast.py", line 102, in _convert
+    left = _convert_signed_num(node.left)
+  File "/usr/lib/python3.13/ast.py", line 83, in _convert_signed_num
+    return _convert_num(node)
+  File "/usr/lib/python3.13/ast.py", line 74, in _convert_num
+    _raise_malformed_node(node)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/ast.py", line 71, in _raise_malformed_node
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string on line 17: <ast.List object at 0x7a0de05f0f50>
+
