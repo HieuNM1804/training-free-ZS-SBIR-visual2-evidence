@@ -102,6 +102,7 @@ Cập nhật 28/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 |[V096](V096/README.md)|visual2-conditional-mlp|Loại phương sai riêng trước MLP10. [Lô](V096/pilot1/launch.json)|
 |[V097](V097/README.md)|visual2-relative-moment|Loại bố cục quanh tâm khi chuẩn toàn vector. [Lô](V097/pilot1/launch.json)|
 |[V098](V098/README.md)|visual2-layout-norm|Loại bố cục khi cố định chuẩn photo. [Lô](V098/pilot1/launch.json)|
+|[V099](V099/README.md)|visual2-distance-support|Loại tương quan khoảng cách với nội dung. [Lô](V099/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
