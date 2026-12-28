@@ -55,3 +55,11 @@ Trên toàn bộ 14.179 và 12.694 sketch, 91.239/91.458 (99,76%) và 79.577/80.
 Tỷ lệ này chỉ mô tả số lượt tăng ròng. Trên Ext‑1, 0,0076 trong +5,4202 điểm mAP@all là thay đổi trực tiếp của hạng tử ảnh nguồn khi giữ nguyên hai bảng xếp hạng. Các hạng tử khác vẫn có thể chịu ảnh hưởng gián tiếp từ vị trí ảnh nguồn. Không suy ra tỷ lệ đóng góp vào mAP@200 Ext‑2 vì mẫu số phụ thuộc số ảnh đúng trong top 200. Không dùng nhãn hoặc quan hệ nguồn để tính embedding.
 
 [Bảng](source_delta.csv) · [Mã](source_delta.py). Giải nén full2/results.zip trước khi chạy.
+
+## Độ nhạy khi bỏ ảnh nguồn và đưa ảnh hạng 201 vào
+
+Cố định thứ tự các ảnh còn lại, kể cả hòa điểm. Trên hai tập đã đo, sau khi bỏ ảnh nguồn, chênh mAP@200 giữa FP và NP nằm trong [0,816 đến 3,546] và [0,546 đến 4,566] điểm. Giữa FP và AR là [10,302 đến 13,148] và [6,659 đến 10,734]. Đây là cận trên dữ liệu quan sát, khác khoảng tin cậy. Bootstrap 95% của cận dưới FP trừ NP còn chứa 0 trên cả hai split. Chỉ dùng mAP@200 cho phân tích này, mốc chính Ext‑1 vẫn là mAP@all.
+
+Với k ảnh đúng, tử số AP@200 ban đầu là k nhân AP@200. Khi bỏ nguồn trong top 200, hạng tử của nguồn mất từ 1/200 đến 1. Mỗi ảnh đúng thứ i ở hạng r đứng sau nguồn mất i/r − (i−1)/(r−1) = (r−i)/(r(r−1)), tối đa 1/(4i−2) cho i ≥ 2. Nếu ảnh hạng 201 đúng lớp, cộng k/200 và chia cho k. Nếu sai lớp, chia cho k−1 và quy ước AP bằng 0 khi không còn ảnh đúng. Xét cả trường hợp nguồn ngoài top 200 nếu chưa xác định. Dòng moves dùng trạng thái nguồn vào/ra đã lưu, dòng agnostic bỏ thông tin này. Kiểm thử hết các dãy nhị phân với ngưỡng từ 1 đến 10 và đối chiếu thêm 120.000 danh sách ngẫu nhiên dài 201.
+
+[Bảng cận](drop_source.csv) · [Mã và kiểm thử](drop_source.py). Giải nén full2/results.zip trước khi chạy.
