@@ -38,3 +38,12 @@ Lượt hợp lệ dùng tag full2. Cấu hình full1 dừng trước khi chạy
 Nếu dùng nhãn thật để chọn một bảng xếp hạng tốt nhất riêng cho từng sketch, điểm tăng từ 73,70 lên 74,92 trên Ext‑1 và từ 73,54 lên 77,12 trên Ext‑2 khi mở rộng từ 15 lên 28 bảng. Trong nhóm từng có AP dưới 50 ở cả 15 bảng, chỉ 211/3.212 và 529/3.047 sketch vượt lên mức 50. Đây chỉ là giới hạn của phép chọn giữa những bảng đã đo. Không dùng để suy luận hay đánh giá mô hình mới.
 
 [Số liệu](oracle.csv) · [Mã](oracle.py) · Giải nén results.zip trong full2 trước khi chạy.
+
+
+## Hậu kiểm cùng thước đo
+
+Chỉ đổi query bên photo khi đọc patch, mAP@200 tăng 1,005 [0,177 đến 1,825] trên Ext‑1 và 0,011 [−1,596 đến 1,903] trên Ext‑2. mAP@all tăng 2,922 và 0,986. Trong Ext‑1, chênh giữa mức tăng theo hai thước đo là 1,917 [0,957 đến 2,961]. Trên Ext‑2 là 0,974 [−0,079 đến 2,026]. Không gán toàn bộ khác biệt giữa hai kết quả chính cho split.
+
+Nếu giữ đầu ra CLS, tác dụng trên mAP@200 của đổi query bên photo lớn hơn khi đọc patch 3,005 [2,256 đến 3,811] và 3,098 [2,061 đến 4,156] điểm. Thắng 25/25 và 19/21 lớp, bỏ từng lớp vẫn còn ít nhất 2,828 và 2,815 điểm. Đây là chênh lệch tác dụng của can thiệp. QprojSR so với QprojSham trên hai chỉ số chính chỉ +0,063 [−0,014 đến +0,142] và −0,117 [−0,443 đến +0,107].
+
+[Bảng](metric_check.csv) · [Mã](metric_check.py). Giải nén full2/results.zip trước khi chạy.

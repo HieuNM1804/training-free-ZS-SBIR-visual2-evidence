@@ -80,6 +80,7 @@ Cập nhật 28/12/2026. [Lô V058–V066](STATUS-V066.md) · [Kết quả tới
 |[V074](V074/README.md)|visual2-hidden-increment|Loại. [Lô](V074/pilot1/launch.json)|
 |[V075](V075/README.md)|visual2-position-quantiles|Loại. [Lô](V075/pilot1/launch.json)|
 |[V076](V076/README.md)|visual2-shared-column|Loại. [Lô](V076/pilot1/launch.json)|
+|[V077](V077/README.md)|visual2-repeated-pair|Loại. So QprojSR −0,311 và −0,446. [Lô](V077/pilot1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 
