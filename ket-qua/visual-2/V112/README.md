@@ -24,3 +24,9 @@ So QprojSR, B −1,621 [−2,503 đến −0,846] và −0,800 [−2,193 đến 
 B hơn CLIP 40,680 và 30,996 điểm. So QprojSR, ảnh đúng ngoài nguồn vào/ra top 200 là 4.347/4.938 và 3.226/3.668. Ảnh nguồn vào/ra 9/9 và 6/6. Sửa/hỏng 17.980.574/39.533.215 và 14.018.161/31.551.995 cặp ngoài nguồn. AP toàn bảng từ nhóm ban đầu sau hạng 1.000 thay đổi −0,408 [−0,646 đến −0,197] và −0,249 [−0,613 đến 0,149]. Ext‑2 dùng AP@200 làm chỉ số chính. Trung vị 37,57 và 38,93 ms mỗi sketch cho 21 hàng. Không tiếp tục thêm phần vượt của CLS. Cần xác định thành phần chung của lỗi giữa các phương pháp trước khi sửa tiếp.
 
 [Kế hoạch](plan.md) · [Mã](pilot1/code.tgz) · [Biên nhận](pilot1/receipt.sha256) · [Hai phía](side_check.csv) · [Hạng sâu](rank_cost.csv) · [Vào ra](crossings.csv) · [Thứ tự](order.csv) · [Chi phí](pilot1/cost.csv)
+
+## Hậu kiểm trên các cặp lấy mẫu trước can thiệp
+
+Dùng đúng 16 cặp ngoài nguồn mỗi sketch đã lưu ở V111. Trong 214 và 187 cặp mà mười hàng cùng xếp sai, B sửa được 3 và 9. Trong 4.350 và 3.553 cặp các hàng đó cùng xếp đúng, B phá 16 và 28. Hiệu ròng mỗi sketch là −0,043 [−0,077 đến −0,013] và −0,075 [−0,171 đến 0,008]. Các số này chỉ ứng với cặp mẫu. Bảng đếm toàn gallery phía trên dùng QprojSR làm mốc.
+
+[Mã](previous_pairs.py) · [Đối chứng cùng cặp](previous_pairs.csv)
