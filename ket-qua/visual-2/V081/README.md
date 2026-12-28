@@ -18,3 +18,9 @@ So QprojSR thắng 6/25 và 7/21 lớp, bỏ từng lớp còn −4,461 đến �
 Nhóm AP dưới 50 ở cả 28 cách đọc V067 trên mẫu 39 có 64/49 sketch. B so FP giảm 4,563 và tăng 3,449 lượt đúng ngoài nguồn mỗi sketch, thiếu mức +5. So hợp ID của QprojSR và 13 B V068–080, B tìm thêm 1,719 và 3,490 ID. Đây là chẩn đoán sau chấm.
 
 [Kế hoạch](plan.md) · [Mã](pilot1/code.tgz) · [Kiểm thử](test_groups.py) · [Bảng](coverage.csv) · [Phân tích](coverage.py) · [Ví dụ](pilot1/examples.csv) · [Chi phí](pilot1/cost.csv) · [Biên nhận](pilot1/receipt.sha256)
+
+## Hai phép sửa có làm mất cùng ảnh đúng không?
+
+Với mỗi sketch, gọi A là tập ID đúng ngoài nguồn xuất hiện ở FP nhưng vắng ở B. Gọi C là số ID đúng có ở đối chứng chỉ sửa block 1 nhưng vắng ở B, tính cả nguồn. Hai cách sửa làm mất chung ít nhất max(0, |A| − C) lượt. Cộng theo sketch rồi chia tổng |A| được 4.287/5.723 (74,91%) và 3.847/4.928 (78,06%). CI95 ghép theo lớp của cận dưới là [70,46 đến 78,78]% và [73,69 đến 82,12]%. Không có đủ ID để đếm chính xác. Kết quả đo sự trùng lặp, chưa xác định nguyên nhân.
+
+[Bảng cận](overlap_bound.csv) · [Tính lại](overlap_bound.py)
