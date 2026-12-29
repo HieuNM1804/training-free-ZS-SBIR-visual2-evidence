@@ -4,6 +4,7 @@ Cập nhật 29/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 
 |Mã và kế hoạch|Nhánh|Quyết định và bước tiếp|
 |---|---|---|
+|[V116](V116/README.md)|visual2-patch-radius|Loại. Pilot giữ chuẩn 5,380 / 5,605 và giữ hướng 6,020 / 8,515. Full tái lập V115. Đo lại trên 552 sketch.|
 |[V001](V001/README.md)|visual2-context|Loại. B kém SR 6,47 và 5,72 điểm trên hai mẫu. Điểm âm tăng nhiều hơn dương. Kiểm tra đường kênh riêng ở V002. [Lô](V001/pilot1/launch.json)|
 |[V002](V002/README.md)|visual2-neuron|Loại. B kém SR 0,94 và 0,99 điểm trên hai mẫu khác V001. Chuyển sang xác minh số đo toàn tập. [Lô](V002/pilot1/launch.json)|
 |[V003](V003/plan.md)|visual2-reference|[Đã tái lập 7 mốc](V003/README.md). SR 70,4133 và 66,1201. Psham 70,3526 và 66,2345. Không chênh rõ. [Biên nhận](V003/full1/receipt.sha256).|
