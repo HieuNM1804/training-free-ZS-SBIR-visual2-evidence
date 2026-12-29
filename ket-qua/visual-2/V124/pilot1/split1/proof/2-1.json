@@ -1,0 +1,4363 @@
+{
+  "key": "A",
+  "rgb": "ced48fa46ffd617f4ee8b6f62192ae7ad03394161b0d41a0fa006a9dd562085a",
+  "seconds": 0.03445689899945137,
+  "checks": {
+    "CLIP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "FP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "Qproj": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "P01": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "Psham": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "SR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "IR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "B": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "Q": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "P": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "CQ": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "CP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "V016": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "Null": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "Angle": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "Reverse": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "Identity": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "QprojSR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "QprojSham": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "FAR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "V104": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "V105": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "V107": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "V108": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "V110": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "AR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "AR_FAR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "FAR_AR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "NP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "NP_FP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "FP_NP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootAR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootAR_FAR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootFAR_AR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootFAR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootNP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootNP_FP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootFP_NP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootFP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "HadAR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "HadAR_FAR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "HadFAR_AR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "HadFAR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "HadNP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "HadNP_FP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "HadFP_NP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "HadFP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootCQ": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootCP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootCLIP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootB": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "RootQ": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "Energy": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "Sum": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "GateFP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "GateCLIP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "GateCQ": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "GateCP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "GateFAR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "GateAR_FAR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "GateFAR_AR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "GateAR": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "GateNP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "GateNP_FP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    "GateFP_NP": {
+      "max_abs": 0.0,
+      "raw": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "kd": {
+        "affected": 0,
+        "max_gap": 0.0,
+        "outside": false
+      },
+      "passed": true,
+      "aligned": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "native": {
+        "topk": {
+          "100": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "200": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          },
+          "512": {
+            "positions": 0,
+            "entered": [],
+            "left": []
+          }
+        },
+        "metrics_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    }
+  }
+}
