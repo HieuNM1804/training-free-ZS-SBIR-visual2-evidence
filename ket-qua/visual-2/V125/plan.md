@@ -1,0 +1,7 @@
+# V125 · Kiểm tra lại cường độ từng head trên nguồn khác
+
+Khóa 2026-12-29T16:25:14.755985+07:00 trước pilot. Nhánh research/visual2-head-energy từ 7ee6c8f5203f671a52f20676eb41a09d3bffa725. Energy của [V124](../V124/README.md) vượt QprojSR 1,123 và 0,433 điểm. Đây là hàng đối chứng được chọn sau khi xem điểm. Giả thuyết các chiều do một số head chi phối làm giảm độ phân biệt, đối thuyết chỉ cần nén biên độ như RootB hoặc đây là dao động giữa các mẫu.
+
+Kế thừa phân rã [Gandelsman](https://arxiv.org/abs/2310.05916). W_h là thông điệp FP từng head đã chiếu O, trừ tâm, nhân gamma và projection. Đặt E_j bằng tổng bình phương W_hj theo head, g_j = 1/sqrt(1+E_j/mean(E)). B = unit(g*x) trên QprojSR, không thay công thức Energy. Q, P thay riêng sketch, photo. Null dịch g 256 chiều, Angle khớp góc B, Reverse dùng 1/g. Sum lấy bình phương sau khi cộng, Sensitivity dùng chênh lệch FP trừ NP. RootB lấy căn bậc hai giữ dấu như V123. Không dò tham số. Chưa nhận mới.
+
+Dự đoán B hơn QprojSR và RootB với CI95 dương, hơn Sum, Angle và Sensitivity. Cần ≥2 điểm Ext‑1 so đối chứng mạnh nhất, bền khi bỏ lớp và trên Ext‑2, thêm ròng đúng top 200 và sửa ròng cặp đồng thuận ngoài nguồn. Đích +5 và 80/80. Mẫu khác nguồn V124 trong mỗi split, 12 nguồn mỗi lớp, 300/252 sketch, đủ gallery. Một lượt ảnh, chiếu 12 head, một vector 512 và cosine. Bootstrap lớp ghép 10.000, seed 42, train.ipynb Kaggle offline hai T4. TU khóa.

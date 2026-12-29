@@ -4,6 +4,7 @@ Cập nhật 29/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 
 |Mã và kế hoạch|Nhánh|Quyết định và bước tiếp|
 |---|---|---|
+|[V125](V125/README.md)|visual2-head-energy|Pilot 71,868 / 70,191. [CI](V125/band.csv)|
 |[V124](V124/README.md)|visual2-query-agreement|Pilot 70,849 / 67,800. [CI](V124/contrast.csv)|
 |[V123](V123/README.md)|visual2-power-match|Pilot 70,712 / 68,140. [CI](V123/power.csv)|
 |[V122](V122/README.md)|visual2-common-scale|Pilot 65,749 / 65,533. [CI](V122/matching.csv)|
