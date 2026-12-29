@@ -4,6 +4,7 @@ Cập nhật 29/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 
 |Mã và kế hoạch|Nhánh|Quyết định và bước tiếp|
 |---|---|---|
+|[V122](V122/README.md)|visual2-common-scale|Pilot 65,749 / 65,533. [CI](V122/matching.csv)|
 |[V121](V121/README.md)|visual2-residual-factor|Pilot 67,134 / 64,875. [CI](V121/factor.csv)|
 |[V120](V120/README.md)|visual2-cls-edge|Pilot 72,104 / 67,618. [CI](V120/band.csv)|
 |[V119](V119/README.md)|visual2-mean-write|Pilot 72,150 / 67,649. [CI](V119/band.csv)|
