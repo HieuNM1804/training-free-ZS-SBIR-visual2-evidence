@@ -1,0 +1,9 @@
+# V117 · Đáp ứng neuron hiếm ở patch sau MLP11
+
+Khóa 2026-12-29T12:19:03.088693+07:00. Nhánh `research/visual2-neuron-pool` từ `7ee6c8f5203f671a52f20676eb41a09d3bffa725`. Mẫu phát triển V116, 300 và 252 sketch, 12 mỗi lớp, đủ gallery. Cận V114 chỉ 77,694 trên Ext‑1 nếu giữ các cặp đồng thuận, nên đo luôn sửa và phá các cặp đó. V116 cho thấy thay patch ở block 1 làm lệch mạnh chuẩn lẫn hướng. Ở đây giữ nguyên encoder và toàn bộ trọng số attention FP.
+
+[Gandelsman et al.](https://arxiv.org/abs/2406.04341) phân rã đóng góp của neuron qua attention. Kế thừa phép gộp [GeM](https://arxiv.org/abs/1711.02512) như [DELG](https://arxiv.org/abs/2001.05027), thay bằng căn trung bình bình phương có dấu với trọng số FP. H là 49×3072 kích hoạt QuickGELU thật của MLP11 chia độ lệch chuẩn LN1 block 12 gồm epsilon. Với head h, d = sqrt(a_h H₊²) − sqrt(a_h H₋²) − a_h H. Chiếu d qua W2 bỏ bias, trừ tâm kênh, nhân gamma của LN1, chiếu value theo head, cộng vào value gộp FP rồi tiếp tục đầu đọc FP. Khác V015 chiếu hướng ghi, V059 gộp toàn value, V074 đổi CLS. Một vector 512, thêm hai tích 12×49 với 49×3072 và một phép chiếu 12×3072. Không dò.
+
+B sửa hai phía, Q/P chỉ sửa từng bên của FP. CQ/CP so với CLIP. Linear là p=1 phục hồi FP. Null chuyển d vòng 1536 kênh, Angle khớp góc theo Null. Reverse đổi dấu d. Post áp dụng cùng phép gộp cho W2 H. Đối thuyết là nhiễu thưa bị khuếch đại. Cần hơn FP, Post, Null, Angle, V105, V107 và QprojSR trên hai split với CI95 dương, thêm ròng ảnh đúng ngoài nguồn top 200, hơn mốc mạnh ít nhất 2 điểm Ext‑1 và bền khi bỏ lớp. Nhắm +5 và 80/80. Nhãn chỉ sau chấm. Bootstrap lớp ghép 10.000 lần. TU khóa. Chưa xác lập mới.
+
+Kaggle offline, hai T4, chỉ `train.ipynb`, seed 42. Chạy `python -B visual2/submit.py pilot1` rồi `python -B visual2/fetch.py pilot1` từ worktree.
