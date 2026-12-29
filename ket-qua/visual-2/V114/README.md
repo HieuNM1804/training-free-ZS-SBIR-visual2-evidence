@@ -37,3 +37,10 @@ Với mỗi truy vấn Ext‑1, gọi a là dãy tăng dần số ảnh sai mà 
 Ảnh đúng thứ j có hạng ít nhất j + b_j. So với cận đơn giản dùng a_j (77,7456), phần tăng tối đa ở số hạng j là j h_j / [R (j + b_j)(j + a_j)] ≤ h_j / [R (j + h_j)]. Với λ dương, tổng phần tăng trên mọi truy vấn không quá λK cộng tổng các cực đại của h / [R (j + h)] − λh trên h nguyên không âm. Hàm này có sai phân giảm dần. Để đạt 80 trước làm tròn, **K ≥ 4.981.351**. Cận này cho phép mọi so sánh khác thay đổi tự do. Không suy ra sửa đủ số đó sẽ đạt 80. Không áp dụng cho AP@200.
 
 [Mã](pair_floor.py) · [Kết quả](pair_floor.csv) · [Số hữu tỉ](verify_floor.py) · [Kiểm thử](test_floor.py)
+
+## Hậu kiểm theo lớp
+
+- Ext-1 có 13/25 lớp với cận trung bình AP@all dưới 80. Ba cận thấp nhất thuộc về ray (58,57), bell (60,44), butterfly (61,78). Lớp butterfly có số cặp đồng thuận sai lớn nhất (850,216,689 lượt).
+- Ext-2 có 9/21 lớp với cận trung bình AP@200 dưới 80. Ba cận thấp nhất thuộc về saw (53,55), raccoon (60,06), songbird (63,73). Lớp saw có số cặp đồng thuận sai lớn nhất (689,280,256 lượt).
+
+Các cận này giả định giữ nguyên thứ tự mọi cặp đúng–sai mà cả mười cách đọc xếp cùng chiều. Tổng lượt cặp phụ thuộc cả số sketch và kích thước lớp ảnh. Mốc 80 áp dụng cho trung bình toàn tập. Chỉ dùng thông tin lớp cho đánh giá sau khi chạy.
