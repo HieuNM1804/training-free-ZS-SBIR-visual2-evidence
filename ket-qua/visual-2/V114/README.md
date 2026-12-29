@@ -29,3 +29,11 @@ So với QprojSR, V105 tăng 0,150 [−0,107 đến 0,395] trên Ext‑1 và gi�
 14.179 và 12.694 sketch, đủ gallery 17.100 và 12.552 photo, `train.ipynb` offline, hai T4, seed 42, CLIP ViT-B/32 đóng băng. TU khóa. Khớp bốn chỉ số từng truy vấn cho chín hàng V067, cả 552 bảng điểm V113 và 900 kiểm tra thứ tự. Bootstrap ghép 10.000 lần theo lớp. Trung vị 53,37 và 46,31 ms mỗi sketch cho 25 hàng. B là V110.
 
 [Kế hoạch](plan.md) · [Mã](full1/code.tgz) · [Biên nhận](full1/receipt.sha256) · [Điểm](summary.csv) · [Hiệu ghép](contrasts.csv) · [Lớp](classes.csv) · [Cận](ceiling.csv) · [Số truy vấn](minimum_changes.csv) · [Kiểm tra](report.py)
+
+## Cần sửa bao nhiêu lượt cặp?
+
+Với mỗi truy vấn Ext‑1, gọi a là dãy tăng dần số ảnh sai mà mười hàng cùng đặt trước từng ảnh đúng. Với một thứ tự mới, b là dãy tương tự chỉ đếm các lỗi chung vẫn còn. Sau sắp xếp, b_j ≤ a_j và tổng h_j = a_j − b_j trên mọi j, mọi truy vấn là số lượt sửa K. Một cặp ảnh xuất hiện ở nhiều truy vấn được tính nhiều lần.
+
+Ảnh đúng thứ j có hạng ít nhất j + b_j. So với cận đơn giản dùng a_j (77,7456), phần tăng tối đa ở số hạng j là j h_j / [R (j + b_j)(j + a_j)] ≤ h_j / [R (j + h_j)]. Với λ dương, tổng phần tăng trên mọi truy vấn không quá λK cộng tổng các cực đại của h / [R (j + h)] − λh trên h nguyên không âm. Hàm này có sai phân giảm dần. Để đạt 80 trước làm tròn, **K ≥ 4.981.351**. Cận này cho phép mọi so sánh khác thay đổi tự do. Không suy ra sửa đủ số đó sẽ đạt 80. Không áp dụng cho AP@200.
+
+[Mã](pair_floor.py) · [Kết quả](pair_floor.csv) · [Số hữu tỉ](verify_floor.py) · [Kiểm thử](test_floor.py)
