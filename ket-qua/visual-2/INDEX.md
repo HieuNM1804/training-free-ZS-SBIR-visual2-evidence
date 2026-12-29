@@ -4,6 +4,7 @@ Cập nhật 29/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 
 |Mã và kế hoạch|Nhánh|Quyết định và bước tiếp|
 |---|---|---|
+|[V118](V118/README.md)|visual2-head-mass|Pilot 68,941 / 66,386. [CI](V118/band.csv)|
 |[V117](V117/README.md)|visual2-neuron-pool|Pilot 68,038 / 65,063. Loại GeM MLP11. [CI](V117/band.csv)|
 |[V116](V116/README.md)|visual2-patch-radius|Loại. Pilot giữ chuẩn 5,380 / 5,605 và giữ hướng 6,020 / 8,515. Full tái lập V115. Đo lại trên 552 sketch.|
 |[V001](V001/README.md)|visual2-context|Loại. B kém SR 6,47 và 5,72 điểm trên hai mẫu. Điểm âm tăng nhiều hơn dương. Kiểm tra đường kênh riêng ở V002. [Lô](V001/pilot1/launch.json)|
