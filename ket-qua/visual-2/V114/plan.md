@@ -1,0 +1,4 @@
+# V114 · Kiểm chứng toàn bộ hai split về thứ tự bắt buộc
+V113 trên pilot có cận 78,901 và 81,283. Giữ nguyên worker, thứ tự hàng và định nghĩa cận. Chạy 14.179 và 12.694 sketch trên gallery 17.100 và 12.552. So SHA với V113 ở 552 sketch, đối chiếu chỉ số với V067 toàn tập. Dự đoán cận APall Ext‑1 dưới 80, AP200 Ext‑2 trên 80. Đối thuyết cận lỏng trên cả hai. Xem thêm độ nhạy giữa lớp và số lỗi đồng thuận. Chỉ hậu kiểm. Tối ưu phần so sánh KD ở evaluator sau khi nhận đủ điểm, kiểm tra theo công thức CPU V113. Chi phí O(10RN) mỗi sketch. Không đổi suy luận hay trộn hàng.
+
+Khóa 2026-12-29T06:29:34.635720+07:00. Nhánh research/visual2-full-consensus, commit gốc 7ee6c8f5203f671a52f20676eb41a09d3bffa725. Hai T4, seed 42, bootstrap ghép theo lớp 10.000 lần, bỏ từng lớp. TU khóa. Dùng train.ipynb, submit.py full1 rồi fetch.py full1.

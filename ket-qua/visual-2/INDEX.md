@@ -117,6 +117,7 @@ Cập nhật 29/12/2026. [V067–V080](STATUS-V080.md) · [Lô V058–V066](STAT
 |[V111](V111/README.md)|visual2-joint-errors|Đếm cặp sai chung trên toàn gallery. [Lô](V111/pilot1/launch.json)|
 |[V112](V112/README.md)|visual2-cls-excess|Loại phần MLP cuối vượt khoảng patch. [Lô](V112/pilot1/launch.json)|
 |[V113](V113/README.md)|visual2-forced-orders|Cận AP nếu giữ cặp đồng thuận. [Lô](V113/pilot1/launch.json)|
+|[V114](V114/README.md)|visual2-full-consensus|Cận toàn bộ hai split. [Lô](V114/full1/launch.json)|
 
 [Độ lặp theo lớp](V013/recurrence.md) · [Độ lặp theo nguồn](V003/source.md) · [Giới hạn chọn hàng V003 sau chấm](V003/bound.md).
 

@@ -1,0 +1,134 @@
+from pathlib import Path as P
+import sys,os,time,json,hashlib,re
+root=P(__file__).resolve().parent
+sys.path[:0]=[str(root/'audit'),str(root)]
+from guard import deny_ipc
+import ctypes as c, socket, errno
+# Allow CUDA local driver IPC at startup. Refuse creation of IP sockets in parent and children.
+def offline():
+    sec=c.CDLL('libseccomp.so.2');sec.seccomp_init.restype=c.c_void_p
+    ctx=c.c_void_p(sec.seccomp_init(0x7fff0000));assert ctx
+    class Cmp(c.Structure):
+        _fields_=[('arg',c.c_uint),('op',c.c_uint),('a',c.c_uint64),('b',c.c_uint64)]
+    for domain in (socket.AF_INET,socket.AF_INET6):
+        assert sec.seccomp_rule_add_array(ctx,0x50000|errno.EACCES,sec.seccomp_syscall_resolve_name(b'socket'),1,c.byref(Cmp(0,4,domain,0)))==0
+    assert sec.seccomp_load(ctx)==0
+    sec.seccomp_release(ctx)
+    for domain in (socket.AF_INET,socket.AF_INET6):
+        try:socket.socket(domain)
+        except PermissionError:continue
+        raise RuntimeError('offline restriction not applied')
+    return ['AF_INET','AF_INET6']
+blocked_net=offline()
+from launch import manifest,stage,launch,SHA
+from experiments.one_sketch import evaluate as e
+from experiments.one_sketch.strict86 import measure
+import probe as audit
+np,t=e.np,e.torch
+t.set_num_threads(1)
+part=int(sys.argv[1]); assert part in (1,2)
+out=root.parent/f'split{part}'
+out.mkdir()
+lock=json.loads((root/'lock92.json').read_bytes());assert manifest(root)==lock
+names=sorted(e.data.UNSEEN_CLASSES[f'sketchy_{part}'])
+photos,queries=[sorted(map(P,e.data.collect_paths(e.INPUT,names,k)[0])) for k in ('photo','sketch')]
+assert (len(names),len(photos),len(queries))==[(25,17100,14179),(21,12552,12694)][part-1]
+if part==1: assert (photos,queries)==e.ext1_paths(names,True)
+ids=lambda ps:[p.relative_to(e.INPUT).as_posix() for p in ps]
+rng=np.random.default_rng(42)
+selected=np.arange(len(queries))
+phmap={(p.parent.name,p.stem):i for i,p in enumerate(photos)}
+assert len(phmap)==len(photos)
+info=dict(names=names,nphoto=len(photos),nquery=len(queries),seed=42,selected=selected.tolist(),denied=blocked_net,torch=t.__version__,numpy=np.__version__,ids_sha=[e.digest('\n'.join(ids(ls)).encode()) for ls in (photos,queries)],config=e.digest((root/'lock92.json').read_bytes()))
+e.save(out/'check.json',info)
+print('coverage',part,len(selected),flush=True)
+proof=out/'proof';proof.mkdir()
+if part==2:
+    e.ext1_paths=lambda n,full:(photos,queries)
+    e.COVERAGE={'sketch':12694,'photo':12552}
+audit.run(root,lock,proof)
+print('audit ok',flush=True)
+
+from experiments.one_sketch.path_pairs import source_scores
+from collections import defaultdict
+from importlib.metadata import version
+def bounds(scores,pos,neg,cut=200):
+    ids=[17,1,2,5,18,21,22,23,24,7]
+    v=scores[ids];G=v[:,neg];R=len(pos);M=len(neg)
+    a=np.zeros(R,int);b=a.copy();D=np.zeros(M,int);E=D.copy()
+    for i in range(0,R,48):
+        t=slice(i,i+48);u=v[:,pos[t],None]
+        lo=u[0]<G[0];hi=u[0]>G[0]
+        for p in range(1,len(ids)):
+            lo&=u[p]<G[p];hi&=u[p]>G[p]
+        a[t]=lo.sum(1);b[t]=hi.sum(1);D+=lo.sum(0);E+=hi.sum(0)
+    j=np.arange(1,R+1)
+    low=j+np.maximum(np.sort(a),M-np.searchsorted(np.sort(D),R-j,side='right'))
+    high=j+np.minimum(np.sort(M-b),np.searchsorted(np.sort(E),j))
+    assert np.all(low<=high)
+    least=int((high<=cut).sum());most=int((low<=cut).sum())
+    ap=np.r_[0.,np.cumsum(j/low)/j]
+    return np.array([ap[-1],ap[least:most+1].max(),least,most,a.sum(),b.sum(),np.mean(j/(j+np.sort(a)))])
+
+def accelerated(kd,pos,neg,device):
+    ids=[17,1,2,5,18,21,22,23,24,7]
+    R=len(pos);M=len(neg)
+    v=kd[ids].to(device);G=v[:,t.as_tensor(neg,device=device)][:,None,:]
+    U=v[:,t.as_tensor(pos,device=device)][:,:,None]
+    def deg(op):
+        # Each column counts positives and each row counts negatives.
+        mask=op(U,G).all(0)
+        return mask.sum(1,dtype=t.int32),mask.sum(0,dtype=t.int32)
+    x,y=deg(t.lt);z,u=deg(t.gt)
+    a,D,b,E=np.split(t.cat([x,y,z,u]).cpu().numpy().astype(int),[R,R+M,2*R+M])
+    j=np.arange(1,R+1)
+    low=j+np.maximum(np.sort(a),M-np.searchsorted(np.sort(D),R-j,side='right'))
+    high=j+np.minimum(np.sort(M-b),np.searchsorted(np.sort(E),j))
+    assert np.all(low<=high)
+    least=int((high<=200).sum());most=int((low<=200).sum())
+    ap=np.r_[0.,np.cumsum(j/low)/j]
+    return np.array([ap[-1],ap[least:most+1].max(),least,most,a.sum(),b.sum(),np.mean(j/(j+np.sort(a)))])
+
+rec=defaultdict(list)
+start=time.monotonic()
+blocked=[e.INPUT/'sketch',e.INPUT,out/'check.json',root/'tf_sbir/data.py',root/'run.py']
+modes=stage(root,out/'code',lock)
+assert modes[5:8]==['SR','IR','B']
+n=len(photos);m=len(modes)
+with (out/'worker.stderr').open('xb') as err, launch(out/'code',out/'tmp',err,blocked) as (w,guard):
+    ready,gh=e.index(w,photos)
+    assert ready['modes']==modes and ready['checkpoint']==SHA
+    e.save(out/'index.json',dict(ready=ready,rgb=gh,guard=guard,torchmetrics=version('torchmetrics'),fields=e.FIELDS))
+    print('index ready',gh,ready['seconds'],flush=True)
+    gallery=t.tensor([names.index(p.parent.name) for p in photos])
+    from concurrent.futures import ThreadPoolExecutor
+    from collections import deque
+    device='cuda' if t.cuda.is_available() else 'cpu'
+    def finish(qi,scores,dt,bound):
+        label=names.index(queries[qi].parent.name)
+        result=e.evaluate(scores,label,gallery)
+        return dict(index=qi,label=label,score_sha=e.digest(scores.numpy().tobytes()),dt=dt,bounds=bound,metrics=result)
+    def commit(j,row):
+        for key,val in row.items():rec[key].append(val)
+        if (j+1)%1000==0 or j+1==len(selected):
+            q=out/f'{j+1:05d}.npz'
+            np.savez_compressed(q,**rec,modes=modes)
+            e.save(q.with_suffix('.json'),dict(sha=e.digest(q.read_bytes()),n=j+1,seconds=time.monotonic()-start))
+            print('sealed',j+1,device,round(time.monotonic()-start,2),flush=True)
+    todo=deque()
+    def collect():
+        j,task=todo.popleft();commit(j,task.result())
+    with ThreadPoolExecutor(max_workers=2) as cpu:
+        for j,qi in enumerate(selected):
+            scores,dt=e.request(w,queries[qi],(m,n))
+            kd=((scores+1)*.5).clamp(t.finfo(t.float32).eps,1.)
+            rel=gallery.numpy()==names.index(queries[qi].parent.name)
+            pos=np.flatnonzero(rel);neg=np.flatnonzero(~rel)
+            cap=accelerated(kd,pos,neg,device)
+            if j%1000==0:np.testing.assert_array_equal(cap,bounds(kd.numpy(),pos,neg))
+            if len(todo)==2:collect()
+            todo.append((j,cpu.submit(finish,qi,scores,dt,cap)))
+        while todo:collect()
+    w.stdin.close(); assert w.wait(timeout=40)==0
+e.save(out/'done.json',dict(n=len(selected),seconds=time.monotonic()-start,mean=t.tensor(np.array(rec['metrics'])).mean(0).tolist(),config=info['config']))
+print('complete',flush=True)

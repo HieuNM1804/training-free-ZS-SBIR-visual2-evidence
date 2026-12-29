@@ -1,0 +1,19 @@
+coverage 1 14179
+audit ok
+index ready 1c56a8027beed19f91037273bdedb48e56ea789898de79700a146ca5b21dd91b 64.71582524499536
+sealed 1000 cuda 203.64
+sealed 2000 cuda 337.52
+sealed 3000 cuda 474.12
+sealed 4000 cuda 610.31
+sealed 5000 cuda 746.6
+sealed 6000 cuda 882.21
+sealed 7000 cuda 1016.61
+sealed 8000 cuda 1125.55
+sealed 9000 cuda 1254.62
+sealed 10000 cuda 1389.3
+sealed 11000 cuda 1520.68
+sealed 12000 cuda 1626.66
+sealed 13000 cuda 1723.61
+sealed 14000 cuda 1813.35
+sealed 14179 cuda 1836.36
+complete
