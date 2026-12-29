@@ -31,3 +31,9 @@ Hậu kiểm AP đã lưu của V067, P376, P567, đủ 14.179 và 12.694 sketch
 Chênh lệch dương 25/25 và 17/21 lớp. Bỏ lớp còn 5,559–6,218 và 4,392–5,151. Chưa chứng minh đảo dấu hoặc tăng mAP so đối chứng mạnh. Phía ảnh có bốn ô NN, NF, FN, FF. P376 chỉ có NF và FF cùng điều kiện. CLS gốc của P557 còn tự chú ý nên không thay thế được AR. P567 đo can thiệp khác. Tương quan Pearson trong từng lớp giữa chênh lệch hai hiệu ứng và bất đối xứng P567 sau chuẩn hóa, trung bình đều lớp, là 0,125 [0,035 đến 0,201] và 0,006 [−0,068 đến 0,080]. Chưa đủ bằng chứng hai hiện tượng có chung nguyên nhân.
 
 [Đối chiếu](matching.csv) · [Mã hậu kiểm dùng kho cũ](matching.py) · [Kế hoạch](plan.md) · [67 hàng](all_modes.csv) · [CI](band.csv) · [Hệ số](scale.csv) · [Theo lớp](scale_class.csv) · [Chi phí](pilot1/cost.csv) · [Mã](pilot1/code.tgz)
+
+## Dư địa và số sketch cải thiện
+
+Hậu kiểm bổ sung bằng AP có sẵn trên cùng photo FAR. Tỷ lệ lỗi giảm bằng hiệu mAP chia cho 100 trừ mAP khi dùng query tự nhiên. Chênh lệch giữa ảnh và ngữ nghĩa còn +13,201 điểm phần trăm [9,605 đến 16,927] và +12,799 [6,770 đến 20,127]. Cách chuẩn hóa này chưa loại mọi ảnh hưởng của mốc ban đầu. Tỷ lệ sketch cải thiện là 85,87% và 68,01% bên ảnh, 58,71% và 33,13% bên ngữ nghĩa. Ở Ext‑1 qua ngữ nghĩa, 8.325 sketch tốt lên đóng góp +1,334 điểm, 5.854 sketch kém đi làm mất 1,525 điểm. Không thể kết luận đổi query làm hại tất cả sketch.
+
+[Mã](headroom.py) · [Khoảng tin cậy](headroom.csv) · [Sửa và phá](gain_detail.csv)
